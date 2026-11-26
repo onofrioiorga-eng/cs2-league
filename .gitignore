@@ -1,0 +1,13 @@
+# Allowlist: nothing is tracked unless listed below.
+# This directory also holds live-server snapshots, database copies, credentials,
+# player photos and deployment notes. None of that may ever be committed.
+/*
+!/.gitignore
+!/.github/
+!/league-core/
+/league-core/target/
+# Held back until reviewed (hard-coded group ids):
+/league-core/worker/
+**/__pycache__/
+*.db
+*.pyc
