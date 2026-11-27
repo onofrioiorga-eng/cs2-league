@@ -1,33 +1,16 @@
 # Allowlist: nothing is tracked unless listed below.
-# This directory also holds live-server snapshots, database copies, credentials,
-# images and deployment notes. None of that may ever be committed.
+# This directory also holds live-server snapshots, database copies, credentials
+# and working notes. None of that may ever be committed.
 /*
 !/.gitignore
 !/.github/
 !/league-core/
-/league-core/target/
 !/engine/
-/engine/target/
 /engine/PROVENANCE.txt
 !/plugin/
-!/tools/
-!/stage6/
-!/stage10/
-!/deploy5/
-!/deploy6/
-!/stage1/
-/stage1/*
-!/stage1/README.md
-!/stage2/
-/stage2/*
-!/stage2/README.md
-!/stage3/
-/stage3/*
-!/stage3/README.md
-!/stage4/
-!/stage5/
-/stage5/*
-!/stage5/README.md
+!/major/
+!/reads/
+!/config/
 
 # Never, anywhere:
 **/__pycache__/
@@ -35,23 +18,14 @@
 *.db
 *.sqlite*
 *.pyc
+*.tgz
+*.tar
+native_connection.json
+/config/admins.json
+/config/league-core-sync-groups
+# Images are published as archives under plugin/_images/, not as loose files.
 *.jpg
 *.jpeg
 *.png
 *.webp
-*.ttf
-*.npz
-*.bin
-*.tgz
-native_connection.json
-**/snapshot*/
-
-# Contain a real group number or server host names; not for publication as-is:
-/deploy6/PLAN.md
-/stage6/ROADMAP.md
-/tools/pyrandom_vectors.py
-/tools/q15_admins.py
-/tools/t12_dispatch.py
-/tools/t13_web.py
-/tools/t16_web.py
-/tools/t9_web.py
+/league-core/worker/lrd_major_test.py
