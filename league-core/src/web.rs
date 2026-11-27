@@ -118,23 +118,36 @@ fn b64(v: &Value) -> Vec<u8> {
 pub const REMOTE_HEADER: &str = "x-league-core-remote";
 
 pub async fn handle(State(pool): State<Arc<Pool>>, method: Method, uri: Uri, headers: HeaderMap, body: Bytes) -> Response {
+    if let Some(app) = READS.get() {
+        if (method == Method::GET || method == Method::HEAD) && uri.path().starts_with("/cs-league/read/") {
+            if let Some(r) = read_inprocess(&pool, app.clone(), &method, &uri, &headers).await {
+                return r;
+            }
+        }
+    }
     let remote = headers.get(REMOTE_HEADER).and_then(|v| v.to_str().ok()).unwrap_or("127.0.0.1").to_string();
+    forward(pool, "web", method, uri, headers, body, remote).await
+}
+
+/// One HTTP request, unchanged, to a worker op (`web`: the plugin's 6190 app; `major_http`: league-major's app);
+/// GET / HEAD in session mode, anything else inside league-core's BEGIN IMMEDIATE ... COMMIT.
+pub async fn forward(pool: Arc<Pool>, op: &str, method: Method, uri: Uri, headers: HeaderMap, body: Bytes, remote: String) -> Response {
     let hs: Vec<Value> = headers.iter().filter(|(k, _)| k.as_str() != REMOTE_HEADER)
         .filter_map(|(k, v)| v.to_str().ok().map(|v| json!([k.as_str(), v]))).collect();
     let path = uri.path_and_query().map(|p| p.as_str().to_string()).unwrap_or_else(|| uri.path().to_string());
     let step = headers.get("x-replay-step").and_then(|v| v.to_str().ok()).map(str::to_string);
     let tx = if method == Method::GET || method == Method::HEAD { "session" } else { "outer" };
-    let req = json!({"op": "web", "tx": tx, "method": method.as_str(), "path": path, "headers": hs, "remote": remote, "replay_step": step,
+    let req = json!({"op": op, "tx": tx, "method": method.as_str(), "path": path, "headers": hs, "remote": remote, "replay_step": step,
                      "body": if body.is_empty() { Value::Null } else { json!({"$b": base64::engine::general_purpose::STANDARD.encode(&body)}) }});
     let res = tokio::task::spawn_blocking(move || pool.call(&req)).await;
     let v = match res {
         Ok(Ok(v)) => v,
         Ok(Err(e)) => {
-            tracing::error!("web {path}: {e:#}");
+            tracing::error!("{op} {path}: {e:#}");
             return Response::builder().status(StatusCode::INTERNAL_SERVER_ERROR).body(Body::from("500: Internal Server Error")).unwrap();
         }
         Err(e) => {
-            tracing::error!("web {path}: {e}");
+            tracing::error!("{op} {path}: {e}");
             return Response::builder().status(StatusCode::INTERNAL_SERVER_ERROR).body(Body::empty()).unwrap();
         }
     };
@@ -148,6 +161,112 @@ pub async fn handle(State(pool): State<Arc<Pool>>, method: Method, uri: Uri, hea
         }
     }
     r
+}
+
+// ---------------------------------------------------------------- 6190 /cs-league/read/ in this process (par-D)
+/// The read service, when league-core serves it (`--reads-cache`): 6190's /cs-league/read/{path} (the plugin's
+/// league_read_bridge.py, which forwards to cs-league-reads:6193) is answered here without a worker or the network.
+pub static READS: std::sync::OnceLock<Arc<crate::http::App>> = std::sync::OnceLock::new();
+static READS_ROUTER: std::sync::OnceLock<axum::Router> = std::sync::OnceLock::new();
+/// 6190's security / cache headers for /cs-league/read/ (league_web.py `headers` middleware), probed from the plugin
+/// code in a worker once per code generation, so the policy is the plugin's and not a copy.
+static READ_POLICY: Mutex<Option<(u64, Vec<(HeaderName, HeaderValue)>)>> = Mutex::new(None);
+const POLICY_HEADERS: [&str; 5] = ["cache-control", "x-content-type-options", "referrer-policy", "x-frame-options", "content-security-policy"];
+
+async fn read_policy(pool: &Arc<Pool>) -> Option<Vec<(HeaderName, HeaderValue)>> {
+    let gen = code_gen();
+    if let Some((g, p)) = READ_POLICY.lock().unwrap().clone() {
+        if g == gen {
+            return Some(p);
+        }
+    }
+    // an invalid path: league_read_bridge raises HTTPNotFound before any upstream call; the middleware adds the headers
+    let req = json!({"op": "web", "tx": "session", "method": "GET", "path": "/cs-league/read/.lc-probe", "headers": [],
+                     "remote": "127.0.0.1", "replay_step": null, "body": null});
+    let p = pool.clone();
+    let v = match tokio::task::spawn_blocking(move || p.call(&req)).await {
+        Ok(Ok(v)) => v,
+        _ => return None,
+    };
+    if v["status"].as_u64() != Some(404) {
+        return None;
+    }
+    let mut out = vec![];
+    for h in v["headers"].as_array().into_iter().flatten() {
+        if let (Some(k), Some(val)) = (h[0].as_str(), h[1].as_str()) {
+            if POLICY_HEADERS.contains(&k.to_ascii_lowercase().as_str()) {
+                if let (Ok(k), Ok(val)) = (HeaderName::from_bytes(k.as_bytes()), HeaderValue::from_str(val)) {
+                    out.push((k, val));
+                }
+            }
+        }
+    }
+    if out.len() != POLICY_HEADERS.len() {
+        return None;
+    }
+    *READ_POLICY.lock().unwrap() = Some((gen, out.clone()));
+    Some(out)
+}
+
+fn percent_decode(s: &str) -> Option<String> {
+    let b = s.as_bytes();
+    let mut out = Vec::with_capacity(b.len());
+    let mut i = 0;
+    while i < b.len() {
+        if b[i] == b'%' && i + 2 < b.len() {
+            let h = std::str::from_utf8(&b[i + 1..i + 3]).ok().and_then(|x| u8::from_str_radix(x, 16).ok());
+            if let Some(v) = h { out.push(v); i += 3; continue; }
+        }
+        out.push(b[i]);
+        i += 1;
+    }
+    String::from_utf8(out).ok()
+}
+
+/// league_read_bridge: `[A-Za-z0-9_-]+(?:[./][A-Za-z0-9_-]+)*`, at most 240 characters
+fn read_path_ok(p: &str) -> bool {
+    !p.is_empty() && p.len() <= 240
+        && p.split(|c| c == '.' || c == '/').all(|seg| !seg.is_empty() && seg.bytes().all(|c| c.is_ascii_alphanumeric() || c == b'_' || c == b'-'))
+}
+
+/// The bridge's request (Authorization, X-Manager-Token, If-None-Match, If-Modified-Since and the query) to the read
+/// routes, its response reduced as the bridge does (status, body, Content-Type / ETag / Last-Modified), plus 6190's
+/// headers.  None: serve the request through the worker as before (policy probe failed).
+async fn read_inprocess(pool: &Arc<Pool>, app: Arc<crate::http::App>, method: &Method, uri: &Uri, headers: &HeaderMap) -> Option<Response> {
+    use axum::http::header;
+    let policy = read_policy(pool).await?;
+    let sub = percent_decode(&uri.path()["/cs-league/read/".len()..]);
+    let mut resp = match sub.filter(|p| read_path_ok(p)) {
+        None => {
+            let mut r = Response::new(Body::from("404: Not Found"));
+            *r.status_mut() = StatusCode::NOT_FOUND;
+            r.headers_mut().insert(header::CONTENT_TYPE, HeaderValue::from_static("text/plain; charset=utf-8"));
+            r
+        }
+        Some(p) => {
+            let target = match uri.query() { Some(q) => format!("/cs-league/read/{p}?{q}"), None => format!("/cs-league/read/{p}") };
+            let mut b = axum::http::Request::builder().method(method.clone()).uri(target);
+            for n in ["authorization", "x-manager-token", "if-none-match", "if-modified-since"] {
+                if let Some(v) = headers.get(n) { b = b.header(n, v.clone()); }
+            }
+            let router = READS_ROUTER.get_or_init(|| crate::http::reads_router(app)).clone();
+            let r = tower::ServiceExt::oneshot(router, b.body(Body::empty()).ok()?).await.ok()?;
+            let (parts, body) = r.into_parts();
+            let bytes = axum::body::to_bytes(body, usize::MAX).await.ok()?;
+            let mut out = Response::new(Body::from(bytes));
+            *out.status_mut() = parts.status;
+            for n in [header::CONTENT_TYPE, header::ETAG, header::LAST_MODIFIED] {
+                if let Some(v) = parts.headers.get(&n) { out.headers_mut().insert(n, v.clone()); }
+            }
+            // web.Response(body=bytes) without a Content-Type
+            out.headers_mut().entry(header::CONTENT_TYPE).or_insert(HeaderValue::from_static("application/octet-stream"));
+            out
+        }
+    };
+    for (k, v) in policy {
+        resp.headers_mut().insert(k, v);
+    }
+    Some(resp)
 }
 
 /// The QQ command pool: one long-lived `_qq` worker, commands one at a time, each in BEGIN IMMEDIATE ... COMMIT

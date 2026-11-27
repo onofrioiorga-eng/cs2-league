@@ -16,6 +16,7 @@ hex = "0.4"
 base64 = "0.22"
 signal-hook = "0.3"
 subtle = "2"
+tower = { version = "0.5", features = ["util"] }
 tower-http = { version = "0.6", features = ["compression-gzip"] }
 unicode-normalization = "0.1"
 tracing = "0.1"

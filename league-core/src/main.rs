@@ -4,6 +4,7 @@ mod auth;
 mod db;
 mod http;
 mod major;
+mod majorsvc;
 mod matchloop;
 mod worker;
 mod py;
@@ -51,6 +52,7 @@ fn main() -> Result<()> {
         "tourney-loop" => run_loop(&o, true),
         "betting-view" => betting_view(&o, &rest),
         "web" => web_serve(&o),
+        "major" => major_serve(&o),
         "all" => run_all(&o),
         "pyrandom-check" => pyrandom_check(&rest),
         "cards-view" => { let db = rusqlite::Connection::open_with_flags(db::uri(&opt(&o, "db")?), rusqlite::OpenFlags::SQLITE_OPEN_READ_ONLY | rusqlite::OpenFlags::SQLITE_OPEN_URI)?; println!("{}", catalog::Catalog::build(&opt(&o, "plugin")?, &db)?.card_list()?); Ok(()) }
@@ -133,6 +135,16 @@ fn web_serve(o: &HashMap<String, String>) -> Result<()> {
             internal = internal.route("/__lc/tick", axum::routing::post(web::tick).with_state(Arc::new(web::Ticker(Mutex::new(ml)))));
         }
         let internal = internal.layer(axum::middleware::from_fn(web::internal_only));
+        // par-D: /cs-league/read/ answered in this process (--reads-cache), and optionally 6194 / 6193 (--major-src)
+        if o.contains_key("major-src") {
+            for (addr, router) in majorsvc::start(o)? {
+                let l = tokio::net::TcpListener::bind(&addr).await?;
+                tracing::info!("league-core major/reads listening on {addr}");
+                tokio::spawn(async move { axum::serve(l, router).with_graceful_shutdown(majorsvc::shutdown()).await });
+            }
+        } else if majorsvc::reads_app(o)?.is_some() {
+            tracing::info!("/cs-league/read/ served in this process");
+        }
         let app = axum::Router::new().merge(internal).fallback(web::handle).with_state(pool);
         let stop = async {
             let mut term = tokio::signal::unix::signal(tokio::signal::unix::SignalKind::terminate()).unwrap();
@@ -149,6 +161,27 @@ fn web_serve(o: &HashMap<String, String>) -> Result<()> {
             let listener = tokio::net::TcpListener::bind(&listen).await?;
             axum::serve(listener, app).with_graceful_shutdown(stop).await?;
         }
+        Ok(())
+    })
+}
+
+/// `major`: 6194 (league-major) and 6193 (league-reads) in league-core, nothing else (no 6190, QQ or jobs); options
+/// in majorsvc::start.  Plugin reloads by AstrBot (league-core-web-reload) replace the Major workers too.
+fn major_serve(o: &HashMap<String, String>) -> Result<()> {
+    let state = opt(o, "state")?;
+    let n: usize = o.get("major-workers").map_or(Ok(2), |v| v.parse())?;
+    tokio::runtime::Builder::new_multi_thread().worker_threads(2).max_blocking_threads(n + 8).enable_all().build()?.block_on(async move {
+        web::watch_reload(state);
+        let mut tasks = vec![];
+        for (addr, router) in majorsvc::start(o)? {
+            let l = tokio::net::TcpListener::bind(&addr).await?;
+            tracing::info!("league-core major/reads listening on {addr}");
+            tasks.push(tokio::spawn(async move { axum::serve(l, router).with_graceful_shutdown(majorsvc::shutdown()).await }));
+        }
+        for t in tasks {
+            t.await??;
+        }
+        tracing::info!("stop signal: requests in flight finished");
         Ok(())
     })
 }

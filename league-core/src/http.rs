@@ -32,6 +32,11 @@ impl App {
         App { major, reads, quotes, tiers: RwLock::new(Map::new()), major_assets, reads_assets,
               slots: Semaphore::new(4), stale: Mutex::new(HashMap::new()) }
     }
+    /// Only the read service (6193 and 6190's in-process /cs-league/read/): the Major fields are never used.
+    pub fn reads_only(reads: db::Db, reads_assets: PathBuf) -> App {
+        App::new(db::Db::new(PathBuf::new(), None, std::time::Duration::from_millis(250)), reads,
+                 Quotes::new(PathBuf::new()), PathBuf::new(), reads_assets)
+    }
 }
 
 pub fn now() -> f64 {
@@ -154,18 +159,52 @@ async fn major_post() -> Response {
     text(StatusCode::METHOD_NOT_ALLOWED, "league-core shadow: read only")
 }
 
-async fn asset(dir: PathBuf, name: &str, mime: &'static str, cache: &'static str) -> Response {
-    match tokio::fs::read(dir.join(name)).await {
-        Ok(b) => ([(header::CONTENT_TYPE, mime), (header::CACHE_CONTROL, cache), (header::X_CONTENT_TYPE_OPTIONS, "nosniff")], b).into_response(),
-        Err(_) => plain(StatusCode::NOT_FOUND),
-    }
+/// RFC 7231 date of a unix time (aiohttp's Last-Modified).
+pub fn http_date(secs: i64) -> String {
+    let (days, rem) = (secs.div_euclid(86400), secs.rem_euclid(86400));
+    let (z, wd) = (days + 719468, (days + 4).rem_euclid(7) as usize);
+    let era = z.div_euclid(146097);
+    let doe = z - era * 146097;
+    let yoe = (doe - doe / 1460 + doe / 36524 - doe / 146096) / 365;
+    let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
+    let mp = (5 * doy + 2) / 153;
+    let d = doy - (153 * mp + 2) / 5 + 1;
+    let m = if mp < 10 { mp + 3 } else { mp - 9 };
+    let y = yoe + era * 400 + if m <= 2 { 1 } else { 0 };
+    const WD: [&str; 7] = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+    const MO: [&str; 12] = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    format!("{}, {:02} {} {} {:02}:{:02}:{:02} GMT", WD[wd], d, MO[(m - 1) as usize], y, rem / 3600, rem / 60 % 60, rem % 60)
 }
 
-async fn major_js(State(app): State<Arc<App>>) -> Response {
-    asset(app.major_assets.clone(), "major.js", "application/javascript; charset=utf-8", "no-cache").await
+/// A static file as aiohttp's FileResponse sends it: ETag "<st_mtime_ns hex>-<size hex>", Last-Modified
+/// (ceil(st_mtime)), Accept-Ranges, and 304 when If-None-Match names the ETag (If-Modified-Since is not evaluated).
+async fn asset(dir: PathBuf, name: &str, mime: &'static str, cache: &'static str, req: &HeaderMap) -> Response {
+    let file = dir.join(name);
+    let (meta, b) = match (tokio::fs::metadata(&file).await, tokio::fs::read(&file).await) {
+        (Ok(m), Ok(b)) => (m, b),
+        _ => return plain(StatusCode::NOT_FOUND),
+    };
+    let since = meta.modified().ok().and_then(|t| t.duration_since(UNIX_EPOCH).ok()).unwrap_or_default();
+    let etag = format!("\"{:x}-{:x}\"", since.as_nanos(), meta.len());
+    let st_mtime = since.as_secs() as f64 + since.subsec_nanos() as f64 * 1e-9; // CPython's float st_mtime
+    let last = http_date(st_mtime.ceil() as i64);
+    let hit = req.get(header::IF_NONE_MATCH).and_then(|v| v.to_str().ok()).map_or(false, |v| {
+        v.split(',').map(str::trim).any(|t| t == "*" || t.strip_prefix("W/").unwrap_or(t) == etag)
+    });
+    if hit {
+        // aiohttp keeps the headers given to FileResponse (the read service passes Content-Type) on the 304
+        return (StatusCode::NOT_MODIFIED, [(header::CONTENT_TYPE, mime), (header::CACHE_CONTROL, cache), (header::X_CONTENT_TYPE_OPTIONS, "nosniff"),
+            (header::ETAG, etag.as_str()), (header::LAST_MODIFIED, last.as_str())]).into_response();
+    }
+    ([(header::CONTENT_TYPE, mime), (header::CACHE_CONTROL, cache), (header::X_CONTENT_TYPE_OPTIONS, "nosniff"),
+      (header::ETAG, etag.as_str()), (header::LAST_MODIFIED, last.as_str()), (header::ACCEPT_RANGES, "bytes")], b).into_response()
 }
-async fn major_css(State(app): State<Arc<App>>) -> Response {
-    asset(app.major_assets.clone(), "major.css", "text/css; charset=utf-8", "no-cache").await
+
+async fn major_js(State(app): State<Arc<App>>, h: HeaderMap) -> Response {
+    asset(app.major_assets.clone(), "major.js", "application/javascript; charset=utf-8", "no-cache", &h).await
+}
+async fn major_css(State(app): State<Arc<App>>, h: HeaderMap) -> Response {
+    asset(app.major_assets.clone(), "major.css", "text/css; charset=utf-8", "no-cache", &h).await
 }
 
 // ---------------------------------------------------------------- 6193 reads
@@ -244,24 +283,38 @@ async fn read_route(app: Arc<App>, gid: String, h: HeaderMap, tid: Option<String
 async fn availability(State(app): State<Arc<App>>, Path(gid): Path<String>, h: HeaderMap) -> Response {
     read_route(app, gid, h, None, None, "availability").await
 }
-async fn events(State(app): State<Arc<App>>, Path(gid): Path<String>, Query(q): Query<HashMap<String, String>>, h: HeaderMap) -> Response {
-    read_route(app, gid, h, None, q.get("phase").cloned(), "standings").await
+/// aiohttp's request.query.get('phase'): the FIRST value of a repeated parameter (a HashMap would keep the last)
+fn first(q: &[(String, String)], k: &str) -> Option<String> {
+    q.iter().find(|(n, _)| n == k).map(|(_, v)| v.clone())
 }
-async fn standings(State(app): State<Arc<App>>, Path((gid, tid)): Path<(String, String)>, Query(q): Query<HashMap<String, String>>, h: HeaderMap) -> Response {
-    read_route(app, gid, h, Some(tid), q.get("phase").cloned(), "standings").await
+async fn events(State(app): State<Arc<App>>, Path(gid): Path<String>, Query(q): Query<Vec<(String, String)>>, h: HeaderMap) -> Response {
+    read_route(app, gid, h, None, first(&q, "phase"), "standings").await
 }
-async fn reads_asset(State(app): State<Arc<App>>, Path(name): Path<String>) -> Response {
+async fn standings(State(app): State<Arc<App>>, Path((gid, tid)): Path<(String, String)>, Query(q): Query<Vec<(String, String)>>, h: HeaderMap) -> Response {
+    read_route(app, gid, h, Some(tid), first(&q, "phase"), "standings").await
+}
+async fn reads_asset(State(app): State<Arc<App>>, Path(name): Path<String>, h: HeaderMap) -> Response {
     let mime = match name.as_str() {
         "event_players.js" => "text/javascript; charset=utf-8",
         "event_players.css" => "text/css; charset=utf-8",
         _ => return reads_headers(plain(StatusCode::NOT_FOUND)),
     };
-    reads_headers(asset(app.reads_assets.clone(), &name, mime, "public, no-cache").await)
+    reads_headers(asset(app.reads_assets.clone(), &name, mime, "public, no-cache", &h).await)
 }
 async fn health(State(app): State<Arc<App>>) -> Response {
     let ready = !app.tiers.read().unwrap().is_empty();
     let status = if ready { StatusCode::OK } else { StatusCode::SERVICE_UNAVAILABLE };
-    reads_headers((status, axum::Json(serde_json::json!({"ready": ready}))).into_response())
+    // web.json_response: application/json; charset=utf-8
+    reads_headers((status, [(header::CONTENT_TYPE, "application/json; charset=utf-8")], serde_json::json!({"ready": ready}).to_string()).into_response())
+}
+/// aiohttp's answers for an unknown path / another method, with the service's headers
+async fn reads_not_found() -> Response {
+    reads_headers(plain(StatusCode::NOT_FOUND))
+}
+async fn reads_not_allowed() -> Response {
+    let mut r = plain(StatusCode::METHOD_NOT_ALLOWED);
+    r.headers_mut().insert(header::ALLOW, HeaderValue::from_static("GET,HEAD"));
+    reads_headers(r)
 }
 
 pub fn router(app: Arc<App>) -> Router {
@@ -274,6 +327,20 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/cs-league/read/event-players/{gid}/{tid}", get(standings))
         .route("/cs-league/read/assets/{name}", get(reads_asset))
         .route("/cs-league/read/health", get(health))
+        .layer(tower_http::compression::CompressionLayer::new().gzip(true))
+        .with_state(app)
+}
+
+/// The 6193 routes only (cs-league-reads), with gzip as the shadow.
+pub fn reads_router(app: Arc<App>) -> Router {
+    Router::new()
+        .route("/cs-league/read/opponent-availability/{gid}", get(availability))
+        .route("/cs-league/read/event-players/{gid}", get(events))
+        .route("/cs-league/read/event-players/{gid}/{tid}", get(standings))
+        .route("/cs-league/read/assets/{name}", get(reads_asset))
+        .route("/cs-league/read/health", get(health))
+        .fallback(reads_not_found)
+        .method_not_allowed_fallback(reads_not_allowed)
         .layer(tower_http::compression::CompressionLayer::new().gzip(true))
         .with_state(app)
 }
