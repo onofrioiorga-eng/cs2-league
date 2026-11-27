@@ -1,0 +1,4590 @@
+{
+ "default_ancient_1": {
+  "name": "A 区快攻",
+  "desc": "从 A 大道快速冲点。",
+  "source": "translated",
+  "en_name": "Fast A",
+  "en_desc": "A quick burst through A Main."
+ },
+ "default_ancient_2": {
+  "name": "B 区静步接触",
+  "desc": "在 B 洞静步摸进，一接触就立刻爆发强攻。",
+  "source": "translated",
+  "en_name": "B Contact",
+  "en_desc": "Silent approach in Cave, instant explosive push on the first contact."
+ },
+ "default_ancient_3": {
+  "name": "A 区全员集结",
+  "desc": "从 A 大道和中路两路投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "Full utility execute on A with players from A Main and Mid."
+ },
+ "default_ancient_4": {
+  "name": "中路快攻",
+  "desc": "迅速控下中路，再快速合围红房。",
+  "source": "translated",
+  "en_name": "Fast Mid",
+  "en_desc": "Immediate Mid control with fast collapse onto Red Room.",
+  "official_rule_label": "快速中速"
+ },
+ "default_ancient_5": {
+  "name": "夹击 B",
+  "desc": "主攻 B 坡，同时分一路走 B 洞夹击。",
+  "source": "translated",
+  "en_name": "Split B",
+  "en_desc": "Players hit Ramp and split through Cave.",
+  "official_rule_label": "分裂 B"
+ },
+ "default_ancient_6": {
+  "name": "半起快攻 A",
+  "desc": "从 A 大道快速推进，专打近距离对枪。",
+  "source": "translated",
+  "en_name": "Poor buy Rush A",
+  "en_desc": "Fast push through A Main - focus on close-range duels."
+ },
+ "default_ancient_7": {
+  "name": "中路接触",
+  "desc": "在中路找早期对枪，同时有人在 B 附近潜伏等转点。",
+  "source": "translated",
+  "en_name": "Mid Contact",
+  "en_desc": "Players peek Mid for early duels and lurk around B for rotations."
+ },
+ "default_ancient_8": {
+  "name": "A 区回马枪",
+  "desc": "先在 A 制造假压力，退回后再突然杀回。",
+  "source": "translated",
+  "en_name": "Double Pump A",
+  "en_desc": "Fake pressure on A, fall back and then return for a sudden hit."
+ },
+ "default_ancient_9": {
+  "name": "B 区强起集结",
+  "desc": "全队用手枪集结强打 B 点。",
+  "source": "translated",
+  "en_name": "B Force Stack",
+  "en_desc": "Full team hit onto B with pistols."
+ },
+ "default_ancient_10": {
+  "name": "A 区强起接触",
+  "desc": "从 A 大道静步慢摸接触，不用道具。",
+  "source": "translated",
+  "en_name": "A Contact Force",
+  "en_desc": "Slow contact walk out of A Main, no utility."
+ },
+ "default_ancient_11": {
+  "name": "B 坡全员集结",
+  "desc": "全员守 B 坡，等待 CT 前压。",
+  "source": "translated",
+  "en_name": "Full Ramp Stack",
+  "en_desc": "Players hold Ramp, waiting for CT aggression."
+ },
+ "default_ancient_12": {
+  "name": "B 区经济局快攻",
+  "desc": "经济局从 B 坡乱冲。",
+  "source": "translated",
+  "en_name": "B Eco Rush",
+  "en_desc": "Eco chaotic rush through Ramp."
+ },
+ "default_ancient_13": {
+  "name": "默认控图 + 后期打 A",
+  "desc": "前期控图，后期协同爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Default Hold + Late A",
+  "en_desc": "Map control early, then a coordinated late A execute."
+ },
+ "default_ancient_14": {
+  "name": "慢控中路",
+  "desc": "谨慎控中、少用道具，再转天堂或红房。",
+  "source": "translated",
+  "en_name": "Slow Mid Control",
+  "en_desc": "Careful, utility-light Mid control with transition to Heaven or Red Room."
+ },
+ "default_ancient_15": {
+  "name": "后期打 A",
+  "desc": "后期时机投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Late A",
+  "en_desc": "Full utility execute onto A at the late timing."
+ },
+ "default_ancient_16": {
+  "name": "慢控中转 B",
+  "desc": "中路慢压，后期决定打 B。",
+  "source": "translated",
+  "en_name": "Slow Mid to B",
+  "en_desc": "Slow Mid pressure with late commitment to B."
+ },
+ "default_ancient_17": {
+  "name": "B 区后期接触",
+  "desc": "在 B 洞慢守，接触后爆发。",
+  "source": "translated",
+  "en_name": "B Late Contact",
+  "en_desc": "Slow hold in Cave to contact burst."
+ },
+ "default_ancient_18": {
+  "name": "A 大道潜伏",
+  "desc": "守住 A 大道，等 CT 犯错。",
+  "source": "translated",
+  "en_name": "A Lurk Main",
+  "en_desc": "Players hold A Main, waiting for CT mistakes."
+ },
+ "default_ancient_19": {
+  "name": "B 区反前压",
+  "desc": "全队深守废墟，惩罚 CT 前压。",
+  "source": "translated",
+  "en_name": "Anti Push B",
+  "en_desc": "Team stays deep in Ruins to punish CT aggression."
+ },
+ "default_ancient_20": {
+  "name": "假打 B",
+  "desc": "向 B 制造声势和假压力，随后转点真打 A。",
+  "source": "translated",
+  "en_name": "Fake B",
+  "en_desc": "Noise and fake pressure toward B, then rotate for real hit at A.",
+  "official_rule_label": "假B"
+ },
+ "default_ancient_21": {
+  "name": "B 坡慢打",
+  "desc": "强起后守住 B 坡，等 CT 先动。",
+  "source": "translated",
+  "en_name": "Slow Ramp",
+  "en_desc": "Players hold Ramp with Force Buy, waiting for CT to move first."
+ },
+ "default_ancient_22": {
+  "name": "B 区强起接触",
+  "desc": "从 B 坡静步接触进攻。",
+  "source": "translated",
+  "en_name": "B Contact Force",
+  "en_desc": "Slow contact hit through Ramp."
+ },
+ "default_ancient_23": {
+  "name": "中路堆人",
+  "desc": "全队在中路集结找对枪。",
+  "source": "translated",
+  "en_name": "Mid Stack",
+  "en_desc": "Full team group looking for duels on Mid."
+ },
+ "default_ancient_24": {
+  "name": "A 区堆人",
+  "desc": "全队堆在 A 点，预判对手爆弹。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Team stacks A site expecting an execute."
+ },
+ "default_ancient_25": {
+  "name": "控中",
+  "desc": "在中路抢空间，挑战红房和甜甜圈。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "Players take space on Mid and challenge Red Room and Donut."
+ },
+ "default_ancient_26": {
+  "name": "夹击 A",
+  "desc": "抢占中路空间，同时从 A 大道逼近 A 点。",
+  "source": "translated",
+  "en_name": "Split A",
+  "en_desc": "Team takes Mid space while approaching A through Main.",
+  "official_rule_label": "分裂 A"
+ },
+ "default_ancient_27": {
+  "name": "全面控中",
+  "desc": "烟封甜甜圈和红房，有组织地接管中路。",
+  "source": "translated",
+  "en_name": "Full Mid Domination",
+  "en_desc": "Smokes in Donut and Red Room for structured Mid takeover."
+ },
+ "default_ancient_28": {
+  "name": "控 B",
+  "desc": "守住 B 洞和中路，持续施压但不冒险。",
+  "source": "translated",
+  "en_name": "Control B",
+  "en_desc": "Hold Cave and Mid with constant map pressure but minimal risk."
+ },
+ "default_ancient_29": {
+  "name": "双重假打",
+  "desc": "前期在 A 露面，假打 B 后最后爆弹 A。",
+  "source": "translated",
+  "en_name": "Double Fake",
+  "en_desc": "Early presence on A with fake B hit and A execute at the end."
+ },
+ "default_ancient_30": {
+  "name": "静步夹击 A",
+  "desc": "经中路和 A 大道夹击 A 点，道具不多。",
+  "source": "translated",
+  "en_name": "Contact Split A",
+  "en_desc": "Split onto A through Mid and A Main without much utility."
+ },
+ "default_ancient_31": {
+  "name": "锁中",
+  "desc": "半起针对中路防守者集中对枪。",
+  "source": "translated",
+  "en_name": "Mid Lockdown",
+  "en_desc": "Focused Semi-Buy duels to punish Mid defenders."
+ },
+ "default_ancient_32": {
+  "name": "静步潜伏 B",
+  "desc": "回合押在 B 点潜伏者身上，其余人在中路和 A 制造动静。",
+  "source": "translated",
+  "en_name": "Contact Lurk B",
+  "en_desc": "Round is based on lurker's success on B Site while the rest of team making noise on Mid and A."
+ },
+ "default_ancient_33": {
+  "name": "B 洞快冲",
+  "desc": "全队从 B 洞快速集体推进。",
+  "source": "translated",
+  "en_name": "Cave Burst",
+  "en_desc": "Fast group push through Cave."
+ },
+ "default_ancient_34": {
+  "name": "B 区强起",
+  "desc": "朝 B 点打，后期再交火。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Round towards B Site with late engagement."
+ },
+ "default_ancient_35": {
+  "name": "B 区堆人",
+  "desc": "全经济局慢打 B 点。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Slow Full Eco round towards B Site.",
+  "official_rule_label": "堆"
+ },
+ "default_ancient_36": {
+  "name": "B 坡接触",
+  "desc": "全经济局靠接触从 B 坡推进。",
+  "source": "translated",
+  "en_name": "Ramp Contact",
+  "en_desc": "Contact-based Ramp push on Full Eco."
+ },
+ "default_ancient_37": {
+  "name": "B 坡前压",
+  "desc": "两名 CT 前压 B 坡，提前抓进攻方。",
+  "source": "translated",
+  "en_name": "Ramp Push",
+  "en_desc": "Two CT players push Ramp to catch the attack early."
+ },
+ "default_ancient_38": {
+  "name": "A 大道压制",
+  "desc": "开局前压 A 大道，不让对手控图。",
+  "source": "translated",
+  "en_name": "Main Collapse",
+  "en_desc": "Players push A Main at round start to deny control."
+ },
+ "default_ancient_39": {
+  "name": "中路对抗",
+  "desc": "上中路和甜甜圈协同激进控中。",
+  "source": "translated",
+  "en_name": "Mid Fight",
+  "en_desc": "Top Mid and Donut coordinated aggressive Mid control."
+ },
+ "default_ancient_40": {
+  "name": "B 区堆人",
+  "desc": "全队堆 B 点，按准备好的套路防守。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Team stacks B Site for a prepared and structured defense.",
+  "official_rule_label": "堆"
+ },
+ "default_ancient_41": {
+  "name": "B 坡回防",
+  "desc": "回合中段前压 B 坡拿信息，阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Ramp Retake",
+  "en_desc": "Players push Ramp mid-round to get information and prevent a possible attack."
+ },
+ "default_ancient_42": {
+  "name": "B 坡前压",
+  "desc": "全队一起冲 B 坡。",
+  "source": "translated",
+  "en_name": "Ramp Push",
+  "en_desc": "Players rush Ramp together."
+ },
+ "default_ancient_43": {
+  "name": "A 区静步接触",
+  "desc": "快速前压 A 大道拿早期信息。",
+  "source": "translated",
+  "en_name": "A Contact",
+  "en_desc": "Fast push onto A Main for early info."
+ },
+ "default_ancient_44": {
+  "name": "中路压出",
+  "desc": "从红房压出去打中路。",
+  "source": "translated",
+  "en_name": "Mid Crunch",
+  "en_desc": "Players push out of Red Room to fight Mid."
+ },
+ "default_ancient_45": {
+  "name": "B 坡强起",
+  "desc": "强起后在 B 坡附近打近距离站位。",
+  "source": "translated",
+  "en_name": "Ramp Force",
+  "en_desc": "Close-range Ramp setup with Force Buy"
+ },
+ "default_ancient_46": {
+  "name": "B 区强起",
+  "desc": "3 名防守者在 B 点打激进。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Aggressive play from 3 defenders on B Site"
+ },
+ "default_ancient_47": {
+  "name": "A 区经济局堆防",
+  "desc": "A 点全员堆防。",
+  "source": "translated",
+  "en_name": "A Eco Stack",
+  "en_desc": "Full A Site stack."
+ },
+ "default_ancient_48": {
+  "name": "B 区经济局堆防",
+  "desc": "B 点全员堆防。",
+  "source": "translated",
+  "en_name": "B Eco Stack",
+  "en_desc": "Full B Site stack."
+ },
+ "default_ancient_49": {
+  "name": "A 区保守防守",
+  "desc": "包点深位防守，前期不探头。",
+  "source": "translated",
+  "en_name": "Passive A Hold",
+  "en_desc": "Deep defensive setup on site with no early peeks."
+ },
+ "default_ancient_50": {
+  "name": "B 区稳守",
+  "desc": "B 点选手站深位，求最大安全。",
+  "source": "translated",
+  "en_name": "B Safe Hold",
+  "en_desc": "Players on B Site hold from deep angles for maximum safety."
+ },
+ "default_ancient_51": {
+  "name": "中路保守站位",
+  "desc": "红房和甜甜圈稳守，不打早期对枪。",
+  "source": "translated",
+  "en_name": "Passive Mid Setup",
+  "en_desc": "Red Room and Donut play safely without taking early duels."
+ },
+ "default_ancient_52": {
+  "name": "A 区交叉火力",
+  "desc": "CT 区、神庙和甜甜圈构成三角交叉火力。",
+  "source": "translated",
+  "en_name": "A Crossfire Setup",
+  "en_desc": "CT, Temple and Donut establish a strong three-way crossfire."
+ },
+ "default_ancient_53": {
+  "name": "B 区回防",
+  "desc": "CT 守 B 点后方，宁可回防 B 也不早期对枪。",
+  "source": "translated",
+  "en_name": "Retake B",
+  "en_desc": "CT hold Back Site and prefer to retake B rather than fight early."
+ },
+ "default_ancient_54": {
+  "name": "A 区龟缩",
+  "desc": "包点打深位偏角，不探头。",
+  "source": "translated",
+  "en_name": "A Site Turtle",
+  "en_desc": "Deep off-angles on the site, no peeks."
+ },
+ "default_ancient_55": {
+  "name": "防偷人站位",
+  "desc": "在合适时机控住天堂。",
+  "source": "translated",
+  "en_name": "Anti-Lurk Setup",
+  "en_desc": "Focus on controlling Heaven in right timing."
+ },
+ "default_ancient_56": {
+  "name": "A 区堆人",
+  "desc": "半起时全队围绕 A 点组织防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players group around A Site to organize defense based on Semi-Buy."
+ },
+ "default_ancient_57": {
+  "name": "B 坡偏角位",
+  "desc": "在 B 坡旁边卡偏角，出其不意。",
+  "source": "translated",
+  "en_name": "Ramp Off-Angle",
+  "en_desc": "Players take angle next to Ramp to surprise opponent."
+ },
+ "default_ancient_58": {
+  "name": "守甜甜圈",
+  "desc": "经济差时加强甜甜圈。",
+  "source": "translated",
+  "en_name": "Donut Hold",
+  "en_desc": "Strengthening on Donut in conditions of poor buy."
+ },
+ "default_ancient_59": {
+  "name": "B 区堆人",
+  "desc": "全队堆 B 点。",
+  "source": "translated",
+  "en_name": "B Stack",
+  "en_desc": "Players stack on B Site."
+ },
+ "default_ancient_60": {
+  "name": "A 区全员集结",
+  "desc": "全员在 A 点站位，准备迎接进攻。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "All the players hold positions on A Site preparing for attack."
+ },
+ "default_ancient_61": {
+  "name": "控中",
+  "desc": "CT 控红房和甜甜圈，稳住中路。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "CT play Red Room and Donut to stabilize Mid control."
+ },
+ "default_ancient_62": {
+  "name": "保守控图",
+  "desc": "两个包点和中路都保守防守。",
+  "source": "translated",
+  "en_name": "Passive Control",
+  "en_desc": "Players play passive defense on both bomb sites and Mid."
+ },
+ "default_ancient_63": {
+  "name": "B 区保守 + B 洞",
+  "desc": "B 点选手深守，B 洞方向压中路。",
+  "source": "translated",
+  "en_name": "B Passive + Cave",
+  "en_desc": "B players stay deep while Cave pressures Mid."
+ },
+ "default_ancient_64": {
+  "name": "控中",
+  "desc": "靠 B 洞和甜甜圈轮转控中。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "Mid is controlled through Cave and Donut rotations."
+ },
+ "default_ancient_65": {
+  "name": "轮转控图",
+  "desc": "甜甜圈和红房选手在 A 点与中路间积极轮转。",
+  "source": "translated",
+  "en_name": "Rotation Control",
+  "en_desc": "Donut and Red Room players rotate actively between A Site and Mid."
+ },
+ "default_ancient_66": {
+  "name": "B 坡前压",
+  "desc": "全队一起前压 B 坡。",
+  "source": "translated",
+  "en_name": "Ramp Push",
+  "en_desc": "Players push Ramp together."
+ },
+ "default_ancient_67": {
+  "name": "A 区堆人",
+  "desc": "半起时全队堆 A 点加强防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players stack on A Site to strengthen defense in Semi-Buy situation."
+ },
+ "default_ancient_68": {
+  "name": "积极控中",
+  "desc": "全队积极控中，拿信息并阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Active Mid",
+  "en_desc": "Team actively plays on Mid to get the information and prevent the possible attack."
+ },
+ "default_ancient_69": {
+  "name": "中路强起",
+  "desc": "强起后在中路附近架交叉火力。",
+  "source": "translated",
+  "en_name": "Mid Force",
+  "en_desc": "Force-Buy crossfire around Mid."
+ },
+ "default_ancient_70": {
+  "name": "B 坡堆人",
+  "desc": "多名 CT 守在 B 坡附近，专防 B。",
+  "source": "translated",
+  "en_name": "Ramp Stack",
+  "en_desc": "Anti-B setup with multiple CT players around Ramp."
+ },
+ "default_ancient_71": {
+  "name": "A 区深位经济局",
+  "desc": "CT 在 A 点深位架枪，不探头。",
+  "source": "translated",
+  "en_name": "Deep Eco A",
+  "en_desc": "CT players hold deep angles on A without peeking."
+ },
+ "default_ancient_72": {
+  "name": "B 区经济局",
+  "desc": "B 点经济局堆防，把差经济的收益最大化。",
+  "source": "translated",
+  "en_name": "B Eco",
+  "en_desc": "B Site Eco stack to get the maximum result from poor buy."
+ },
+ "default_dust_1": {
+  "name": "A 区快攻",
+  "desc": "从 A 大快速冲点。",
+  "source": "translated",
+  "en_name": "Fast A",
+  "en_desc": "A quick burst through Long."
+ },
+ "default_dust_2": {
+  "name": "B 区静步接触",
+  "desc": "在 B 洞静步摸进，一接触就立刻爆发强攻。",
+  "source": "translated",
+  "en_name": "B Contact",
+  "en_desc": "Silent approach in Tunnel, instant explosive push on the first contact."
+ },
+ "default_dust_3": {
+  "name": "A 区全员集结",
+  "desc": "从 A 大和 A 小两路投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "Full utility execute onto A with players from Long and from Short."
+ },
+ "default_dust_4": {
+  "name": "中路快攻",
+  "desc": "迅速控下中路，再快速合围 A 小。",
+  "source": "translated",
+  "en_name": "Fast Mid",
+  "en_desc": "Immediate Mid control with fast collapse onto Short.",
+  "official_rule_label": "快速中速"
+ },
+ "default_dust_5": {
+  "name": "夹击 B",
+  "desc": "主攻 B 洞，同时分一路走中路夹击。",
+  "source": "translated",
+  "en_name": "Split B",
+  "en_desc": "Players hit Tunnel while splitting through Mid.",
+  "official_rule_label": "分裂 B"
+ },
+ "default_dust_6": {
+  "name": "半起快攻 A",
+  "desc": "经 Box 快速推进，专打近距离对枪。",
+  "source": "translated",
+  "en_name": "Poor buy Rush A",
+  "en_desc": "Fast push through Box - focus on close-range duels."
+ },
+ "default_dust_7": {
+  "name": "中路接触",
+  "desc": "在中路找早期对枪，同时有人在 B 附近潜伏等转点。",
+  "source": "translated",
+  "en_name": "Mid Contact",
+  "en_desc": "Players peek Mid for early duels and lurking around B for rotations."
+ },
+ "default_dust_8": {
+  "name": "A 区回马枪",
+  "desc": "先在 A 制造假压力，退回后再突然杀回。",
+  "source": "translated",
+  "en_name": "Double Pump A",
+  "en_desc": "Fake pressure on A, fall back and then return for a sudden hit."
+ },
+ "default_dust_9": {
+  "name": "B 区强起集结",
+  "desc": "全队集结强打 B 点。",
+  "source": "translated",
+  "en_name": "B Force Stack",
+  "en_desc": "Full team hit onto B."
+ },
+ "default_dust_10": {
+  "name": "A 区强起接触",
+  "desc": "从 Box 和上中路静步慢摸接触，不用道具。",
+  "source": "translated",
+  "en_name": "A Contact Force",
+  "en_desc": "Slow contact walk out of Box and Top Mid, no utility."
+ },
+ "default_dust_11": {
+  "name": "全员守位",
+  "desc": "五人全部守位，等待 CT 前压。",
+  "source": "translated",
+  "en_name": "Hold Stack",
+  "en_desc": "All five players hold positions, waiting for CT aggression."
+ },
+ "default_dust_12": {
+  "name": "B 区经济局快攻",
+  "desc": "经济局从 B 洞乱冲。",
+  "source": "translated",
+  "en_name": "B Eco Rush",
+  "en_desc": "Eco chaotic rush through Tunnel."
+ },
+ "default_dust_13": {
+  "name": "默认控图 + 后期打 A",
+  "desc": "前期控图，后期协同爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Default Hold + Late A",
+  "en_desc": "Map control early, then a coordinated late A execute."
+ },
+ "default_dust_14": {
+  "name": "慢控中路",
+  "desc": "谨慎控中、少用道具，再转 A 小或下中。",
+  "source": "translated",
+  "en_name": "Slow Mid Control",
+  "en_desc": "Careful, utility-light Mid control with transition to Short or Lower."
+ },
+ "default_dust_15": {
+  "name": "后期打 A",
+  "desc": "后期时机投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Late A",
+  "en_desc": "Full utility execute onto A at the late timing."
+ },
+ "default_dust_16": {
+  "name": "慢控中转 B",
+  "desc": "中路慢压，后期决定打 B。",
+  "source": "translated",
+  "en_name": "Slow Mid to B",
+  "en_desc": "Slow Mid pressure with late commitment to B."
+ },
+ "default_dust_17": {
+  "name": "B 区后期接触",
+  "desc": "在 B 洞慢守，接触后爆发。",
+  "source": "translated",
+  "en_name": "B Late Contact",
+  "en_desc": "Slow hold in Tunnel to contact burst."
+ },
+ "default_dust_18": {
+  "name": "A 区潜伏",
+  "desc": "守住 Box，等 CT 犯错。",
+  "source": "translated",
+  "en_name": "A Lurk",
+  "en_desc": "Players hold Box, waiting for CT mistakes."
+ },
+ "default_dust_19": {
+  "name": "B 区反前压",
+  "desc": "全队深守 B 洞，惩罚 CT 前压。",
+  "source": "translated",
+  "en_name": "Anti Push B",
+  "en_desc": "Team stays deep in Tunnel to punish CT aggression."
+ },
+ "default_dust_20": {
+  "name": "假打 B",
+  "desc": "向 B 制造声势和假压力，随后转点真打 A。",
+  "source": "translated",
+  "en_name": "Fake B",
+  "en_desc": "Noise and fake pressure toward B, then rotate for real hit at A.",
+  "official_rule_label": "假B"
+ },
+ "default_dust_21": {
+  "name": "慢节奏守位",
+  "desc": "强起后全员守上中路，等 CT 先动。",
+  "source": "translated",
+  "en_name": "Slow Hold",
+  "en_desc": "All players hold Top Mid with Force Buy, waiting for CT to move first."
+ },
+ "default_dust_22": {
+  "name": "B 区强起接触",
+  "desc": "从 B 洞静步接触进攻。",
+  "source": "translated",
+  "en_name": "B Contact Force",
+  "en_desc": "Slow contact hit through Tunnel."
+ },
+ "default_dust_23": {
+  "name": "中路堆人",
+  "desc": "全队在中路集结找对枪。",
+  "source": "translated",
+  "en_name": "Mid Stack",
+  "en_desc": "Full team group looking for duels on Mid."
+ },
+ "default_dust_24": {
+  "name": "A 区堆人",
+  "desc": "全队堆在 A 点，预判对手爆弹。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Team stacks A site expecting an execute."
+ },
+ "default_dust_25": {
+  "name": "控中",
+  "desc": "在中路抢空间，挑战中门和 A 小。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "Players take space on Mid and challenge Doors and Short."
+ },
+ "default_dust_26": {
+  "name": "夹击 A",
+  "desc": "抢占中路空间，同时从 A 大逼近 A 点。",
+  "source": "translated",
+  "en_name": "Split A",
+  "en_desc": "Players take Mid space while approaching A through Long.",
+  "official_rule_label": "分裂 A"
+ },
+ "default_dust_27": {
+  "name": "全面控中",
+  "desc": "烟封中门，有组织地接管中路。",
+  "source": "translated",
+  "en_name": "Full Mid Domination",
+  "en_desc": "Smoke in Doors for structured Mid takeover."
+ },
+ "default_dust_28": {
+  "name": "控 B",
+  "desc": "守住 B 洞和中路，持续施压但不冒险。",
+  "source": "translated",
+  "en_name": "Control B",
+  "en_desc": "Hold Tunnel and Mid with constant map pressure but minimal risk."
+ },
+ "default_dust_29": {
+  "name": "双重假打",
+  "desc": "前期在 A 露面，假打 B 后最后爆弹 A。",
+  "source": "translated",
+  "en_name": "Double Fake",
+  "en_desc": "Early presence on A with fake B hit and A execute at the end."
+ },
+ "default_dust_30": {
+  "name": "静步夹击 A",
+  "desc": "经中路和 A 大夹击 A 点，道具不多。",
+  "source": "translated",
+  "en_name": "Contact Split A",
+  "en_desc": "Split onto A through Mid and Long without much utility."
+ },
+ "default_dust_31": {
+  "name": "锁中",
+  "desc": "半起针对中路防守者集中对枪。",
+  "source": "translated",
+  "en_name": "Mid Lockdown",
+  "en_desc": "Focused Semi-Buy duels to punish Mid defenders."
+ },
+ "default_dust_32": {
+  "name": "静步潜伏 B",
+  "desc": "回合押在 B 点潜伏者身上，其余人在中路和 A 制造动静。",
+  "source": "translated",
+  "en_name": "Contact Lurk B",
+  "en_desc": "Round is based on lurker's success on B Site while the rest of team making noise on Mid and A."
+ },
+ "default_dust_33": {
+  "name": "A 小快冲",
+  "desc": "全队从 A 小快速集体推进。",
+  "source": "translated",
+  "en_name": "Short Burst",
+  "en_desc": "Fast group push through Short."
+ },
+ "default_dust_34": {
+  "name": "B 区强起",
+  "desc": "朝 B 点打，后期再交火。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Round towards B Site with late engagement."
+ },
+ "default_dust_35": {
+  "name": "B 区堆人",
+  "desc": "全经济局慢打 B 点。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Slow Full Eco round towards B Site.",
+  "official_rule_label": "堆"
+ },
+ "default_dust_36": {
+  "name": "Box 接触",
+  "desc": "全经济局靠接触从 A 大推进。",
+  "source": "translated",
+  "en_name": "Box Contact",
+  "en_desc": "Contact-based Long push on Full Eco."
+ },
+ "default_dust_37": {
+  "name": "Box 前压",
+  "desc": "CT 前压 Box，提前抓进攻方。",
+  "source": "translated",
+  "en_name": "Box Push",
+  "en_desc": "CT players push Box to catch the attack early."
+ },
+ "default_dust_38": {
+  "name": "A 小压制",
+  "desc": "开局前压 A 小，不让对手控图。",
+  "source": "translated",
+  "en_name": "Short Collapse",
+  "en_desc": "Players push Short at round start to deny control."
+ },
+ "default_dust_39": {
+  "name": "中路对抗",
+  "desc": "中门和 A 小协同激进控中。",
+  "source": "translated",
+  "en_name": "Mid Fight",
+  "en_desc": "Doors and Short coordinated aggressive Mid control."
+ },
+ "default_dust_40": {
+  "name": "B 区堆人",
+  "desc": "全队堆 B 点，按准备好的套路防守。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Players stack on B Site for a prepared and structured defense.",
+  "official_rule_label": "堆"
+ },
+ "default_dust_41": {
+  "name": "Box 回防",
+  "desc": "回合中段前压 Box 拿信息，阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Box Retake",
+  "en_desc": "Players push Box mid-round to get information and prevent a possible attack."
+ },
+ "default_dust_42": {
+  "name": "A 小前压",
+  "desc": "全队一起冲 A 小。",
+  "source": "translated",
+  "en_name": "Short Push",
+  "en_desc": "Team rush Short together."
+ },
+ "default_dust_43": {
+  "name": "A 区静步接触",
+  "desc": "快速前压 A 大拿早期信息。",
+  "source": "translated",
+  "en_name": "A Contact",
+  "en_desc": "Fast push onto Long for early info."
+ },
+ "default_dust_44": {
+  "name": "B 洞压出",
+  "desc": "从 B 洞压出去打中路。",
+  "source": "translated",
+  "en_name": "Tunnel Crunch",
+  "en_desc": "Players push out of Tunnel to fight Mid."
+ },
+ "default_dust_45": {
+  "name": "A 大强起",
+  "desc": "强起后在 A 大打近距离站位。",
+  "source": "translated",
+  "en_name": "Long Force",
+  "en_desc": "Close-range Long setup with Force Buy"
+ },
+ "default_dust_46": {
+  "name": "B 区强起",
+  "desc": "防守方在 B 点打激进。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Aggressive play from defenders on B Site"
+ },
+ "default_dust_47": {
+  "name": "A 区经济局堆防",
+  "desc": "A 点全员堆防。",
+  "source": "translated",
+  "en_name": "A Eco Stack",
+  "en_desc": "Full A Site stack."
+ },
+ "default_dust_48": {
+  "name": "B 区经济局堆防",
+  "desc": "B 点全员堆防。",
+  "source": "translated",
+  "en_name": "B Eco Stack",
+  "en_desc": "Full B Site stack."
+ },
+ "default_dust_49": {
+  "name": "A 区保守防守",
+  "desc": "包点深位防守，前期不探头。",
+  "source": "translated",
+  "en_name": "Passive A Hold",
+  "en_desc": "Deep defensive setup on site with no early peeks."
+ },
+ "default_dust_50": {
+  "name": "B 区稳守",
+  "desc": "B 点选手站深位，求最大安全。",
+  "source": "translated",
+  "en_name": "B Safe Hold",
+  "en_desc": "Players on B Site hold from deep angles for maximum safety."
+ },
+ "default_dust_51": {
+  "name": "中路保守站位",
+  "desc": "中门和 A 小稳守，不打早期对枪。",
+  "source": "translated",
+  "en_name": "Passive Mid Setup",
+  "en_desc": "Doors and Short play safely without taking early duels."
+ },
+ "default_dust_52": {
+  "name": "A 区交叉火力",
+  "desc": "CT 区、A 小和车位构成三角交叉火力。",
+  "source": "translated",
+  "en_name": "A Crossfire Setup",
+  "en_desc": "CT, Short and Car establish a strong three-way crossfire."
+ },
+ "default_dust_53": {
+  "name": "B 区回防",
+  "desc": "CT 守中路，宁可回防 B 也不早期对枪。",
+  "source": "translated",
+  "en_name": "Retake B",
+  "en_desc": "CT hold Mid and prefer to retake B rather than fight early."
+ },
+ "default_dust_54": {
+  "name": "A 区龟缩",
+  "desc": "包点打深位偏角，不探头。",
+  "source": "translated",
+  "en_name": "A Site Turtle",
+  "en_desc": "Deep off-angles on the site, no peeks."
+ },
+ "default_dust_55": {
+  "name": "防偷人站位",
+  "desc": "在合适时机控住下中。",
+  "source": "translated",
+  "en_name": "Anti-Lurk Setup",
+  "en_desc": "Focus on controlling Lower in right timing."
+ },
+ "default_dust_56": {
+  "name": "A 区堆人",
+  "desc": "半起时全队围绕 A 点组织防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players group around A Site to organize defense based on Semi-Buy."
+ },
+ "default_dust_57": {
+  "name": "Box 偏角位",
+  "desc": "在 Box 旁边卡偏角，出其不意。",
+  "source": "translated",
+  "en_name": "Box Off-Angle",
+  "en_desc": "Players take angle next to Box to surprise opponent."
+ },
+ "default_dust_58": {
+  "name": "守 A 小",
+  "desc": "经济差时加强 A 小。",
+  "source": "translated",
+  "en_name": "Short Hold",
+  "en_desc": "Strengthening on Short in conditions of poor buy."
+ },
+ "default_dust_59": {
+  "name": "B 区堆人",
+  "desc": "4 人堆 B 点。",
+  "source": "translated",
+  "en_name": "B Stack",
+  "en_desc": "4 players stack on B Site."
+ },
+ "default_dust_60": {
+  "name": "A 区全员集结",
+  "desc": "全员在 A 点站位，准备迎接进攻。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "All the players hold positions on A Site preparing for attack."
+ },
+ "default_dust_61": {
+  "name": "控中",
+  "desc": "CT 控中门和 A 小，稳住中路。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "CT play Doors and Short to stabilize Mid control."
+ },
+ "default_dust_62": {
+  "name": "保守控图",
+  "desc": "两个包点和中路都保守防守。",
+  "source": "translated",
+  "en_name": "Passive Control",
+  "en_desc": "Players play passive defense on both bomb sites and Mid."
+ },
+ "default_dust_63": {
+  "name": "B 区保守 + 中路",
+  "desc": "B 点选手深守，A 小和中门压中路。",
+  "source": "translated",
+  "en_name": "B Passive + Mid",
+  "en_desc": "B players stay deep while Short and Doors pressures Mid."
+ },
+ "default_dust_64": {
+  "name": "控中门",
+  "desc": "靠 B 洞和 A 小轮转控中。",
+  "source": "translated",
+  "en_name": "Doors Control",
+  "en_desc": "Mid is controlled through Tunnel and Short rotations."
+ },
+ "default_dust_65": {
+  "name": "轮转控图",
+  "desc": "A 小和 B 门选手在 A 点与中路间积极轮转。",
+  "source": "translated",
+  "en_name": "Rotation Control",
+  "en_desc": "Short and B Doors players rotate actively between A Site and Mid."
+ },
+ "default_dust_66": {
+  "name": "A 小前压",
+  "desc": "全队一起前压 A 小。",
+  "source": "translated",
+  "en_name": "Short Push",
+  "en_desc": "Players push Short together."
+ },
+ "default_dust_67": {
+  "name": "A 区堆人",
+  "desc": "半起时全队堆 A 点加强防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players stack on A Site to strengthen defense in Semi-Buy situation."
+ },
+ "default_dust_68": {
+  "name": "积极控中",
+  "desc": "多数人积极控中，拿信息并阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Active Mid",
+  "en_desc": "Most of players actively play on Mid to get the information and prevent the possible attack."
+ },
+ "default_dust_69": {
+  "name": "A 小强起",
+  "desc": "强起后在 A 小附近架交叉火力。",
+  "source": "translated",
+  "en_name": "Short Force",
+  "en_desc": "Force-Buy crossfire around Short."
+ },
+ "default_dust_70": {
+  "name": "Box 堆人",
+  "desc": "多名 CT 守在 Box 附近，专防 A。",
+  "source": "translated",
+  "en_name": "Box Stack",
+  "en_desc": "Anti-A setup with multiple CT players around Box."
+ },
+ "default_dust_71": {
+  "name": "A 区深位经济局",
+  "desc": "CT 在 A 点深位架枪，不探头。",
+  "source": "translated",
+  "en_name": "Deep Eco A",
+  "en_desc": "CT players hold deep angles on A without peeking."
+ },
+ "default_dust_72": {
+  "name": "B 区经济局",
+  "desc": "B 点经济局堆防，把差经济的收益最大化。",
+  "source": "translated",
+  "en_name": "B Eco",
+  "en_desc": "B Site Eco stack to get the maximum result from poor buy."
+ },
+ "default_inferno_1": {
+  "name": "A 区快攻",
+  "desc": "经中路和二楼快速冲 A。",
+  "source": "translated",
+  "en_name": "Fast A",
+  "en_desc": "A quick burst through Mid + Apartments."
+ },
+ "default_inferno_2": {
+  "name": "B 区静步接触",
+  "desc": "在香蕉道静步摸进，一接触就立刻爆发强攻。",
+  "source": "translated",
+  "en_name": "B Contact",
+  "en_desc": "Silent approach on Banana, instant explosive push on the first contact."
+ },
+ "default_inferno_3": {
+  "name": "A 区全员集结",
+  "desc": "从中路和二楼两路投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "Full utility execute onto A with players from Mid and from Apartments."
+ },
+ "default_inferno_4": {
+  "name": "中路快攻",
+  "desc": "迅速控下中路，再快速合围 A 小。",
+  "source": "translated",
+  "en_name": "Fast Mid",
+  "en_desc": "Immediate Mid control with fast collapse onto Short.",
+  "official_rule_label": "快速中速"
+ },
+ "default_inferno_5": {
+  "name": "夹击 A",
+  "desc": "主攻二楼，同时分一路走 A 小夹击。",
+  "source": "translated",
+  "en_name": "Split A",
+  "en_desc": "Players hit Apartments while splitting through Short.",
+  "official_rule_label": "分裂 A"
+ },
+ "default_inferno_6": {
+  "name": "半起快攻 A",
+  "desc": "从中路快速推进，专打近距离对枪。",
+  "source": "translated",
+  "en_name": "Poor buy Rush A",
+  "en_desc": "Fast push through Mid - focus on close-range duels."
+ },
+ "default_inferno_7": {
+  "name": "中路接触",
+  "desc": "在中路找早期对枪，同时有人在 B 附近潜伏等转点。",
+  "source": "translated",
+  "en_name": "Mid Contact",
+  "en_desc": "Players peek Mid for early duels and lurking around B for rotations."
+ },
+ "default_inferno_8": {
+  "name": "A 区回马枪",
+  "desc": "先在 A 制造假压力，退回后再突然杀回。",
+  "source": "translated",
+  "en_name": "Double Pump A",
+  "en_desc": "Fake pressure on A, fall back and then return for a sudden hit."
+ },
+ "default_inferno_9": {
+  "name": "B 区强起集结",
+  "desc": "全队用手枪集结强打 B 点。",
+  "source": "translated",
+  "en_name": "B Force Stack",
+  "en_desc": "Full team hit onto B with pistols."
+ },
+ "default_inferno_10": {
+  "name": "A 区强起接触",
+  "desc": "从二楼和 A 小静步慢摸接触，不用道具。",
+  "source": "translated",
+  "en_name": "A Contact Force",
+  "en_desc": "Slow contact walk out of Apartments and Short, no utility."
+ },
+ "default_inferno_11": {
+  "name": "香蕉道全员集结",
+  "desc": "五人全部守香蕉道，等待 CT 前压。",
+  "source": "translated",
+  "en_name": "Full Banana Stack",
+  "en_desc": "All five players hold Banana, waiting for CT aggression."
+ },
+ "default_inferno_12": {
+  "name": "B 区经济局快攻",
+  "desc": "经济局乱冲。",
+  "source": "translated",
+  "en_name": "B Eco Rush",
+  "en_desc": "Eco chaotic rush."
+ },
+ "default_inferno_13": {
+  "name": "默认控图 + 后期打 A",
+  "desc": "前期控图，后期协同爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Default Hold + Late A",
+  "en_desc": "Map control early, then a coordinated late A execute."
+ },
+ "default_inferno_14": {
+  "name": "慢控中路",
+  "desc": "谨慎控中、少用道具，再转 A 小或香蕉道。",
+  "source": "translated",
+  "en_name": "Slow Mid Control",
+  "en_desc": "Careful, utility-light Mid control with transition to Short or Banana."
+ },
+ "default_inferno_15": {
+  "name": "后期打 A",
+  "desc": "后期时机投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Late A",
+  "en_desc": "Full utility execute onto A at the late timing."
+ },
+ "default_inferno_16": {
+  "name": "慢控中转 B",
+  "desc": "中路慢压，后期决定打 B。",
+  "source": "translated",
+  "en_name": "Slow Mid to B",
+  "en_desc": "Slow Mid pressure with late commitment to B."
+ },
+ "default_inferno_17": {
+  "name": "B 区后期接触",
+  "desc": "在香蕉道慢守，接触后爆发。",
+  "source": "translated",
+  "en_name": "B Late Contact",
+  "en_desc": "Slow hold on Banana to contact burst."
+ },
+ "default_inferno_18": {
+  "name": "二楼潜伏",
+  "desc": "一人守二楼等 CT 犯错，其余人默认站位。",
+  "source": "translated",
+  "en_name": "A Lurk Apartments",
+  "en_desc": "One player holds Apartments, waiting for CT mistakes while others hold defaults."
+ },
+ "default_inferno_19": {
+  "name": "B 区反前压",
+  "desc": "全队深守香蕉道，惩罚 CT 前压。",
+  "source": "translated",
+  "en_name": "Anti Push B",
+  "en_desc": "Team stays deep on Banana to punish CT aggression."
+ },
+ "default_inferno_20": {
+  "name": "假打 B",
+  "desc": "向 B 制造声势和假压力，随后转点真打 A。",
+  "source": "translated",
+  "en_name": "Fake B",
+  "en_desc": "Noise and fake pressure toward B, then rotate for real hit at A.",
+  "official_rule_label": "假B"
+ },
+ "default_inferno_21": {
+  "name": "中路慢打",
+  "desc": "强起后全员守中路，等 CT 先动。",
+  "source": "translated",
+  "en_name": "Slow Mid",
+  "en_desc": "All players hold Mid with Force Buy, waiting for CT to move first."
+ },
+ "default_inferno_22": {
+  "name": "B 区强起接触",
+  "desc": "从香蕉道静步接触进攻。",
+  "source": "translated",
+  "en_name": "B Contact Force",
+  "en_desc": "Slow contact hit from Banana."
+ },
+ "default_inferno_23": {
+  "name": "中路堆人",
+  "desc": "全队在中路集结找对枪。",
+  "source": "translated",
+  "en_name": "Mid Stack",
+  "en_desc": "Full team group looking for duels on Mid."
+ },
+ "default_inferno_24": {
+  "name": "A 区堆人",
+  "desc": "全队堆在 A 点，预判对手爆弹。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Team stacks A site expecting an execute."
+ },
+ "default_inferno_25": {
+  "name": "控中",
+  "desc": "在中路抢空间，挑战 A 小和二楼。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "Players take space on Mid and challenge Short and Apartments."
+ },
+ "default_inferno_26": {
+  "name": "夹击 A",
+  "desc": "抢占中路空间，同时从二楼逼近 A 点。",
+  "source": "translated",
+  "en_name": "Split A",
+  "en_desc": "Players take Mid space while approaching A through Apartments.",
+  "official_rule_label": "分裂 A"
+ },
+ "default_inferno_27": {
+  "name": "全面控中",
+  "desc": "烟封香蕉道和 A 长，有组织地接管中路。",
+  "source": "translated",
+  "en_name": "Full Mid Domination",
+  "en_desc": "Smokes on Banana and Long for structured Mid takeover."
+ },
+ "default_inferno_28": {
+  "name": "控 B",
+  "desc": "守住香蕉道和中路，持续施压但不冒险。",
+  "source": "translated",
+  "en_name": "Control B",
+  "en_desc": "Hold Banana and Mid with constant map pressure but minimal risk."
+ },
+ "default_inferno_29": {
+  "name": "双重假打",
+  "desc": "前期在 A 露面，假打 B 后最后爆弹 A。",
+  "source": "translated",
+  "en_name": "Double Fake",
+  "en_desc": "Early presence on A with fake B hit and A execute at the end."
+ },
+ "default_inferno_30": {
+  "name": "静步夹击 A",
+  "desc": "经中路和二楼夹击 A 点，道具不多。",
+  "source": "translated",
+  "en_name": "Contact Split A",
+  "en_desc": "Split onto A through Mid and Apartments without much utility."
+ },
+ "default_inferno_31": {
+  "name": "锁中",
+  "desc": "半起针对中路防守者集中对枪。",
+  "source": "translated",
+  "en_name": "Mid Lockdown",
+  "en_desc": "Focused Semi-Buy duels to punish Mid defenders."
+ },
+ "default_inferno_32": {
+  "name": "静步潜伏 B",
+  "desc": "回合押在 B 点潜伏者身上，其余人在中路和 A 制造动静。",
+  "source": "translated",
+  "en_name": "Contact Lurk B",
+  "en_desc": "Round is based on lurker's success on B Site while the rest of team making noise on Mid and A."
+ },
+ "default_inferno_33": {
+  "name": "A 小快冲",
+  "desc": "全队从 A 小快速集体推进。",
+  "source": "translated",
+  "en_name": "Short Burst",
+  "en_desc": "Fast group push through Short."
+ },
+ "default_inferno_34": {
+  "name": "B 区强起",
+  "desc": "朝 B 点打，后期再交火。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Round towards B Site with late engagement."
+ },
+ "default_inferno_35": {
+  "name": "B 区堆人",
+  "desc": "全经济局慢打 B 点。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Slow Full Eco round towards B Site.",
+  "official_rule_label": "堆"
+ },
+ "default_inferno_36": {
+  "name": "中路接触",
+  "desc": "全经济局靠接触从中路推进。",
+  "source": "translated",
+  "en_name": "Mid Contact",
+  "en_desc": "Contact-based Mid push on Full Eco."
+ },
+ "default_inferno_37": {
+  "name": "中路前压",
+  "desc": "CT 前压中路，提前抓进攻方。",
+  "source": "translated",
+  "en_name": "Mid Push",
+  "en_desc": "CT players push Mid to catch the attack early."
+ },
+ "default_inferno_38": {
+  "name": "二楼压制",
+  "desc": "开局前压二楼，不让对手控图。",
+  "source": "translated",
+  "en_name": "Apartments Collapse",
+  "en_desc": "Players push Apartments at round start to deny control."
+ },
+ "default_inferno_39": {
+  "name": "中路对抗",
+  "desc": "协同激进控中。",
+  "source": "translated",
+  "en_name": "Mid Fight",
+  "en_desc": "Coordinated aggressive Mid control."
+ },
+ "default_inferno_40": {
+  "name": "B 区堆人",
+  "desc": "全队堆 B 点，按准备好的套路防守。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Players stack on B Site for a prepared and structured defense.",
+  "official_rule_label": "堆"
+ },
+ "default_inferno_41": {
+  "name": "中路回防",
+  "desc": "回合中段前压中路拿信息，阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Mid Retake",
+  "en_desc": "Players push Mid mid-round to get information and prevent a possible attack."
+ },
+ "default_inferno_42": {
+  "name": "香蕉道前压",
+  "desc": "全队一起冲香蕉道。",
+  "source": "translated",
+  "en_name": "Banana Push",
+  "en_desc": "Players rush Banana together."
+ },
+ "default_inferno_43": {
+  "name": "A 区静步接触",
+  "desc": "快速前压二楼拿早期信息。",
+  "source": "translated",
+  "en_name": "A Contact",
+  "en_desc": "Fast push in Apartments for early info."
+ },
+ "default_inferno_44": {
+  "name": "中路压出",
+  "desc": "全队压出去打中路。",
+  "source": "translated",
+  "en_name": "Mid Crunch",
+  "en_desc": "Players push to fight Mid."
+ },
+ "default_inferno_45": {
+  "name": "中路强起",
+  "desc": "强起后在 A 长和 A 小打近距离站位。",
+  "source": "translated",
+  "en_name": "Mid Force",
+  "en_desc": "Close-range Long + Short setup with Force Buy"
+ },
+ "default_inferno_46": {
+  "name": "B 区强起",
+  "desc": "防守方在 B 点打激进。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Aggressive play from defenders on B Site"
+ },
+ "default_inferno_47": {
+  "name": "A 区经济局堆防",
+  "desc": "A 点全员堆防。",
+  "source": "translated",
+  "en_name": "A Eco Stack",
+  "en_desc": "Full A Site stack."
+ },
+ "default_inferno_48": {
+  "name": "B 区经济局堆防",
+  "desc": "B 点全员堆防。",
+  "source": "translated",
+  "en_name": "B Eco Stack",
+  "en_desc": "Full B Site stack."
+ },
+ "default_inferno_49": {
+  "name": "A 区保守防守",
+  "desc": "包点深位防守，前期不探头。",
+  "source": "translated",
+  "en_name": "Passive A Hold",
+  "en_desc": "Deep defensive setup on site with no early peeks."
+ },
+ "default_inferno_50": {
+  "name": "B 区稳守",
+  "desc": "B 点选手站深位，求最大安全。",
+  "source": "translated",
+  "en_name": "B Safe Hold",
+  "en_desc": "Players on B Site hold from deep angles for maximum safety."
+ },
+ "default_inferno_51": {
+  "name": "中路保守站位",
+  "desc": "中路稳守，不打早期对枪。",
+  "source": "translated",
+  "en_name": "Passive Mid Setup",
+  "en_desc": "Mid play safely without taking early duels."
+ },
+ "default_inferno_52": {
+  "name": "A 区交叉火力",
+  "desc": "图书馆、包点和坑位构成三角交叉火力。",
+  "source": "translated",
+  "en_name": "A Crossfire Setup",
+  "en_desc": "Library, Site and Pit establish a strong three-way crossfire."
+ },
+ "default_inferno_53": {
+  "name": "B 区回防",
+  "desc": "守教堂和 CT 区，宁可回防 B 也不早期对枪。",
+  "source": "translated",
+  "en_name": "Retake B",
+  "en_desc": "Players hold Church + CT and prefer to retake B rather than fight early."
+ },
+ "default_inferno_54": {
+  "name": "A 区龟缩",
+  "desc": "包点打深位偏角，不探头。",
+  "source": "translated",
+  "en_name": "A Site Turtle",
+  "en_desc": "Deep off-angles on the site, no peeks."
+ },
+ "default_inferno_55": {
+  "name": "防偷人站位",
+  "desc": "在合适时机控住第二中路。",
+  "source": "translated",
+  "en_name": "Anti-Lurk Setup",
+  "en_desc": "Focus on controlling Second Mid in right timing."
+ },
+ "default_inferno_56": {
+  "name": "A 区堆人",
+  "desc": "半起时全队围绕 A 点组织防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players group around A Site to organize defense based on Semi-Buy."
+ },
+ "default_inferno_57": {
+  "name": "二楼偏角位",
+  "desc": "在二楼旁边卡偏角，出其不意。",
+  "source": "translated",
+  "en_name": "Apartments Off-Angle",
+  "en_desc": "Players take angle next to Apartments to surprise opponent."
+ },
+ "default_inferno_58": {
+  "name": "守 A 小",
+  "desc": "经济差时加强 A 小。",
+  "source": "translated",
+  "en_name": "Short Hold",
+  "en_desc": "Strengthening on Short in conditions of poor buy."
+ },
+ "default_inferno_59": {
+  "name": "B 区堆人",
+  "desc": "4 人堆 B 点。",
+  "source": "translated",
+  "en_name": "B Stack",
+  "en_desc": "4 players stack on B Site."
+ },
+ "default_inferno_60": {
+  "name": "A 区全员集结",
+  "desc": "全员在 A 点站位，准备迎接进攻。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "All the players hold positions on A Site preparing for attack."
+ },
+ "default_inferno_61": {
+  "name": "控中",
+  "desc": "CT 控 A 长和 A 小，稳住中路。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "CT play Long and Short to stabilize Mid control."
+ },
+ "default_inferno_62": {
+  "name": "保守控图",
+  "desc": "两个包点和中路都保守防守。",
+  "source": "translated",
+  "en_name": "Passive Control",
+  "en_desc": "Players play passive defense on both bomb sites and Mid."
+ },
+ "default_inferno_63": {
+  "name": "B 区保守 + A 小",
+  "desc": "B 点选手深守，A 小压中路。",
+  "source": "translated",
+  "en_name": "B Passive + Short",
+  "en_desc": "B players stay deep while Short pressures Mid."
+ },
+ "default_inferno_64": {
+  "name": "控香蕉道",
+  "desc": "靠 B 点和中路轮转控香蕉道。",
+  "source": "translated",
+  "en_name": "Banana Control",
+  "en_desc": "Banana is controlled From B and Mid rotations."
+ },
+ "default_inferno_65": {
+  "name": "轮转控图",
+  "desc": "A 小和 A 长选手在 A 点与中路间积极轮转。",
+  "source": "translated",
+  "en_name": "Rotation Control",
+  "en_desc": "Short and Long players rotate actively between A Site and Mid."
+ },
+ "default_inferno_66": {
+  "name": "中路前压",
+  "desc": "全队一起前压中路。",
+  "source": "translated",
+  "en_name": "Mid Push",
+  "en_desc": "Players push Mid together."
+ },
+ "default_inferno_67": {
+  "name": "A 区堆人",
+  "desc": "半起时全队堆 A 点加强防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players stack on A Site to strengthen defense in Semi-Buy situation."
+ },
+ "default_inferno_68": {
+  "name": "积极控中",
+  "desc": "多数人积极控中，拿信息并阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Active Mid",
+  "en_desc": "Most of players actively play on Mid to get the information and prevent the possible attack."
+ },
+ "default_inferno_69": {
+  "name": "B 区强起",
+  "desc": "强起后在 B 点附近架交叉火力。",
+  "source": "translated",
+  "en_name": "B Force",
+  "en_desc": "Force-Buy crossfire around B Site."
+ },
+ "default_inferno_70": {
+  "name": "二楼堆人",
+  "desc": "多名 CT 守在二楼附近，专防 A。",
+  "source": "translated",
+  "en_name": "Apartments Stack",
+  "en_desc": "Anti-A setup with multiple CT players around Apartments."
+ },
+ "default_inferno_71": {
+  "name": "A 区深位经济局",
+  "desc": "CT 在 A 点深位架枪，不探头。",
+  "source": "translated",
+  "en_name": "Deep Eco A",
+  "en_desc": "CT players hold deep angles on A without peeking."
+ },
+ "default_inferno_72": {
+  "name": "B 区经济局",
+  "desc": "B 点经济局堆防，把差经济的收益最大化。",
+  "source": "translated",
+  "en_name": "B Eco",
+  "en_desc": "B Site Eco stack to get the maximum result from poor buy."
+ },
+ "default_mirage_1": {
+  "name": "A 区快攻",
+  "desc": "经 A 坡和宫殿快速冲 A。",
+  "source": "translated",
+  "en_name": "Fast A",
+  "en_desc": "A quick burst through Ramp + Palace."
+ },
+ "default_mirage_2": {
+  "name": "B 区静步接触",
+  "desc": "在 B 公寓静步摸进，一接触就立刻爆发强攻。",
+  "source": "translated",
+  "en_name": "B Contact",
+  "en_desc": "Silent approach in B Apartments, instant explosive push on the first contact."
+ },
+ "default_mirage_3": {
+  "name": "A 区全员集结",
+  "desc": "从 A 坡和宫殿两路投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "Full utility execute onto A with players from Ramp and from Palace."
+ },
+ "default_mirage_4": {
+  "name": "中路快攻",
+  "desc": "迅速控下中路，再快速合围 B 小。",
+  "source": "translated",
+  "en_name": "Fast Mid",
+  "en_desc": "Immediate Mid control with fast collapse onto Short.",
+  "official_rule_label": "快速中速"
+ },
+ "default_mirage_5": {
+  "name": "夹击 B",
+  "desc": "主攻 B 公寓，同时分一路走 B 小夹击。",
+  "source": "translated",
+  "en_name": "Split B",
+  "en_desc": "Players hit B Apartments while splitting through Short.",
+  "official_rule_label": "分裂 B"
+ },
+ "default_mirage_6": {
+  "name": "半起快攻 A",
+  "desc": "从 A 坡快速推进，专打近距离对枪。",
+  "source": "translated",
+  "en_name": "Poor buy Rush A",
+  "en_desc": "Fast push through Ramp - focus on close-range duels."
+ },
+ "default_mirage_7": {
+  "name": "中路接触",
+  "desc": "四人在中路找早期对枪，一人在 B 附近潜伏等转点。",
+  "source": "translated",
+  "en_name": "Mid Contact",
+  "en_desc": "Four players peek Mid for early duels, one lurks around B for rotations."
+ },
+ "default_mirage_8": {
+  "name": "A 区回马枪",
+  "desc": "先在 A 制造假压力，退回后再突然杀回。",
+  "source": "translated",
+  "en_name": "Double Pump A",
+  "en_desc": "Fake pressure on A, fall back and then return for a sudden hit."
+ },
+ "default_mirage_9": {
+  "name": "B 区强起集结",
+  "desc": "全队用手枪集结强打 B 点。",
+  "source": "translated",
+  "en_name": "B Force Stack",
+  "en_desc": "Full team hit onto B with pistols."
+ },
+ "default_mirage_10": {
+  "name": "A 区强起接触",
+  "desc": "从宫殿和 A 坡静步慢摸接触，不用道具。",
+  "source": "translated",
+  "en_name": "A Contact Force",
+  "en_desc": "Slow contact walk out of Palace and Ramp, no utility."
+ },
+ "default_mirage_11": {
+  "name": "A 坡全员集结",
+  "desc": "五人全部守 A 坡，等待 CT 前压。",
+  "source": "translated",
+  "en_name": "Full Ramp Stack",
+  "en_desc": "All five players hold Ramp, waiting for CT aggression."
+ },
+ "default_mirage_12": {
+  "name": "B 区经济局快攻",
+  "desc": "经济局从 B 公寓乱冲。",
+  "source": "translated",
+  "en_name": "B Eco Rush",
+  "en_desc": "Eco chaotic rush through B Apartments."
+ },
+ "default_mirage_13": {
+  "name": "默认控图 + 后期打 A",
+  "desc": "前期控图，后期协同爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Default Hold + Late A",
+  "en_desc": "Map control early, then a coordinated late A execute."
+ },
+ "default_mirage_14": {
+  "name": "慢控中路",
+  "desc": "谨慎控中、少用道具，再转 B 小或连接。",
+  "source": "translated",
+  "en_name": "Slow Mid Control",
+  "en_desc": "Careful, utility-light Mid control with transition to Short or Connector."
+ },
+ "default_mirage_15": {
+  "name": "后期打 A",
+  "desc": "后期时机投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Late A",
+  "en_desc": "Full utility execute onto A at the late timing."
+ },
+ "default_mirage_16": {
+  "name": "慢控中转 B",
+  "desc": "中路慢压，后期决定打 B。",
+  "source": "translated",
+  "en_name": "Slow Mid to B",
+  "en_desc": "Slow Mid pressure with late commitment to B."
+ },
+ "default_mirage_17": {
+  "name": "B 区后期接触",
+  "desc": "在 B 公寓慢守，接触后爆发。",
+  "source": "translated",
+  "en_name": "B Late Contact",
+  "en_desc": "Slow hold in B Apartments to contact burst."
+ },
+ "default_mirage_18": {
+  "name": "宫殿潜伏",
+  "desc": "一人守宫殿等 CT 犯错，其余人默认站位。",
+  "source": "translated",
+  "en_name": "A Lurk Palace",
+  "en_desc": "One player holds Palace, waiting for CT mistakes while others hold defaults."
+ },
+ "default_mirage_19": {
+  "name": "B 区反前压",
+  "desc": "全队深守公寓，惩罚 CT 前压。",
+  "source": "translated",
+  "en_name": "Anti Push B",
+  "en_desc": "Team stays deep in Apartments to punish CT aggression."
+ },
+ "default_mirage_20": {
+  "name": "假打 B",
+  "desc": "向 B 制造声势和假压力，随后转点真打 A。",
+  "source": "translated",
+  "en_name": "Fake B",
+  "en_desc": "Noise and fake pressure toward B, then rotate for real hit at A.",
+  "official_rule_label": "假B"
+ },
+ "default_mirage_21": {
+  "name": "A 坡慢打",
+  "desc": "强起后全员守 A 坡，等 CT 先动。",
+  "source": "translated",
+  "en_name": "Slow Ramp",
+  "en_desc": "All players hold Ramp with Force Buy, waiting for CT to move first."
+ },
+ "default_mirage_22": {
+  "name": "B 区强起接触",
+  "desc": "从 B 公寓静步接触进攻。",
+  "source": "translated",
+  "en_name": "B Contact Force",
+  "en_desc": "Slow contact hit through B Apartments."
+ },
+ "default_mirage_23": {
+  "name": "中路堆人",
+  "desc": "全队在中路集结找对枪。",
+  "source": "translated",
+  "en_name": "Mid Stack",
+  "en_desc": "Full team group looking for duels on Mid."
+ },
+ "default_mirage_24": {
+  "name": "A 区堆人",
+  "desc": "全队堆在 A 点，预判对手爆弹。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Team stacks A site expecting an execute."
+ },
+ "default_mirage_25": {
+  "name": "控中",
+  "desc": "在中路抢空间，挑战 VIP 窗和连接。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "Players take space on Mid and challenge Window and Connector."
+ },
+ "default_mirage_26": {
+  "name": "夹击 A",
+  "desc": "抢占中路空间，同时从 A 坡和宫殿逼近 A 点。",
+  "source": "translated",
+  "en_name": "Split A",
+  "en_desc": "Players take Mid space while approaching A through Ramp and Palace.",
+  "official_rule_label": "分裂 A"
+ },
+ "default_mirage_27": {
+  "name": "全面控中",
+  "desc": "烟封 VIP 窗和连接，有组织地接管中路。",
+  "source": "translated",
+  "en_name": "Full Mid Domination",
+  "en_desc": "Smokes in Window and Connector for structured Mid takeover."
+ },
+ "default_mirage_28": {
+  "name": "控 B",
+  "desc": "守住公寓和中路，持续施压但不冒险。",
+  "source": "translated",
+  "en_name": "Control B",
+  "en_desc": "Hold Apartments and Mid with constant map pressure but minimal risk."
+ },
+ "default_mirage_29": {
+  "name": "双重假打",
+  "desc": "前期在 A 露面，假打 B 后最后爆弹 A。",
+  "source": "translated",
+  "en_name": "Double Fake",
+  "en_desc": "Early presence on A with fake B hit and A execute at the end."
+ },
+ "default_mirage_30": {
+  "name": "静步夹击 A",
+  "desc": "经中路和 A 坡夹击 A 点，道具不多。",
+  "source": "translated",
+  "en_name": "Contact Split A",
+  "en_desc": "Split onto A through Mid and Ramp without much utility."
+ },
+ "default_mirage_31": {
+  "name": "锁中",
+  "desc": "半起针对中路防守者集中对枪。",
+  "source": "translated",
+  "en_name": "Mid Lockdown",
+  "en_desc": "Focused Semi-Buy duels to punish Mid defenders."
+ },
+ "default_mirage_32": {
+  "name": "静步潜伏 B",
+  "desc": "回合押在 B 点潜伏者身上，其余人在中路和 A 制造动静。",
+  "source": "translated",
+  "en_name": "Contact Lurk B",
+  "en_desc": "Round is based on lurker's success on B Site while the rest of team making noise on Mid and A."
+ },
+ "default_mirage_33": {
+  "name": "B 小快冲",
+  "desc": "全队从 B 小快速集体推进。",
+  "source": "translated",
+  "en_name": "Short Burst",
+  "en_desc": "Fast group push through Short."
+ },
+ "default_mirage_34": {
+  "name": "B 区强起",
+  "desc": "朝 B 点打，后期再交火。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Round towards B Site with late engagement."
+ },
+ "default_mirage_35": {
+  "name": "B 区堆人",
+  "desc": "全经济局慢打 B 点。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Slow Full Eco round towards B Site.",
+  "official_rule_label": "堆"
+ },
+ "default_mirage_36": {
+  "name": "A 坡接触",
+  "desc": "全经济局靠接触从 A 坡推进。",
+  "source": "translated",
+  "en_name": "Ramp Contact",
+  "en_desc": "Contact-based Ramp push on Full Eco."
+ },
+ "default_mirage_37": {
+  "name": "A 坡前压",
+  "desc": "CT 前压 A 坡，提前抓进攻方。",
+  "source": "translated",
+  "en_name": "Ramp Push",
+  "en_desc": "CT players push Ramp to catch the attack early."
+ },
+ "default_mirage_38": {
+  "name": "宫殿压制",
+  "desc": "开局前压宫殿，不让对手控图。",
+  "source": "translated",
+  "en_name": "Palace Collapse",
+  "en_desc": "Players push Palace at round start to deny control."
+ },
+ "default_mirage_39": {
+  "name": "中路对抗",
+  "desc": "VIP 窗、连接和 B 小协同激进控中。",
+  "source": "translated",
+  "en_name": "Mid Fight",
+  "en_desc": "Window, Connector and Short coordinated aggressive Mid control."
+ },
+ "default_mirage_40": {
+  "name": "B 区堆人",
+  "desc": "全队堆 B 点，按准备好的套路防守。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Players stack on B Site for a prepared and structured defense.",
+  "official_rule_label": "堆"
+ },
+ "default_mirage_41": {
+  "name": "A 坡回防",
+  "desc": "回合中段前压 A 坡拿信息，阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Ramp Retake",
+  "en_desc": "Players push Ramp mid-round to get information and prevent a possible attack."
+ },
+ "default_mirage_42": {
+  "name": "B 小前压",
+  "desc": "全队一起冲 B 小。",
+  "source": "translated",
+  "en_name": "Short Push",
+  "en_desc": "Players rush Short together."
+ },
+ "default_mirage_43": {
+  "name": "A 区静步接触",
+  "desc": "快速前压 A 坡拿早期信息。",
+  "source": "translated",
+  "en_name": "A Contact",
+  "en_desc": "Fast push onto Ramp for early info."
+ },
+ "default_mirage_44": {
+  "name": "连接压出",
+  "desc": "从连接压出去打中路。",
+  "source": "translated",
+  "en_name": "Connector Crunch",
+  "en_desc": "Players push out of Connector to fight Mid."
+ },
+ "default_mirage_45": {
+  "name": "A 坡强起",
+  "desc": "强起后在 A 坡附近打近距离站位。",
+  "source": "translated",
+  "en_name": "Ramp Force",
+  "en_desc": "Close-range Ramp setup with Force Buy"
+ },
+ "default_mirage_46": {
+  "name": "B 区强起",
+  "desc": "防守方在 B 点打激进。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Aggressive play from defenders on B Site"
+ },
+ "default_mirage_47": {
+  "name": "A 区经济局堆防",
+  "desc": "A 点全员堆防。",
+  "source": "translated",
+  "en_name": "A Eco Stack",
+  "en_desc": "Full A Site stack."
+ },
+ "default_mirage_48": {
+  "name": "B 区经济局堆防",
+  "desc": "B 点全员堆防。",
+  "source": "translated",
+  "en_name": "B Eco Stack",
+  "en_desc": "Full B Site stack."
+ },
+ "default_mirage_49": {
+  "name": "A 区保守防守",
+  "desc": "包点深位防守，前期不探头。",
+  "source": "translated",
+  "en_name": "Passive A Hold",
+  "en_desc": "Deep defensive setup on site with no early peeks."
+ },
+ "default_mirage_50": {
+  "name": "B 区稳守",
+  "desc": "B 点选手站深位，求最大安全。",
+  "source": "translated",
+  "en_name": "B Safe Hold",
+  "en_desc": "Players on B Site hold from deep angles for maximum safety."
+ },
+ "default_mirage_51": {
+  "name": "中路保守站位",
+  "desc": "VIP 窗和连接稳守，不打早期对枪。",
+  "source": "translated",
+  "en_name": "Passive Mid Setup",
+  "en_desc": "Window and Connector play safely without taking early duels."
+ },
+ "default_mirage_52": {
+  "name": "A 区交叉火力",
+  "desc": "CT 区、丛林和楼梯构成三角交叉火力。",
+  "source": "translated",
+  "en_name": "A Crossfire Setup",
+  "en_desc": "CT, Jungle and Stairs establish a strong three-way crossfire."
+ },
+ "default_mirage_53": {
+  "name": "B 区回防",
+  "desc": "CT 守 B 小，宁可回防 B 也不早期对枪。",
+  "source": "translated",
+  "en_name": "Retake B",
+  "en_desc": "CT hold Short and prefer to retake B rather than fight early."
+ },
+ "default_mirage_54": {
+  "name": "A 区龟缩",
+  "desc": "包点打深位偏角，不探头。",
+  "source": "translated",
+  "en_name": "A Site Turtle",
+  "en_desc": "Deep off-angles on the site, no peeks."
+ },
+ "default_mirage_55": {
+  "name": "防偷人站位",
+  "desc": "在合适时机控住下水道。",
+  "source": "translated",
+  "en_name": "Anti-Lurk Setup",
+  "en_desc": "Focus on controlling Under in right timing."
+ },
+ "default_mirage_56": {
+  "name": "A 区堆人",
+  "desc": "半起时全队围绕 A 点组织防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players group around A Site to organize defense based on Semi-Buy."
+ },
+ "default_mirage_57": {
+  "name": "A 坡偏角位",
+  "desc": "在 A 坡旁边卡偏角，出其不意。",
+  "source": "translated",
+  "en_name": "Ramp Off-Angle",
+  "en_desc": "Players take angle next to Ramp to surprise opponent."
+ },
+ "default_mirage_58": {
+  "name": "守 B 小",
+  "desc": "经济差时加强 B 小。",
+  "source": "translated",
+  "en_name": "Short Hold",
+  "en_desc": "Strengthening on Short in conditions of poor buy."
+ },
+ "default_mirage_59": {
+  "name": "B 区堆人",
+  "desc": "4 人堆 B 点。",
+  "source": "translated",
+  "en_name": "B Stack",
+  "en_desc": "4 players stack on B Site."
+ },
+ "default_mirage_60": {
+  "name": "A 区全员集结",
+  "desc": "全员在 A 点站位，准备迎接进攻。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "All the players hold positions on A Site preparing for attack."
+ },
+ "default_mirage_61": {
+  "name": "控中",
+  "desc": "CT 控连接和 B 小，稳住中路。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "CT play Connector and Short to stabilize Mid control."
+ },
+ "default_mirage_62": {
+  "name": "保守控图",
+  "desc": "两个包点和中路都保守防守。",
+  "source": "translated",
+  "en_name": "Passive Control",
+  "en_desc": "Players play passive defense on both bomb sites and Mid."
+ },
+ "default_mirage_63": {
+  "name": "B 区保守 + B 小",
+  "desc": "B 点选手深守，B 小压中路。",
+  "source": "translated",
+  "en_name": "B Passive + Short",
+  "en_desc": "B players stay deep while Short pressures Mid."
+ },
+ "default_mirage_64": {
+  "name": "控下水道",
+  "desc": "靠连接和 B 小轮转控下水道。",
+  "source": "translated",
+  "en_name": "Under Control",
+  "en_desc": "Under is controlled through Connector and Short rotations."
+ },
+ "default_mirage_65": {
+  "name": "轮转控图",
+  "desc": "丛林和连接选手在 A 点与中路间积极轮转。",
+  "source": "translated",
+  "en_name": "Rotation Control",
+  "en_desc": "Jungle and Connector players rotate actively between A Site and Mid."
+ },
+ "default_mirage_66": {
+  "name": "B 小前压",
+  "desc": "全队一起前压 B 小。",
+  "source": "translated",
+  "en_name": "Short Push",
+  "en_desc": "Players push Short together."
+ },
+ "default_mirage_67": {
+  "name": "A 区堆人",
+  "desc": "半起时全队堆 A 点加强防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players stack on A Site to strengthen defense in Semi-Buy situation."
+ },
+ "default_mirage_68": {
+  "name": "积极控中",
+  "desc": "多数人积极控中，拿信息并阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Active Mid",
+  "en_desc": "Most of players actively play on Mid to get the information and prevent the possible attack."
+ },
+ "default_mirage_69": {
+  "name": "B 小强起",
+  "desc": "强起后在 B 小附近架交叉火力。",
+  "source": "translated",
+  "en_name": "Short Force",
+  "en_desc": "Force-Buy crossfire around Short."
+ },
+ "default_mirage_70": {
+  "name": "A 坡堆人",
+  "desc": "多名 CT 守在 A 坡附近，专防 A。",
+  "source": "translated",
+  "en_name": "Ramp Stack",
+  "en_desc": "Anti-A setup with multiple CT players around Ramp."
+ },
+ "default_mirage_71": {
+  "name": "A 区深位经济局",
+  "desc": "CT 在 A 点深位架枪，不探头。",
+  "source": "translated",
+  "en_name": "Deep Eco A",
+  "en_desc": "CT players hold deep angles on A without peeking."
+ },
+ "default_mirage_72": {
+  "name": "B 区经济局",
+  "desc": "B 点经济局堆防，把差经济的收益最大化。",
+  "source": "translated",
+  "en_name": "B Eco",
+  "en_desc": "B Site Eco stack to get the maximum result from poor buy."
+ },
+ "default_nuke_1": {
+  "name": "A 区快攻",
+  "desc": "经小屋和吱吱门快速冲 A。",
+  "source": "translated",
+  "en_name": "Fast A",
+  "en_desc": "A quick burst through Hut + Squeaky."
+ },
+ "default_nuke_2": {
+  "name": "B 区静步接触",
+  "desc": "在无线电室静步摸进，一接触就立刻爆发强攻。",
+  "source": "translated",
+  "en_name": "B Contact",
+  "en_desc": "Silent approach on Radio, instant explosive push on the first contact."
+ },
+ "default_nuke_3": {
+  "name": "A 区全员集结",
+  "desc": "从小屋和吱吱门两路投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "Full utility execute onto A with players from Hut and from Squeaky."
+ },
+ "default_nuke_4": {
+  "name": "外场快攻",
+  "desc": "迅速控下外场，再快速合围 Main 通道。",
+  "source": "translated",
+  "en_name": "Fast Outside",
+  "en_desc": "Immediate Outside control with fast collapse in Main."
+ },
+ "default_nuke_5": {
+  "name": "夹击 B",
+  "desc": "主攻斜坡，同时分一路走秘密通道夹击。",
+  "source": "translated",
+  "en_name": "Split B",
+  "en_desc": "Players hit Ramp while splitting through Secret.",
+  "official_rule_label": "分裂 B"
+ },
+ "default_nuke_6": {
+  "name": "半起快攻 A",
+  "desc": "从小屋快速推进，专打近距离对枪。",
+  "source": "translated",
+  "en_name": "Poor buy Rush A",
+  "en_desc": "Fast push through Hut - focus on close-range duels."
+ },
+ "default_nuke_7": {
+  "name": "外场接触",
+  "desc": "四人在外场找早期对枪，一人在 B 附近潜伏等转点。",
+  "source": "translated",
+  "en_name": "Outside Contact",
+  "en_desc": "Four players peek Outside for early duels, one lurks around B for rotations."
+ },
+ "default_nuke_8": {
+  "name": "A 区回马枪",
+  "desc": "先在 A 制造假压力，退回后再突然杀回。",
+  "source": "translated",
+  "en_name": "Double Pump A",
+  "en_desc": "Fake pressure on A, fall back and then return for a sudden hit."
+ },
+ "default_nuke_9": {
+  "name": "B 区强起集结",
+  "desc": "全队用手枪集结强打 B 点。",
+  "source": "translated",
+  "en_name": "B Force Stack",
+  "en_desc": "Full team hit onto B with pistols."
+ },
+ "default_nuke_10": {
+  "name": "A 区强起接触",
+  "desc": "从小屋和吱吱门静步慢摸接触，不用道具。",
+  "source": "translated",
+  "en_name": "A Contact Force",
+  "en_desc": "Slow contact walk out of Hut and Squeaky, no utility."
+ },
+ "default_nuke_11": {
+  "name": "斜坡全员集结",
+  "desc": "五人全部守斜坡，等待 CT 前压。",
+  "source": "translated",
+  "en_name": "Full Ramp Stack",
+  "en_desc": "All five players hold Ramp, waiting for CT aggression."
+ },
+ "default_nuke_12": {
+  "name": "B 区经济局快攻",
+  "desc": "经济局从斜坡乱冲。",
+  "source": "translated",
+  "en_name": "B Eco Rush",
+  "en_desc": "Eco chaotic rush through Ramp."
+ },
+ "default_nuke_13": {
+  "name": "默认控图 + 后期打 A",
+  "desc": "前期控图，后期协同爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Default Hold + Late A",
+  "en_desc": "Map control early, then a coordinated late A execute."
+ },
+ "default_nuke_14": {
+  "name": "慢控外场",
+  "desc": "谨慎控外场、少用道具，再转秘密通道或 Main 通道。",
+  "source": "translated",
+  "en_name": "Slow Outside Control",
+  "en_desc": "Careful, utility-light Outside control with transition to Secret or Main."
+ },
+ "default_nuke_15": {
+  "name": "后期打 A",
+  "desc": "后期时机投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Late A",
+  "en_desc": "Full utility execute onto A at the late timing."
+ },
+ "default_nuke_16": {
+  "name": "外场慢压转 B",
+  "desc": "外场慢压，后期决定打 B。",
+  "source": "translated",
+  "en_name": "Slow Outside to B",
+  "en_desc": "Slow Outside pressure with late commitment to B."
+ },
+ "default_nuke_17": {
+  "name": "B 区后期接触",
+  "desc": "在斜坡慢守，接触后爆发。",
+  "source": "translated",
+  "en_name": "B Late Contact",
+  "en_desc": "Slow hold on Ramp to contact burst."
+ },
+ "default_nuke_18": {
+  "name": "大厅潜伏",
+  "desc": "一人守大厅等 CT 犯错，其余人默认站位。",
+  "source": "translated",
+  "en_name": "A Lurk Lobby",
+  "en_desc": "One player holds Lobby, waiting for CT mistakes while others hold defaults."
+ },
+ "default_nuke_19": {
+  "name": "B 区反前压",
+  "desc": "全队深守无线电室，惩罚 CT 前压。",
+  "source": "translated",
+  "en_name": "Anti Push B",
+  "en_desc": "Team stays deep on Radio to punish CT aggression."
+ },
+ "default_nuke_20": {
+  "name": "假打 B",
+  "desc": "向 B 制造声势和假压力，随后转点真打 A。",
+  "source": "translated",
+  "en_name": "Fake B",
+  "en_desc": "Noise and fake pressure toward B, then rotate for real hit at A.",
+  "official_rule_label": "假B"
+ },
+ "default_nuke_21": {
+  "name": "斜坡慢打",
+  "desc": "强起后全员守斜坡，等 CT 先动。",
+  "source": "translated",
+  "en_name": "Slow Ramp",
+  "en_desc": "All players hold Ramp with Force Buy, waiting for CT to move first."
+ },
+ "default_nuke_22": {
+  "name": "B 区强起接触",
+  "desc": "从斜坡静步接触进攻。",
+  "source": "translated",
+  "en_name": "B Contact Force",
+  "en_desc": "Slow contact hit through Ramp."
+ },
+ "default_nuke_23": {
+  "name": "外场堆人",
+  "desc": "全队在外场集结找对枪。",
+  "source": "translated",
+  "en_name": "Outside Stack",
+  "en_desc": "Full team group looking for duels on Outside."
+ },
+ "default_nuke_24": {
+  "name": "A 区堆人",
+  "desc": "全队堆在 A 点，预判对手爆弹。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Team stacks A site expecting an execute."
+ },
+ "default_nuke_25": {
+  "name": "控外场",
+  "desc": "在外场抢空间，挑战车库和天堂。",
+  "source": "translated",
+  "en_name": "Outside Control",
+  "en_desc": "Players take space on Outside and challenge Garage and Heaven."
+ },
+ "default_nuke_26": {
+  "name": "夹击 A",
+  "desc": "抢占外场空间，同时从小屋和吱吱门逼近 A 点。",
+  "source": "translated",
+  "en_name": "Split A",
+  "en_desc": "Players take Outside space while approaching A through Hut and Squeaky.",
+  "official_rule_label": "分裂 A"
+ },
+ "default_nuke_27": {
+  "name": "全面控外场",
+  "desc": "烟封车库和 Main 通道，有组织地接管外场。",
+  "source": "translated",
+  "en_name": "Full Outside Domination",
+  "en_desc": "Smokes in Garage and Main for structured Outside takeover."
+ },
+ "default_nuke_28": {
+  "name": "控 B",
+  "desc": "守住斜坡和外场，持续施压但不冒险。",
+  "source": "translated",
+  "en_name": "Control B",
+  "en_desc": "Hold Ramp and Outside with constant map pressure but minimal risk."
+ },
+ "default_nuke_29": {
+  "name": "双重假打",
+  "desc": "前期在 A 露面，假打 B 后最后爆弹 A。",
+  "source": "translated",
+  "en_name": "Double Fake",
+  "en_desc": "Early presence on A with fake B hit and A execute at the end."
+ },
+ "default_nuke_30": {
+  "name": "静步夹击 A",
+  "desc": "经外场和小屋夹击 A 点，道具不多。",
+  "source": "translated",
+  "en_name": "Contact Split A",
+  "en_desc": "Split onto A through Outside and Hut without much utility."
+ },
+ "default_nuke_31": {
+  "name": "锁外场",
+  "desc": "半起针对外场防守者集中对枪。",
+  "source": "translated",
+  "en_name": "Outside Lockdown",
+  "en_desc": "Focused Semi-Buy duels to punish Outside defenders."
+ },
+ "default_nuke_32": {
+  "name": "静步潜伏 B",
+  "desc": "回合押在 B 点潜伏者身上，其余人在外场和 A 制造动静。",
+  "source": "translated",
+  "en_name": "Contact Lurk B",
+  "en_desc": "Round is based on lurker's success on B Site while the rest of team making noise on Outside and A."
+ },
+ "default_nuke_33": {
+  "name": "秘密通道快冲",
+  "desc": "全队从秘密通道快速集体推进。",
+  "source": "translated",
+  "en_name": "Secret Burst",
+  "en_desc": "Fast group push through Secret."
+ },
+ "default_nuke_34": {
+  "name": "B 区强起",
+  "desc": "朝 B 点打，后期再交火。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Round towards B Site with late engagement."
+ },
+ "default_nuke_35": {
+  "name": "B 区堆人",
+  "desc": "全经济局慢打 B 点。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Slow Full Eco round towards B Site.",
+  "official_rule_label": "堆"
+ },
+ "default_nuke_36": {
+  "name": "斜坡接触",
+  "desc": "全经济局靠接触从斜坡推进。",
+  "source": "translated",
+  "en_name": "Ramp Contact",
+  "en_desc": "Contact-based Ramp push on Full Eco."
+ },
+ "default_nuke_37": {
+  "name": "斜坡前压",
+  "desc": "CT 前压斜坡，提前抓进攻方。",
+  "source": "translated",
+  "en_name": "Ramp Push",
+  "en_desc": "CT players push Ramp to catch the attack early."
+ },
+ "default_nuke_38": {
+  "name": "小屋压制",
+  "desc": "开局前压小屋，不让对手控图。",
+  "source": "translated",
+  "en_name": "Hut Collapse",
+  "en_desc": "Players push Hut at round start to deny control."
+ },
+ "default_nuke_39": {
+  "name": "外场对抗",
+  "desc": "车库、天堂和秘密通道协同激进控外场。",
+  "source": "translated",
+  "en_name": "Outside Fight",
+  "en_desc": "Garage, Heaven and Secret coordinated aggressive Outside control."
+ },
+ "default_nuke_40": {
+  "name": "B 区堆人",
+  "desc": "全队堆 B 点，按准备好的套路防守。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Players stack on B Site for a prepared and structured defense.",
+  "official_rule_label": "堆"
+ },
+ "default_nuke_41": {
+  "name": "斜坡回防",
+  "desc": "回合中段前压斜坡拿信息，阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Ramp Retake",
+  "en_desc": "Players push Ramp mid-round to get information and prevent a possible attack."
+ },
+ "default_nuke_42": {
+  "name": "外场前压",
+  "desc": "全队一起冲外场。",
+  "source": "translated",
+  "en_name": "Outside Push",
+  "en_desc": "Players rush Outside together."
+ },
+ "default_nuke_43": {
+  "name": "A 区静步接触",
+  "desc": "快速前压小屋拿早期信息。",
+  "source": "translated",
+  "en_name": "A Contact",
+  "en_desc": "Fast push in Hut for early info."
+ },
+ "default_nuke_44": {
+  "name": "秘密通道压出",
+  "desc": "从秘密通道压出去打外场。",
+  "source": "translated",
+  "en_name": "Secret Crunch",
+  "en_desc": "Players push out of Secret to fight Outside."
+ },
+ "default_nuke_45": {
+  "name": "斜坡强起",
+  "desc": "强起后在斜坡附近打近距离站位。",
+  "source": "translated",
+  "en_name": "Ramp Force",
+  "en_desc": "Close-range Ramp setup with Force Buy"
+ },
+ "default_nuke_46": {
+  "name": "B 区强起",
+  "desc": "防守方在 B 点打激进。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Aggressive play from defenders on B Site"
+ },
+ "default_nuke_47": {
+  "name": "A 区经济局堆防",
+  "desc": "A 点全员堆防。",
+  "source": "translated",
+  "en_name": "A Eco Stack",
+  "en_desc": "Full A Site stack."
+ },
+ "default_nuke_48": {
+  "name": "B 区经济局堆防",
+  "desc": "B 点全员堆防。",
+  "source": "translated",
+  "en_name": "B Eco Stack",
+  "en_desc": "Full B Site stack."
+ },
+ "default_nuke_49": {
+  "name": "A 区保守防守",
+  "desc": "包点深位防守，前期不探头。",
+  "source": "translated",
+  "en_name": "Passive A Hold",
+  "en_desc": "Deep defensive setup on site with no early peeks."
+ },
+ "default_nuke_50": {
+  "name": "B 区稳守",
+  "desc": "B 点选手站深位，求最大安全。",
+  "source": "translated",
+  "en_name": "B Safe Hold",
+  "en_desc": "Players on B Site hold from deep angles for maximum safety."
+ },
+ "default_nuke_51": {
+  "name": "外场保守站位",
+  "desc": "车库和 Main 通道稳守，不打早期对枪。",
+  "source": "translated",
+  "en_name": "Passive Outside Setup",
+  "en_desc": "Garage and Main play safely without taking early duels."
+ },
+ "default_nuke_52": {
+  "name": "A 区交叉火力",
+  "desc": "天堂、小屋和 Main 通道构成三角交叉火力。",
+  "source": "translated",
+  "en_name": "A Crossfire Setup",
+  "en_desc": "Heaven, Hut and Main establish a strong three-way crossfire."
+ },
+ "default_nuke_53": {
+  "name": "B 区回防",
+  "desc": "CT 守 A 点，宁可回防 B 也不早期对枪。",
+  "source": "translated",
+  "en_name": "Retake B",
+  "en_desc": "CT hold A Site and prefer to retake B rather than fight early."
+ },
+ "default_nuke_54": {
+  "name": "A 区龟缩",
+  "desc": "包点打深位偏角，不探头。",
+  "source": "translated",
+  "en_name": "A Site Turtle",
+  "en_desc": "Deep off-angles on the site, no peeks."
+ },
+ "default_nuke_55": {
+  "name": "防偷人站位",
+  "desc": "在合适时机控住秘密通道。",
+  "source": "translated",
+  "en_name": "Anti-Lurk Setup",
+  "en_desc": "Focus on controlling Secret in right timing."
+ },
+ "default_nuke_56": {
+  "name": "A 区堆人",
+  "desc": "半起时全队围绕 A 点组织防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players group around A Site to organize defense based on Semi-Buy."
+ },
+ "default_nuke_57": {
+  "name": "斜坡偏角位",
+  "desc": "在斜坡旁边卡偏角，出其不意。",
+  "source": "translated",
+  "en_name": "Ramp Off-Angle",
+  "en_desc": "Players take angle next to Ramp to surprise opponent."
+ },
+ "default_nuke_58": {
+  "name": "守 A",
+  "desc": "经济差时加强 A 点。",
+  "source": "translated",
+  "en_name": "A Hold",
+  "en_desc": "Strengthening on A Site in conditions of poor buy."
+ },
+ "default_nuke_59": {
+  "name": "B 区堆人",
+  "desc": "4 人堆 B 点。",
+  "source": "translated",
+  "en_name": "B Stack",
+  "en_desc": "4 players stack on B Site."
+ },
+ "default_nuke_60": {
+  "name": "A 区全员集结",
+  "desc": "全员在 A 点站位，准备迎接进攻。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "All the players hold positions on A Site preparing for attack."
+ },
+ "default_nuke_61": {
+  "name": "控外场",
+  "desc": "CT 控车库和 Main 通道，稳住外场。",
+  "source": "translated",
+  "en_name": "Outside Control",
+  "en_desc": "CT play Garage and Main to stabilize Outside control."
+ },
+ "default_nuke_62": {
+  "name": "保守控图",
+  "desc": "两个包点和外场都保守防守。",
+  "source": "translated",
+  "en_name": "Passive Control",
+  "en_desc": "Players play passive defense on both bomb sites and Outside."
+ },
+ "default_nuke_63": {
+  "name": "A 区保守 + 外场",
+  "desc": "A 点选手深守，车库方向压外场。",
+  "source": "translated",
+  "en_name": "A Passive + Outside",
+  "en_desc": "A players stay deep while Garage pressures Outside."
+ },
+ "default_nuke_64": {
+  "name": "控秘密通道",
+  "desc": "靠 Main 通道和车库轮转控秘密通道。",
+  "source": "translated",
+  "en_name": "Secret Control",
+  "en_desc": "Secret is controlled through Main and Garage rotations."
+ },
+ "default_nuke_65": {
+  "name": "轮转控图",
+  "desc": "天堂和 Main 通道选手在 A 点与中路间积极轮转。",
+  "source": "translated",
+  "en_name": "Rotation Control",
+  "en_desc": "Heaven and Main players rotate actively between A Site and Mid."
+ },
+ "default_nuke_66": {
+  "name": "外场前压",
+  "desc": "全队一起前压外场。",
+  "source": "translated",
+  "en_name": "Outside Push",
+  "en_desc": "Players push Outside together."
+ },
+ "default_nuke_67": {
+  "name": "A 区堆人",
+  "desc": "半起时全队堆 A 点加强防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players stack on A Site to strengthen defense in Semi-Buy situation."
+ },
+ "default_nuke_68": {
+  "name": "积极控外场",
+  "desc": "多数人积极控外场，拿信息并阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Active Outside",
+  "en_desc": "Most of players actively play on Outside to get the information and prevent the possible attack."
+ },
+ "default_nuke_69": {
+  "name": "秘密通道强起",
+  "desc": "强起后在秘密通道附近架交叉火力。",
+  "source": "translated",
+  "en_name": "Secret Force",
+  "en_desc": "Force-Buy crossfire around Secret."
+ },
+ "default_nuke_70": {
+  "name": "斜坡堆人",
+  "desc": "多名 CT 守在斜坡附近，专防 B。",
+  "source": "translated",
+  "en_name": "Ramp Stack",
+  "en_desc": "Anti-B setup with multiple CT players around Ramp."
+ },
+ "default_nuke_71": {
+  "name": "A 区深位经济局",
+  "desc": "CT 在 A 点深位架枪，不探头。",
+  "source": "translated",
+  "en_name": "Deep Eco A",
+  "en_desc": "CT players hold deep angles on A without peeking."
+ },
+ "default_nuke_72": {
+  "name": "B 区经济局",
+  "desc": "B 点经济局堆防，把差经济的收益最大化。",
+  "source": "translated",
+  "en_name": "B Eco",
+  "en_desc": "B Site Eco stack to get the maximum result from poor buy."
+ },
+ "default_overpass_1": {
+  "name": "A 区快攻",
+  "desc": "经厕所和 A 长快速冲 A。",
+  "source": "translated",
+  "en_name": "Fast A",
+  "en_desc": "A quick burst through Toilets + Long."
+ },
+ "default_overpass_2": {
+  "name": "B 区静步接触",
+  "desc": "在短道静步摸进，一接触就立刻爆发强攻。",
+  "source": "translated",
+  "en_name": "B Contact",
+  "en_desc": "Silent approach on Short, instant explosive push on the first contact."
+ },
+ "default_overpass_3": {
+  "name": "A 区全员集结",
+  "desc": "从 A 长和厕所两路投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "Full utility execute onto A with players from Long and from Toilets."
+ },
+ "default_overpass_4": {
+  "name": "中路快攻",
+  "desc": "迅速控下中路，再快速合围 A 点。",
+  "source": "translated",
+  "en_name": "Fast Mid",
+  "en_desc": "Immediate Mid control with fast collapse onto A.",
+  "official_rule_label": "快速中速"
+ },
+ "default_overpass_5": {
+  "name": "夹击 B",
+  "desc": "主攻水管（Monster），同时分一路走短道夹击。",
+  "source": "translated",
+  "en_name": "Split B",
+  "en_desc": "Players hit Monster while splitting through Short.",
+  "official_rule_label": "分裂 B"
+ },
+ "default_overpass_6": {
+  "name": "半起快攻 A",
+  "desc": "从厕所快速推进，专打近距离对枪。",
+  "source": "translated",
+  "en_name": "Poor buy Rush A",
+  "en_desc": "Fast push through Toilets - focus on close-range duels."
+ },
+ "default_overpass_7": {
+  "name": "中路接触",
+  "desc": "在中路找早期对枪，一人在 B 附近潜伏等转点。",
+  "source": "translated",
+  "en_name": "Mid Contact",
+  "en_desc": "Players peek Mid for early duels, one lurks around B for rotations."
+ },
+ "default_overpass_8": {
+  "name": "A 区回马枪",
+  "desc": "先在 A 制造假压力，退回后再突然杀回。",
+  "source": "translated",
+  "en_name": "Double Pump A",
+  "en_desc": "Fake pressure on A, fall back and then return for a sudden hit."
+ },
+ "default_overpass_9": {
+  "name": "B 区强起集结",
+  "desc": "全队用手枪集结强打 B 点。",
+  "source": "translated",
+  "en_name": "B Force Stack",
+  "en_desc": "Full team hit onto B with pistols."
+ },
+ "default_overpass_10": {
+  "name": "A 区强起接触",
+  "desc": "从 A 长和厕所静步慢摸接触，不用道具。",
+  "source": "translated",
+  "en_name": "A Contact Force",
+  "en_desc": "Slow contact walk from Long and Toilets, no utility."
+ },
+ "default_overpass_11": {
+  "name": "气球全员集结",
+  "desc": "五人全部守气球，等待 CT 前压。",
+  "source": "translated",
+  "en_name": "Full Balloons Stack",
+  "en_desc": "All five players hold Balloons, waiting for CT aggression."
+ },
+ "default_overpass_12": {
+  "name": "B 区经济局快攻",
+  "desc": "经济局从水管乱冲。",
+  "source": "translated",
+  "en_name": "B Eco Rush",
+  "en_desc": "Eco chaotic rush through Monster."
+ },
+ "default_overpass_13": {
+  "name": "默认控图 + 后期打 A",
+  "desc": "前期控图，后期协同爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Default Hold + Late A",
+  "en_desc": "Map control early, then a coordinated late A execute."
+ },
+ "default_overpass_14": {
+  "name": "慢控中路",
+  "desc": "谨慎控中、少用道具，再转 A 长或连接。",
+  "source": "translated",
+  "en_name": "Slow Mid Control",
+  "en_desc": "Careful, utility-light Mid control with transition to Long or Connector."
+ },
+ "default_overpass_15": {
+  "name": "后期打 A",
+  "desc": "后期时机投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Late A",
+  "en_desc": "Full utility execute onto A at the late timing."
+ },
+ "default_overpass_16": {
+  "name": "慢控中转 B",
+  "desc": "中路慢压，后期决定打 B。",
+  "source": "translated",
+  "en_name": "Slow Mid to B",
+  "en_desc": "Slow Mid pressure with late commitment to B."
+ },
+ "default_overpass_17": {
+  "name": "B 区后期接触",
+  "desc": "在水管慢守，接触后爆发。",
+  "source": "translated",
+  "en_name": "B Late Contact",
+  "en_desc": "Slow hold on Monster to contact burst."
+ },
+ "default_overpass_18": {
+  "name": "A 长潜伏",
+  "desc": "一人守 A 长等 CT 犯错，其余人默认站位。",
+  "source": "translated",
+  "en_name": "A Lurk Long",
+  "en_desc": "One player holds Long, waiting for CT mistakes while others hold defaults."
+ },
+ "default_overpass_19": {
+  "name": "B 区反前压",
+  "desc": "全队深守连接和水管，惩罚 CT 前压。",
+  "source": "translated",
+  "en_name": "Anti Push B",
+  "en_desc": "Team stays deep in Connector and Monster to punish CT aggression."
+ },
+ "default_overpass_20": {
+  "name": "假打 B",
+  "desc": "向 B 制造声势和假压力，随后转点真打 A。",
+  "source": "translated",
+  "en_name": "Fake B",
+  "en_desc": "Noise and fake pressure toward B, then rotate for real hit at A.",
+  "official_rule_label": "假B"
+ },
+ "default_overpass_21": {
+  "name": "厕所慢打",
+  "desc": "强起后全员守厕所，等 CT 先动。",
+  "source": "translated",
+  "en_name": "Slow Toilets",
+  "en_desc": "All players hold Toilets with Force Buy, waiting for CT to move first."
+ },
+ "default_overpass_22": {
+  "name": "B 区强起接触",
+  "desc": "从水管静步接触进攻。",
+  "source": "translated",
+  "en_name": "B Contact Force",
+  "en_desc": "Slow contact hit through Monster."
+ },
+ "default_overpass_23": {
+  "name": "中路堆人",
+  "desc": "全队在中路集结找对枪。",
+  "source": "translated",
+  "en_name": "Mid Stack",
+  "en_desc": "Full team group looking for duels on Mid."
+ },
+ "default_overpass_24": {
+  "name": "A 区堆人",
+  "desc": "全队堆在 A 点，预判对手爆弹。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Team stacks A site expecting an execute."
+ },
+ "default_overpass_25": {
+  "name": "控中",
+  "desc": "在中路抢空间，挑战厕所和 A 长。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "Players take space on Mid and challenge Toilets and Long."
+ },
+ "default_overpass_26": {
+  "name": "夹击 A",
+  "desc": "抢占中路空间，同时从 A 长逼近 A 点。",
+  "source": "translated",
+  "en_name": "Split A",
+  "en_desc": "Players take Mid space while approaching A from Long.",
+  "official_rule_label": "分裂 A"
+ },
+ "default_overpass_27": {
+  "name": "全面控中",
+  "desc": "烟封厕所和连接，有组织地接管中路。",
+  "source": "translated",
+  "en_name": "Full Mid Domination",
+  "en_desc": "Smokes in Toilets and Connector for structured Mid takeover."
+ },
+ "default_overpass_28": {
+  "name": "控 B",
+  "desc": "守住水管和中路，持续施压但不冒险。",
+  "source": "translated",
+  "en_name": "Control B",
+  "en_desc": "Hold Monster and Mid with constant map pressure but minimal risk."
+ },
+ "default_overpass_29": {
+  "name": "双重假打",
+  "desc": "前期在 A 露面，假打 B 后最后爆弹 A。",
+  "source": "translated",
+  "en_name": "Double Fake",
+  "en_desc": "Early presence on A with fake B hit and A execute at the end."
+ },
+ "default_overpass_30": {
+  "name": "静步夹击 A",
+  "desc": "经中路和 A 长夹击 A 点，道具不多。",
+  "source": "translated",
+  "en_name": "Contact Split A",
+  "en_desc": "Split onto A through Mid and Long without much utility."
+ },
+ "default_overpass_31": {
+  "name": "锁中",
+  "desc": "半起针对中路防守者集中对枪。",
+  "source": "translated",
+  "en_name": "Mid Lockdown",
+  "en_desc": "Focused Semi-Buy duels to punish Mid defenders."
+ },
+ "default_overpass_32": {
+  "name": "静步潜伏 B",
+  "desc": "回合押在 B 点潜伏者身上，其余人在中路和 A 制造动静。",
+  "source": "translated",
+  "en_name": "Contact Lurk B",
+  "en_desc": "Round is based on lurker's success on B Site while the rest of team making noise on Mid and A."
+ },
+ "default_overpass_33": {
+  "name": "短道快冲",
+  "desc": "全队从短道快速集体推进。",
+  "source": "translated",
+  "en_name": "Short Burst",
+  "en_desc": "Fast group push through Short."
+ },
+ "default_overpass_34": {
+  "name": "B 区强起",
+  "desc": "朝 B 点打，后期再交火。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Round towards B Site with late engagement."
+ },
+ "default_overpass_35": {
+  "name": "B 区堆人",
+  "desc": "全经济局慢打 B 点。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Slow Full Eco round towards B Site.",
+  "official_rule_label": "堆"
+ },
+ "default_overpass_36": {
+  "name": "A 长接触",
+  "desc": "全经济局靠接触从 A 长推进。",
+  "source": "translated",
+  "en_name": "Long Contact",
+  "en_desc": "Contact-based Long push on Full Eco."
+ },
+ "default_overpass_37": {
+  "name": "A 长前压",
+  "desc": "CT 前压 A 长，提前抓进攻方。",
+  "source": "translated",
+  "en_name": "Long Push",
+  "en_desc": "CT players push Long to catch the attack early."
+ },
+ "default_overpass_38": {
+  "name": "中路压制",
+  "desc": "开局前压中路，不让对手控图。",
+  "source": "translated",
+  "en_name": "Mid Collapse",
+  "en_desc": "Players push Mid at round start to deny control."
+ },
+ "default_overpass_39": {
+  "name": "中路对抗",
+  "desc": "厕所和连接协同激进控中。",
+  "source": "translated",
+  "en_name": "Mid Fight",
+  "en_desc": "Toilets and Connector coordinated aggressive Mid control."
+ },
+ "default_overpass_40": {
+  "name": "B 区堆人",
+  "desc": "全队堆 B 点，按准备好的套路防守。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Players stack on B Site for a prepared and structured defense.",
+  "official_rule_label": "堆"
+ },
+ "default_overpass_41": {
+  "name": "A 长回防",
+  "desc": "回合中段前压 A 长拿信息，阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Long Retake",
+  "en_desc": "Players push Long mid-round to get information and prevent a possible attack."
+ },
+ "default_overpass_42": {
+  "name": "短道前压",
+  "desc": "全队一起冲短道。",
+  "source": "translated",
+  "en_name": "Short Push",
+  "en_desc": "Players rush Short together."
+ },
+ "default_overpass_43": {
+  "name": "A 区静步接触",
+  "desc": "快速前压厕所拿早期信息。",
+  "source": "translated",
+  "en_name": "A Contact",
+  "en_desc": "Fast push in Toilets for early info."
+ },
+ "default_overpass_44": {
+  "name": "连接压出",
+  "desc": "前压连接打中路。",
+  "source": "translated",
+  "en_name": "Connector Crunch",
+  "en_desc": "Players push Connector to fight Mid."
+ },
+ "default_overpass_45": {
+  "name": "A 长强起",
+  "desc": "强起后在 A 长打近距离站位。",
+  "source": "translated",
+  "en_name": "Long Force",
+  "en_desc": "Close-range Long setup with Force Buy"
+ },
+ "default_overpass_46": {
+  "name": "B 区强起",
+  "desc": "防守方在 B 点打激进。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Aggressive play from defenders on B Site"
+ },
+ "default_overpass_47": {
+  "name": "A 区经济局堆防",
+  "desc": "A 点全员堆防。",
+  "source": "translated",
+  "en_name": "A Eco Stack",
+  "en_desc": "Full A Site stack."
+ },
+ "default_overpass_48": {
+  "name": "B 区经济局堆防",
+  "desc": "B 点全员堆防。",
+  "source": "translated",
+  "en_name": "B Eco Stack",
+  "en_desc": "Full B Site stack."
+ },
+ "default_overpass_49": {
+  "name": "A 区保守防守",
+  "desc": "包点深位防守，前期不探头。",
+  "source": "translated",
+  "en_name": "Passive A Hold",
+  "en_desc": "Deep defensive setup on site with no early peeks."
+ },
+ "default_overpass_50": {
+  "name": "B 区稳守",
+  "desc": "B 点选手站深位，求最大安全。",
+  "source": "translated",
+  "en_name": "B Safe Hold",
+  "en_desc": "Players on B Site hold from deep angles for maximum safety."
+ },
+ "default_overpass_51": {
+  "name": "中路保守站位",
+  "desc": "厕所和连接稳守，不打早期对枪。",
+  "source": "translated",
+  "en_name": "Passive Mid Setup",
+  "en_desc": "Toilets and Connector play safely without taking early duels."
+ },
+ "default_overpass_52": {
+  "name": "A 区交叉火力",
+  "desc": "A 长、银行和楼梯构成三角交叉火力。",
+  "source": "translated",
+  "en_name": "A Crossfire Setup",
+  "en_desc": "Long, Bank and Stairs establish a strong three-way crossfire."
+ },
+ "default_overpass_53": {
+  "name": "B 区回防",
+  "desc": "CT 守天堂和涂鸦，宁可回防 B 也不早期对枪。",
+  "source": "translated",
+  "en_name": "Retake B",
+  "en_desc": "CT hold Heaven + Graffiti and prefer to retake B rather than fight early."
+ },
+ "default_overpass_54": {
+  "name": "A 区龟缩",
+  "desc": "包点打深位偏角，不探头。",
+  "source": "translated",
+  "en_name": "A Site Turtle",
+  "en_desc": "Deep off-angles on the site, no peeks."
+ },
+ "default_overpass_55": {
+  "name": "防偷人站位",
+  "desc": "在合适时机控住连接。",
+  "source": "translated",
+  "en_name": "Anti-Lurk Setup",
+  "en_desc": "Focus on controlling Connector in right timing."
+ },
+ "default_overpass_56": {
+  "name": "A 区堆人",
+  "desc": "半起时全队围绕 A 点组织防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players group around A Site to organize defense based on Semi-Buy."
+ },
+ "default_overpass_57": {
+  "name": "A 长偏角位",
+  "desc": "在 A 长旁边卡偏角，出其不意。",
+  "source": "translated",
+  "en_name": "Long Off-Angle",
+  "en_desc": "Players take angle next to Long to surprise opponent."
+ },
+ "default_overpass_58": {
+  "name": "守短道",
+  "desc": "经济差时加强短道。",
+  "source": "translated",
+  "en_name": "Short Hold",
+  "en_desc": "Strengthening on Short in conditions of poor buy."
+ },
+ "default_overpass_59": {
+  "name": "B 区堆人",
+  "desc": "4 人堆 B 点。",
+  "source": "translated",
+  "en_name": "B Stack",
+  "en_desc": "4 players stack on B Site."
+ },
+ "default_overpass_60": {
+  "name": "A 区全员集结",
+  "desc": "全员在 A 点站位，准备迎接进攻。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "All the players hold positions on A Site preparing for attack."
+ },
+ "default_overpass_61": {
+  "name": "控中",
+  "desc": "CT 控连接和厕所，稳住中路。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "CT play Connector and Toilets to stabilize Mid control."
+ },
+ "default_overpass_62": {
+  "name": "保守控图",
+  "desc": "两个包点和中路都保守防守。",
+  "source": "translated",
+  "en_name": "Passive Control",
+  "en_desc": "Players play passive defense on both bomb sites and Mid."
+ },
+ "default_overpass_63": {
+  "name": "B 区保守 + 连接",
+  "desc": "B 点选手深守，连接方向压中路。",
+  "source": "translated",
+  "en_name": "B Passive + Connector",
+  "en_desc": "B players stay deep while Connector pressures Mid."
+ },
+ "default_overpass_64": {
+  "name": "控中",
+  "desc": "靠连接轮转控中。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "Mid is controlled through Connector rotations."
+ },
+ "default_overpass_65": {
+  "name": "轮转控图",
+  "desc": "厕所和连接选手在 A 点与中路间积极轮转。",
+  "source": "translated",
+  "en_name": "Rotation Control",
+  "en_desc": "Toilets and Connector players rotate actively between A Site and Mid."
+ },
+ "default_overpass_66": {
+  "name": "短道前压",
+  "desc": "全队一起前压短道。",
+  "source": "translated",
+  "en_name": "Short Push",
+  "en_desc": "Players push Short together."
+ },
+ "default_overpass_67": {
+  "name": "A 区堆人",
+  "desc": "半起时全队堆 A 点加强防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players stack on A Site to strengthen defense in Semi-Buy situation."
+ },
+ "default_overpass_68": {
+  "name": "积极控中",
+  "desc": "多数人积极控中，拿信息并阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Active Mid",
+  "en_desc": "Most of players actively play on Mid to get the information and prevent the possible attack."
+ },
+ "default_overpass_69": {
+  "name": "中路强起",
+  "desc": "强起后在中路附近架交叉火力。",
+  "source": "translated",
+  "en_name": "Mid Force",
+  "en_desc": "Force-Buy crossfire around Mid."
+ },
+ "default_overpass_70": {
+  "name": "A 长堆人",
+  "desc": "多名 CT 守在 A 长附近，专防 A。",
+  "source": "translated",
+  "en_name": "Long Stack",
+  "en_desc": "Anti-A setup with multiple CT players around Long."
+ },
+ "default_overpass_71": {
+  "name": "A 区深位经济局",
+  "desc": "CT 在 A 点深位架枪，不探头。",
+  "source": "translated",
+  "en_name": "Deep Eco A",
+  "en_desc": "CT players hold deep angles on A without peeking."
+ },
+ "default_overpass_72": {
+  "name": "B 区经济局",
+  "desc": "B 点经济局堆防，把差经济的收益最大化。",
+  "source": "translated",
+  "en_name": "B Eco",
+  "en_desc": "B Site Eco stack to get the maximum result from poor buy."
+ },
+ "default_train_1": {
+  "name": "A 区快攻",
+  "desc": "经 A 大道和常春藤快速冲 A。",
+  "source": "translated",
+  "en_name": "Fast A",
+  "en_desc": "A quick burst through Main + Ivy."
+ },
+ "default_train_2": {
+  "name": "B 区静步接触",
+  "desc": "在 B 小屋静步摸进，一接触就立刻爆发强攻。",
+  "source": "translated",
+  "en_name": "B Contact",
+  "en_desc": "Silent approach in B House, instant explosive push on the first contact."
+ },
+ "default_train_3": {
+  "name": "A 区全员集结",
+  "desc": "从 A 大道和常春藤两路投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "Full utility execute onto A with players from Main and from Ivy."
+ },
+ "default_train_4": {
+  "name": "狗洞快攻",
+  "desc": "迅速控下狗洞，再快速合围 A 点。",
+  "source": "translated",
+  "en_name": "Fast Pop Dog",
+  "en_desc": "Immediate Pop Dog control with fast collapse onto A."
+ },
+ "default_train_5": {
+  "name": "夹击 B",
+  "desc": "主攻下层，同时分一路走上层夹击。",
+  "source": "translated",
+  "en_name": "Split B",
+  "en_desc": "Players hit Lower while splitting through Upper.",
+  "official_rule_label": "分裂 B"
+ },
+ "default_train_6": {
+  "name": "半起快攻 A",
+  "desc": "从常春藤快速推进，专打近距离对枪。",
+  "source": "translated",
+  "en_name": "Poor buy Rush A",
+  "en_desc": "Fast push through Ivy - focus on close-range duels."
+ },
+ "default_train_7": {
+  "name": "狗洞接触",
+  "desc": "前压狗洞找早期对枪，一人在 B 附近潜伏等转点。",
+  "source": "translated",
+  "en_name": "Pop Dog Contact",
+  "en_desc": "Players push Pop Dog for early duels, one lurks around B for rotations."
+ },
+ "default_train_8": {
+  "name": "A 区回马枪",
+  "desc": "先在 A 制造假压力，退回后再突然杀回。",
+  "source": "translated",
+  "en_name": "Double Pump A",
+  "en_desc": "Fake pressure on A, fall back and then return for a sudden hit."
+ },
+ "default_train_9": {
+  "name": "B 区强起集结",
+  "desc": "全队用手枪集结强打 B 点。",
+  "source": "translated",
+  "en_name": "B Force Stack",
+  "en_desc": "Full team hit onto B with pistols."
+ },
+ "default_train_10": {
+  "name": "A 区强起接触",
+  "desc": "从 A 大道和常春藤静步慢摸接触，不用道具。",
+  "source": "translated",
+  "en_name": "A Contact Force",
+  "en_desc": "Slow contact walk out of Main and Ivy, no utility."
+ },
+ "default_train_11": {
+  "name": "A 大道全员集结",
+  "desc": "五人全部守 A 大道，等待 CT 前压。",
+  "source": "translated",
+  "en_name": "Full Main Stack",
+  "en_desc": "All five players hold Main, waiting for CT aggression."
+ },
+ "default_train_12": {
+  "name": "B 区经济局快攻",
+  "desc": "经济局从 B 小屋乱冲。",
+  "source": "translated",
+  "en_name": "B Eco Rush",
+  "en_desc": "Eco chaotic rush through B House."
+ },
+ "default_train_13": {
+  "name": "默认控图 + 后期打 A",
+  "desc": "前期控图，后期协同爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Default Hold + Late A",
+  "en_desc": "Map control early, then a coordinated late A execute."
+ },
+ "default_train_14": {
+  "name": "慢控狗洞",
+  "desc": "谨慎控狗洞、少用道具，再转 A 点或连接。",
+  "source": "translated",
+  "en_name": "Slow Pop Dog Control",
+  "en_desc": "Careful, utility-light Pop Dog control with transition to A or Connector."
+ },
+ "default_train_15": {
+  "name": "后期打 A",
+  "desc": "后期时机投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Late A",
+  "en_desc": "Full utility execute onto A at the late timing."
+ },
+ "default_train_16": {
+  "name": "常春藤慢压转 B",
+  "desc": "常春藤慢压，后期决定打 B。",
+  "source": "translated",
+  "en_name": "Slow Ivy to B",
+  "en_desc": "Slow Ivy pressure with late commitment to B."
+ },
+ "default_train_17": {
+  "name": "B 区后期接触",
+  "desc": "在 B 小屋慢守，接触后爆发。",
+  "source": "translated",
+  "en_name": "B Late Contact",
+  "en_desc": "Slow hold in B House to contact burst."
+ },
+ "default_train_18": {
+  "name": "常春藤潜伏",
+  "desc": "一人守常春藤等 CT 犯错，其余人默认站位。",
+  "source": "translated",
+  "en_name": "A Lurk Ivy",
+  "en_desc": "One player holds Ivy, waiting for CT mistakes while others hold defaults."
+ },
+ "default_train_19": {
+  "name": "B 区反前压",
+  "desc": "全队深守 B 小屋，惩罚 CT 前压。",
+  "source": "translated",
+  "en_name": "Anti Push B",
+  "en_desc": "Team stays deep in B House to punish CT aggression."
+ },
+ "default_train_20": {
+  "name": "假打 B",
+  "desc": "向 B 制造声势和假压力，随后转点真打 A。",
+  "source": "translated",
+  "en_name": "Fake B",
+  "en_desc": "Noise and fake pressure toward B, then rotate for real hit at A.",
+  "official_rule_label": "假B"
+ },
+ "default_train_21": {
+  "name": "A 大道慢打",
+  "desc": "强起后全员守 A 大道，等 CT 先动。",
+  "source": "translated",
+  "en_name": "Slow Main",
+  "en_desc": "All players hold Main with Force Buy, waiting for CT to move first."
+ },
+ "default_train_22": {
+  "name": "B 区强起接触",
+  "desc": "从 B 小屋静步接触进攻。",
+  "source": "translated",
+  "en_name": "B Contact Force",
+  "en_desc": "Slow contact hit through B House."
+ },
+ "default_train_23": {
+  "name": "A 大道堆人",
+  "desc": "全队在 A 大道集结找对枪。",
+  "source": "translated",
+  "en_name": "Main Stack",
+  "en_desc": "Full team group looking for duels on Main."
+ },
+ "default_train_24": {
+  "name": "A 区堆人",
+  "desc": "全队堆在 A 点，预判对手爆弹。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Team stacks A site expecting an execute."
+ },
+ "default_train_25": {
+  "name": "控狗洞",
+  "desc": "在狗洞抢空间，挑战 A 点和连接。",
+  "source": "translated",
+  "en_name": "Pop Dog Control",
+  "en_desc": "Players take space in Pop Dog and challenge A Site and Connector."
+ },
+ "default_train_26": {
+  "name": "夹击 A",
+  "desc": "抢占狗洞空间，同时从 A 大道和常春藤逼近 A 点。",
+  "source": "translated",
+  "en_name": "Split A",
+  "en_desc": "Players take Pop Dog space while approaching A through Main and Ivy.",
+  "official_rule_label": "分裂 A"
+ },
+ "default_train_27": {
+  "name": "全面控狗洞",
+  "desc": "烟封常春藤和连接，有组织地接管 A 点。",
+  "source": "translated",
+  "en_name": "Full Pop Dog Domination",
+  "en_desc": "Smokes on Ivy and Connector for structured A Site takeover."
+ },
+ "default_train_28": {
+  "name": "控 B",
+  "desc": "守住 B 小屋和狗洞，持续施压但不冒险。",
+  "source": "translated",
+  "en_name": "Control B",
+  "en_desc": "Hold B House and Pop Dog with constant map pressure but minimal risk."
+ },
+ "default_train_29": {
+  "name": "双重假打",
+  "desc": "前期在 A 露面，假打 B 后最后爆弹 A。",
+  "source": "translated",
+  "en_name": "Double Fake",
+  "en_desc": "Early presence on A with fake B hit and A execute at the end."
+ },
+ "default_train_30": {
+  "name": "静步夹击 A",
+  "desc": "经狗洞和 A 大道夹击 A 点，道具不多。",
+  "source": "translated",
+  "en_name": "Contact Split A",
+  "en_desc": "Split onto A through Pop Dog and Main without much utility."
+ },
+ "default_train_31": {
+  "name": "锁狗洞",
+  "desc": "半起针对 A 点防守者集中对枪。",
+  "source": "translated",
+  "en_name": "Pop Dog Lockdown",
+  "en_desc": "Focused Semi-Buy duels to punish A Site defenders."
+ },
+ "default_train_32": {
+  "name": "静步潜伏 B",
+  "desc": "回合押在 B 点潜伏者身上，其余人在狗洞和 A 制造动静。",
+  "source": "translated",
+  "en_name": "Contact Lurk B",
+  "en_desc": "Round is based on lurker's success on B Site while the rest of team making noise in Pop Dog and A."
+ },
+ "default_train_33": {
+  "name": "常春藤快冲",
+  "desc": "全队从常春藤快速集体推进。",
+  "source": "translated",
+  "en_name": "Ivy Burst",
+  "en_desc": "Fast group push through Ivy."
+ },
+ "default_train_34": {
+  "name": "B 区强起",
+  "desc": "朝 B 点打，后期再交火。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Round towards B Site with late engagement."
+ },
+ "default_train_35": {
+  "name": "B 区堆人",
+  "desc": "全经济局慢打 B 点。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Slow Full Eco round towards B Site.",
+  "official_rule_label": "堆"
+ },
+ "default_train_36": {
+  "name": "A 大道接触",
+  "desc": "全经济局靠接触从 A 大道推进。",
+  "source": "translated",
+  "en_name": "Main Contact",
+  "en_desc": "Contact-based Main push on Full Eco."
+ },
+ "default_train_37": {
+  "name": "A 大道前压",
+  "desc": "CT 前压 A 大道，提前抓进攻方。",
+  "source": "translated",
+  "en_name": "Main Push",
+  "en_desc": "CT players push Main to catch the attack early."
+ },
+ "default_train_38": {
+  "name": "常春藤压制",
+  "desc": "开局前压常春藤，不让对手控图。",
+  "source": "translated",
+  "en_name": "Ivy Collapse",
+  "en_desc": "Players push Ivy at round start to deny control."
+ },
+ "default_train_39": {
+  "name": "狗洞对抗",
+  "desc": "A 大道、连接和 A 点协同激进控中。",
+  "source": "translated",
+  "en_name": "Pop Fight",
+  "en_desc": "Main, Connector and A Site coordinated aggressive Mid control."
+ },
+ "default_train_40": {
+  "name": "B 区堆人",
+  "desc": "全队堆 B 点，按准备好的套路防守。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Players stack on B Site for a prepared and structured defense.",
+  "official_rule_label": "堆"
+ },
+ "default_train_41": {
+  "name": "A 大道回防",
+  "desc": "回合中段前压 A 大道拿信息，阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Main Retake",
+  "en_desc": "Players push Main mid-round to get information and prevent a possible attack."
+ },
+ "default_train_42": {
+  "name": "常春藤前压",
+  "desc": "全队一起冲常春藤。",
+  "source": "translated",
+  "en_name": "Ivy Push",
+  "en_desc": "Players rush Ivy together."
+ },
+ "default_train_43": {
+  "name": "A 区静步接触",
+  "desc": "快速前压 A 大道拿早期信息。",
+  "source": "translated",
+  "en_name": "A Contact",
+  "en_desc": "Fast push in Main for early info."
+ },
+ "default_train_44": {
+  "name": "下层压出",
+  "desc": "从下层压出去打 B 小屋。",
+  "source": "translated",
+  "en_name": "Lower Crunch",
+  "en_desc": "Players push out of Lower to fight B House."
+ },
+ "default_train_45": {
+  "name": "A 大道强起",
+  "desc": "强起后在 A 大道打近距离站位。",
+  "source": "translated",
+  "en_name": "Main Force",
+  "en_desc": "Close-range Main setup with Force Buy"
+ },
+ "default_train_46": {
+  "name": "B 区强起",
+  "desc": "防守方在 B 点打激进。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Aggressive play from defenders on B Site"
+ },
+ "default_train_47": {
+  "name": "A 区经济局堆防",
+  "desc": "A 点全员堆防。",
+  "source": "translated",
+  "en_name": "A Eco Stack",
+  "en_desc": "Full A Site stack."
+ },
+ "default_train_48": {
+  "name": "B 区经济局堆防",
+  "desc": "B 点全员堆防。",
+  "source": "translated",
+  "en_name": "B Eco Stack",
+  "en_desc": "Full B Site stack."
+ },
+ "default_train_49": {
+  "name": "A 区保守防守",
+  "desc": "包点深位防守，前期不探头。",
+  "source": "translated",
+  "en_name": "Passive A Hold",
+  "en_desc": "Deep defensive setup on site with no early peeks."
+ },
+ "default_train_50": {
+  "name": "B 区稳守",
+  "desc": "B 点选手站深位，求最大安全。",
+  "source": "translated",
+  "en_name": "B Safe Hold",
+  "en_desc": "Players on B Site hold from deep angles for maximum safety."
+ },
+ "default_train_51": {
+  "name": "A 区保守站位",
+  "desc": "A3 和连接稳守，不打早期对枪。",
+  "source": "translated",
+  "en_name": "Passive A Setup",
+  "en_desc": "A3 and Connector play safely without taking early duels."
+ },
+ "default_train_52": {
+  "name": "A 区交叉火力",
+  "desc": "A3、三明治和狗洞构成三角交叉火力。",
+  "source": "translated",
+  "en_name": "A Crossfire Setup",
+  "en_desc": "A3, Sandwich and Pop Dog establish a strong three-way crossfire."
+ },
+ "default_train_53": {
+  "name": "B 区回防",
+  "desc": "CT 守连接，宁可回防 B 也不早期对枪。",
+  "source": "translated",
+  "en_name": "Retake B",
+  "en_desc": "CT hold Connector and prefer to retake B rather than fight early."
+ },
+ "default_train_54": {
+  "name": "A 区龟缩",
+  "desc": "包点打深位偏角，不探头。",
+  "source": "translated",
+  "en_name": "A Site Turtle",
+  "en_desc": "Deep off-angles on the site, no peeks."
+ },
+ "default_train_55": {
+  "name": "防偷人站位",
+  "desc": "在合适时机控住狗洞。",
+  "source": "translated",
+  "en_name": "Anti-Lurk Setup",
+  "en_desc": "Focus on controlling Pop Dog in right timing."
+ },
+ "default_train_56": {
+  "name": "A 区堆人",
+  "desc": "半起时全队围绕 A 点组织防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players group around A Site to organize defense based on Semi-Buy."
+ },
+ "default_train_57": {
+  "name": "A 大道偏角位",
+  "desc": "在 A 大道旁边卡偏角，出其不意。",
+  "source": "translated",
+  "en_name": "Main Off-Angle",
+  "en_desc": "Players take angle next to Main to surprise opponent."
+ },
+ "default_train_58": {
+  "name": "守常春藤",
+  "desc": "经济差时加强常春藤。",
+  "source": "translated",
+  "en_name": "Ivy Hold",
+  "en_desc": "Strengthening on Ivy in conditions of poor buy."
+ },
+ "default_train_59": {
+  "name": "B 区堆人",
+  "desc": "4 人堆 B 点。",
+  "source": "translated",
+  "en_name": "B Stack",
+  "en_desc": "4 players stack on B Site."
+ },
+ "default_train_60": {
+  "name": "A 区全员集结",
+  "desc": "全员在 A 点站位，准备迎接进攻。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "All the players hold positions on A Site preparing for attack."
+ },
+ "default_train_61": {
+  "name": "控 A",
+  "desc": "CT 控连接和 A3，稳住 A 点。",
+  "source": "translated",
+  "en_name": "A Control",
+  "en_desc": "CT play Connector and A3 to stabilize A control."
+ },
+ "default_train_62": {
+  "name": "保守控图",
+  "desc": "两个包点和狗洞都保守防守。",
+  "source": "translated",
+  "en_name": "Passive Control",
+  "en_desc": "Players play passive defense on both bomb sites and Pop Dog."
+ },
+ "default_train_63": {
+  "name": "B 区保守 + 上层",
+  "desc": "B 点选手深守，上层压 B 小屋。",
+  "source": "translated",
+  "en_name": "B Passive + Upper",
+  "en_desc": "B players stay deep while Upper pressures B House."
+ },
+ "default_train_64": {
+  "name": "控狗洞",
+  "desc": "靠连接和 A 点轮转控狗洞。",
+  "source": "translated",
+  "en_name": "Pop Dog Control",
+  "en_desc": "Pop Dog is controlled through Connector and A Site rotations."
+ },
+ "default_train_65": {
+  "name": "轮转控图",
+  "desc": "狗洞和连接选手在 A、B 点间积极轮转。",
+  "source": "translated",
+  "en_name": "Rotation Control",
+  "en_desc": "Pop Dog and Connector players rotate actively between A and B Site."
+ },
+ "default_train_66": {
+  "name": "常春藤前压",
+  "desc": "全队一起前压常春藤。",
+  "source": "translated",
+  "en_name": "Ivy Push",
+  "en_desc": "Players push Ivy together."
+ },
+ "default_train_67": {
+  "name": "A 区堆人",
+  "desc": "半起时全队堆 A 点加强防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players stack on A Site to strengthen defense in Semi-Buy situation."
+ },
+ "default_train_68": {
+  "name": "积极控 A",
+  "desc": "多数人积极控 A，拿信息并阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Active A",
+  "en_desc": "Most of players actively play on A to get the information and prevent the possible attack."
+ },
+ "default_train_69": {
+  "name": "常春藤强起",
+  "desc": "强起后在常春藤附近架交叉火力。",
+  "source": "translated",
+  "en_name": "Ivy Force",
+  "en_desc": "Force-Buy crossfire around Ivy."
+ },
+ "default_train_70": {
+  "name": "A 大道堆人",
+  "desc": "多名 CT 守在 A 大道附近，专防 A。",
+  "source": "translated",
+  "en_name": "Main Stack",
+  "en_desc": "Anti-A setup with multiple CT players around Main."
+ },
+ "default_train_71": {
+  "name": "A 区深位经济局",
+  "desc": "CT 在 A 点深位架枪，不探头。",
+  "source": "translated",
+  "en_name": "Deep Eco A",
+  "en_desc": "CT players hold deep angles on A without peeking."
+ },
+ "default_train_72": {
+  "name": "B 区经济局",
+  "desc": "B 点经济局堆防，把差经济的收益最大化。",
+  "source": "translated",
+  "en_name": "B Eco",
+  "en_desc": "B Site Eco stack to get the maximum result from poor buy."
+ },
+ "default_anubis_10": {
+  "name": "A 区快攻",
+  "desc": "从 A 大道快速冲点。",
+  "source": "translated",
+  "en_name": "Fast A",
+  "en_desc": "A quick burst through A Main."
+ },
+ "default_anubis_11": {
+  "name": "B 区静步接触",
+  "desc": "在 B 大道静步摸进，一接触就立刻爆发强攻。",
+  "source": "translated",
+  "en_name": "B Contact",
+  "en_desc": "Silent approach in B Main, instant explosive push on the first contact."
+ },
+ "default_anubis_12": {
+  "name": "A 区全员集结",
+  "desc": "从 A 大道和中路两路投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "Full utility execute onto A with players from A Main and from Mid."
+ },
+ "default_anubis_13": {
+  "name": "中路快攻",
+  "desc": "迅速控下中路，再快速合围神庙。",
+  "source": "translated",
+  "en_name": "Fast Mid",
+  "en_desc": "Immediate Mid control with fast collapse in Temple.",
+  "official_rule_label": "快速中速"
+ },
+ "default_anubis_14": {
+  "name": "夹击 B",
+  "desc": "主攻 B 大道，同时分一路走中路夹击。",
+  "source": "translated",
+  "en_name": "Split B",
+  "en_desc": "Players hit B Main while splitting through Mid.",
+  "official_rule_label": "分裂 B"
+ },
+ "default_anubis_15": {
+  "name": "半起快攻 A",
+  "desc": "从 A 大道快速推进，专打近距离对枪。",
+  "source": "translated",
+  "en_name": "Poor buy Rush A",
+  "en_desc": "Fast push through A Main - focus on close-range duels."
+ },
+ "default_anubis_16": {
+  "name": "中路接触",
+  "desc": "四人在中路找早期对枪，一人在 B 附近潜伏等转点。",
+  "source": "translated",
+  "en_name": "Mid Contact",
+  "en_desc": "Four players peek Mid for early duels, one lurks around B for rotations."
+ },
+ "default_anubis_18": {
+  "name": "A 区回马枪",
+  "desc": "先在 A 制造假压力，退回后再突然杀回。",
+  "source": "translated",
+  "en_name": "Double Pump A",
+  "en_desc": "Fake pressure on A, fall back and then return for a sudden hit."
+ },
+ "default_anubis_19": {
+  "name": "B 区强起集结",
+  "desc": "全队用手枪集结强打 B 点。",
+  "source": "translated",
+  "en_name": "B Force Stack",
+  "en_desc": "Full team hit onto B with pistols."
+ },
+ "default_anubis_20": {
+  "name": "A 区强起接触",
+  "desc": "从 A 大道静步慢摸接触，不用道具。",
+  "source": "translated",
+  "en_name": "A Contact Force",
+  "en_desc": "Slow contact walk out of A Main, no utility."
+ },
+ "default_anubis_21": {
+  "name": "B 大道全员集结",
+  "desc": "五人全部守 B 大道，等待 CT 前压。",
+  "source": "translated",
+  "en_name": "Full B Main Stack",
+  "en_desc": "All five players hold B Main, waiting for CT aggression."
+ },
+ "default_anubis_22": {
+  "name": "B 区经济局快攻",
+  "desc": "经济局从 B 大道乱冲。",
+  "source": "translated",
+  "en_name": "B Eco Rush",
+  "en_desc": "Eco chaotic rush through B Main."
+ },
+ "default_anubis_23": {
+  "name": "默认控图 + 后期打 A",
+  "desc": "前期控图，后期协同爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Default Hold + Late A",
+  "en_desc": "Map control early, then a coordinated late A execute."
+ },
+ "default_anubis_24": {
+  "name": "慢控中路",
+  "desc": "谨慎控中、少用道具，再转摄像头或神庙。",
+  "source": "translated",
+  "en_name": "Slow Mid Control",
+  "en_desc": "Careful, utility-light Mid control with transition to Camera or Temple."
+ },
+ "default_anubis_25": {
+  "name": "后期打 A",
+  "desc": "后期时机投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Late A",
+  "en_desc": "Full utility execute onto A at the late timing."
+ },
+ "default_anubis_26": {
+  "name": "慢控中转 B",
+  "desc": "中路慢压，后期决定打 B。",
+  "source": "translated",
+  "en_name": "Slow Mid to B",
+  "en_desc": "Slow Mid pressure with late commitment to B."
+ },
+ "default_anubis_27": {
+  "name": "B 区后期接触",
+  "desc": "在 B 大道慢守，接触后爆发。",
+  "source": "translated",
+  "en_name": "B Late Contact",
+  "en_desc": "Slow hold in B Main to contact burst."
+ },
+ "default_anubis_28": {
+  "name": "A 大道潜伏",
+  "desc": "一人守 A 大道等 CT 犯错，其余人默认站位。",
+  "source": "translated",
+  "en_name": "A Lurk Main",
+  "en_desc": "One player holds A Main, waiting for CT mistakes while others hold defaults."
+ },
+ "default_anubis_29": {
+  "name": "B 区反前压",
+  "desc": "全队深守 B 大道，惩罚 CT 前压。",
+  "source": "translated",
+  "en_name": "Anti Push B",
+  "en_desc": "Team stays deep in B Main to punish CT aggression."
+ },
+ "default_anubis_30": {
+  "name": "假打 B",
+  "desc": "向 B 制造声势和假压力，随后转点真打 A。",
+  "source": "translated",
+  "en_name": "Fake B",
+  "en_desc": "Noise and fake pressure toward B, then rotate for real hit at A.",
+  "official_rule_label": "假B"
+ },
+ "default_anubis_31": {
+  "name": "大道慢打",
+  "desc": "强起后全员守大道，等 CT 先动。",
+  "source": "translated",
+  "en_name": "Slow Main",
+  "en_desc": "All players hold Main with Force Buy, waiting for CT to move first."
+ },
+ "default_anubis_32": {
+  "name": "B 区强起接触",
+  "desc": "从大道静步接触进攻。",
+  "source": "translated",
+  "en_name": "B Contact Force",
+  "en_desc": "Slow contact hit through Main."
+ },
+ "default_anubis_33": {
+  "name": "中路堆人",
+  "desc": "全队在中路集结找对枪。",
+  "source": "translated",
+  "en_name": "Mid Stack",
+  "en_desc": "Full team group looking for duels on Mid."
+ },
+ "default_anubis_34": {
+  "name": "A 区堆人",
+  "desc": "全队堆在 A 点，预判对手爆弹。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Team stacks A site expecting an execute."
+ },
+ "default_anubis_35": {
+  "name": "控中",
+  "desc": "在中路抢空间，挑战神庙和摄像头。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "Players take space on Mid and challenge Temple and Camera."
+ },
+ "default_anubis_36": {
+  "name": "夹击 A",
+  "desc": "抢占中路空间，同时从大道逼近 A 点。",
+  "source": "translated",
+  "en_name": "Split A",
+  "en_desc": "Players take Mid space while approaching A through Main.",
+  "official_rule_label": "分裂 A"
+ },
+ "default_anubis_37": {
+  "name": "全面控中",
+  "desc": "烟封神庙，有组织地接管中路。",
+  "source": "translated",
+  "en_name": "Full Mid Domination",
+  "en_desc": "Smoke in Temple for structured Mid takeover."
+ },
+ "default_anubis_38": {
+  "name": "控 B",
+  "desc": "守住中路和水道，持续施压但不冒险。",
+  "source": "translated",
+  "en_name": "Control B",
+  "en_desc": "Hold Mid and Water with constant map pressure but minimal risk."
+ },
+ "default_anubis_39": {
+  "name": "双重假打",
+  "desc": "前期在 A 露面，假打 B 后最后爆弹 A。",
+  "source": "translated",
+  "en_name": "Double Fake",
+  "en_desc": "Early presence on A with fake B hit and A execute at the end."
+ },
+ "default_anubis_40": {
+  "name": "静步夹击 A",
+  "desc": "经中路和 A 大道夹击 A 点，道具不多。",
+  "source": "translated",
+  "en_name": "Contact Split A",
+  "en_desc": "Split onto A through Mid and A Main without much utility."
+ },
+ "default_anubis_41": {
+  "name": "锁中",
+  "desc": "半起针对中路防守者集中对枪。",
+  "source": "translated",
+  "en_name": "Mid Lockdown",
+  "en_desc": "Focused Semi-Buy duels to punish Mid defenders."
+ },
+ "default_anubis_42": {
+  "name": "静步潜伏 B",
+  "desc": "回合押在 B 点潜伏者身上，其余人在中路和 A 制造动静。",
+  "source": "translated",
+  "en_name": "Contact Lurk B",
+  "en_desc": "Round is based on lurker's success on B Site while the rest of team making noise on Mid and A."
+ },
+ "default_anubis_43": {
+  "name": "连接快冲",
+  "desc": "全队从连接快速集体推进。",
+  "source": "translated",
+  "en_name": "Connector Burst",
+  "en_desc": "Fast group push through Connector."
+ },
+ "default_anubis_44": {
+  "name": "B 区强起",
+  "desc": "朝 B 点打，后期再交火。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Round towards B Site with late engagement."
+ },
+ "default_anubis_45": {
+  "name": "B 区堆人",
+  "desc": "全经济局慢打 B 点。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Slow Full Eco round towards B Site.",
+  "official_rule_label": "堆"
+ },
+ "default_anubis_46": {
+  "name": "B 大道接触",
+  "desc": "全经济局靠接触从大道推进。",
+  "source": "translated",
+  "en_name": "B Main Contact",
+  "en_desc": "Contact-based Main push on Full Eco."
+ },
+ "default_anubis_47": {
+  "name": "B 大道前压",
+  "desc": "CT 前压大道，提前抓进攻方。",
+  "source": "translated",
+  "en_name": "B Main Push",
+  "en_desc": "CT players push Main to catch the attack early."
+ },
+ "default_anubis_48": {
+  "name": "大道压制",
+  "desc": "开局前压 A 大道，不让对手控图。",
+  "source": "translated",
+  "en_name": "Main Collapse",
+  "en_desc": "Players push A Main at round start to deny control."
+ },
+ "default_anubis_49": {
+  "name": "中路对抗",
+  "desc": "中路和连接协同激进控水道。",
+  "source": "translated",
+  "en_name": "Mid Fight",
+  "en_desc": "Mid and Connector coordinated aggressive Water control."
+ },
+ "default_anubis_50": {
+  "name": "B 区堆人",
+  "desc": "全队堆 B 点，按准备好的套路防守。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Players stack on B Site for a prepared and structured defense.",
+  "official_rule_label": "堆"
+ },
+ "default_anubis_51": {
+  "name": "大道回防",
+  "desc": "回合中段前压大道拿信息，阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Main Retake",
+  "en_desc": "Players push Main mid-round to get information and prevent a possible attack."
+ },
+ "default_anubis_52": {
+  "name": "楼梯快攻",
+  "desc": "全队一起冲楼梯。",
+  "source": "translated",
+  "en_name": "Stairs Rush",
+  "en_desc": "Players rush Stairs together."
+ },
+ "default_anubis_53": {
+  "name": "A 区静步接触",
+  "desc": "快速前压 A 大道拿早期信息。",
+  "source": "translated",
+  "en_name": "A Contact",
+  "en_desc": "Fast push onto A Main for early info."
+ },
+ "default_anubis_54": {
+  "name": "中路压出",
+  "desc": "从中路压出去交火。",
+  "source": "translated",
+  "en_name": "Mid Crunch",
+  "en_desc": "Players push out of Mid to fight."
+ },
+ "default_anubis_55": {
+  "name": "B 大道强起",
+  "desc": "强起后在 B 大道打近距离站位。",
+  "source": "translated",
+  "en_name": "B Main Force",
+  "en_desc": "Close-range B Main setup with Force Buy."
+ },
+ "default_anubis_56": {
+  "name": "B 区强起",
+  "desc": "防守方在 B 点打激进。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Aggressive play from defenders on B Site."
+ },
+ "default_anubis_57": {
+  "name": "A 区经济局堆防",
+  "desc": "A 点全员堆防。",
+  "source": "translated",
+  "en_name": "A Eco Stack",
+  "en_desc": "Full A Site stack."
+ },
+ "default_anubis_58": {
+  "name": "B 区经济局堆防",
+  "desc": "B 点全员堆防。",
+  "source": "translated",
+  "en_name": "B Eco Stack",
+  "en_desc": "Full B Site stack."
+ },
+ "default_anubis_59": {
+  "name": "A 区保守防守",
+  "desc": "包点深位防守，前期不探头。",
+  "source": "translated",
+  "en_name": "Passive A Hold",
+  "en_desc": "Deep defensive setup on site with no early peeks."
+ },
+ "default_anubis_61": {
+  "name": "B 区稳守",
+  "desc": "B 点选手站深位，求最大安全。",
+  "source": "translated",
+  "en_name": "B Safe Hold",
+  "en_desc": "Players on B Site hold from deep angles for maximum safety."
+ },
+ "default_anubis_62": {
+  "name": "中路保守站位",
+  "desc": "神庙和摄像头稳守，不打早期对枪。",
+  "source": "translated",
+  "en_name": "Passive Mid Setup",
+  "en_desc": "Temple and Camera play safely without taking early duels."
+ },
+ "default_anubis_63": {
+  "name": "A 区交叉火力",
+  "desc": "天堂、包点和摄像头构成三角交叉火力。",
+  "source": "translated",
+  "en_name": "A Crossfire Setup",
+  "en_desc": "Heaven, Site and Camera establish a strong three-way crossfire."
+ },
+ "default_anubis_64": {
+  "name": "B 区回防",
+  "desc": "CT 守 B 点后方，宁可回防 B 也不早期对枪。",
+  "source": "translated",
+  "en_name": "Retake B",
+  "en_desc": "CT hold Back Site and prefer to retake B rather than fight early."
+ },
+ "default_anubis_65": {
+  "name": "A 区龟缩",
+  "desc": "包点打深位偏角，不探头。",
+  "source": "translated",
+  "en_name": "A Site Turtle",
+  "en_desc": "Deep off-angles on the site, no peeks."
+ },
+ "default_anubis_66": {
+  "name": "防偷人站位",
+  "desc": "在合适时机控住中路。",
+  "source": "translated",
+  "en_name": "Anti-Lurk Setup",
+  "en_desc": "Focus on controlling Mid in right timing."
+ },
+ "default_anubis_67": {
+  "name": "A 区堆人",
+  "desc": "半起时全队围绕 A 点组织防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players group around A Site to organize defense based on Semi-Buy."
+ },
+ "default_anubis_68": {
+  "name": "大道偏角位",
+  "desc": "在大道旁边卡偏角，出其不意。",
+  "source": "translated",
+  "en_name": "Main Off-Angle",
+  "en_desc": "Players take angle next to Main to surprise opponent."
+ },
+ "default_anubis_69": {
+  "name": "守水道",
+  "desc": "经济差时加强水道。",
+  "source": "translated",
+  "en_name": "Water Hold",
+  "en_desc": "Strengthening on Water in conditions of poor buy."
+ },
+ "default_anubis_70": {
+  "name": "B 区堆人",
+  "desc": "4 人堆 B 点。",
+  "source": "translated",
+  "en_name": "B Stack",
+  "en_desc": "4 players stack on B Site."
+ },
+ "default_anubis_71": {
+  "name": "A 区全员集结",
+  "desc": "全员在 A 点站位，准备迎接进攻。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "All the players hold positions on A Site preparing for attack."
+ },
+ "default_anubis_72": {
+  "name": "控中",
+  "desc": "CT 控神庙和摄像头，建立中路控制。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "CT play Temple and Camera to establish Mid control."
+ },
+ "default_anubis_73": {
+  "name": "保守控图",
+  "desc": "两个包点和中路都保守防守。",
+  "source": "translated",
+  "en_name": "Passive Control",
+  "en_desc": "Players play passive defense on both bomb sites and Mid."
+ },
+ "default_anubis_74": {
+  "name": "B 区保守 + 连接",
+  "desc": "B 点选手深守，连接方向压水道。",
+  "source": "translated",
+  "en_name": "B Passive + Connector",
+  "en_desc": "B players stay deep while Connector pressures Water."
+ },
+ "default_anubis_76": {
+  "name": "控中",
+  "desc": "靠神庙和摄像头轮转控中。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "Mid is controlled through Temple and Camera rotations."
+ },
+ "default_anubis_77": {
+  "name": "轮转控图",
+  "desc": "摄像头位选手在 A 点与中路间积极轮转。",
+  "source": "translated",
+  "en_name": "Rotation Control",
+  "en_desc": "Camera player rotate actively between A Site and Mid."
+ },
+ "default_anubis_78": {
+  "name": "B 大道前压",
+  "desc": "全队一起前压大道。",
+  "source": "translated",
+  "en_name": "B Main Push",
+  "en_desc": "Players push Main together."
+ },
+ "default_anubis_79": {
+  "name": "A 区堆人",
+  "desc": "半起时全队堆 A 点加强防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players stack on A Site to strengthen defense in Semi-Buy situation."
+ },
+ "default_anubis_80": {
+  "name": "积极控中",
+  "desc": "多数人积极控中，拿信息并阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Active Mid",
+  "en_desc": "Most of players actively play on Mid to get the information and prevent the possible attack."
+ },
+ "default_anubis_81": {
+  "name": "中路强起",
+  "desc": "强起后在中路附近架交叉火力。",
+  "source": "translated",
+  "en_name": "Mid Force",
+  "en_desc": "Force-Buy crossfire around Mid."
+ },
+ "default_anubis_82": {
+  "name": "大道堆人",
+  "desc": "多名 CT 守在大道附近，专防 B。",
+  "source": "translated",
+  "en_name": "Main Stack",
+  "en_desc": "Anti-B setup with multiple CT players around Main."
+ },
+ "default_anubis_84": {
+  "name": "A 区深位经济局",
+  "desc": "CT 在 A 点深位架枪，不探头。",
+  "source": "translated",
+  "en_name": "Deep Eco A",
+  "en_desc": "CT players hold deep angles on A without peeking."
+ },
+ "default_anubis_85": {
+  "name": "B 区经济局",
+  "desc": "B 点经济局堆防，把差经济的收益最大化。",
+  "source": "translated",
+  "en_name": "B Eco",
+  "en_desc": "B Site Eco stack to get the maximum result from poor buy."
+ },
+ "default_cache_1": {
+  "name": "A 区快攻",
+  "desc": "从 A 大道快速冲点。",
+  "source": "translated",
+  "en_name": "Fast A",
+  "en_desc": "A quick burst through A Main."
+ },
+ "default_cache_2": {
+  "name": "B 区静步接触",
+  "desc": "在 B 大道静步摸进，一接触就立刻爆发强攻。",
+  "source": "translated",
+  "en_name": "B Contact",
+  "en_desc": "Silent approach in B Main, instant explosive push on the first contact."
+ },
+ "default_cache_3": {
+  "name": "A 区全员集结",
+  "desc": "从 A 大道和中路两路投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "Full utility execute onto A with players from A Main and from Mid."
+ },
+ "default_cache_4": {
+  "name": "中路快攻",
+  "desc": "迅速控下中路，再快速合围连接。",
+  "source": "translated",
+  "en_name": "Fast Mid",
+  "en_desc": "Immediate Mid control with fast collapse onto Connector.",
+  "official_rule_label": "快速中速"
+ },
+ "default_cache_5": {
+  "name": "夹击 B",
+  "desc": "主攻 B 大道，同时分一路走通风管夹击。",
+  "source": "translated",
+  "en_name": "Split B",
+  "en_desc": "Players hit B Main and split through Vents.",
+  "official_rule_label": "分裂 B"
+ },
+ "default_cache_6": {
+  "name": "半起快攻 A",
+  "desc": "从 A 大道快速推进，专打近距离对枪。",
+  "source": "translated",
+  "en_name": "Poor buy Rush A",
+  "en_desc": "Fast push through A Main - focus on close-range duels."
+ },
+ "default_cache_7": {
+  "name": "中路接触",
+  "desc": "在中路找早期对枪，同时有人在 B 附近潜伏等转点。",
+  "source": "translated",
+  "en_name": "Mid Contact",
+  "en_desc": "Players peek Mid for early duels and lurk around B for rotations."
+ },
+ "default_cache_8": {
+  "name": "A 区回马枪",
+  "desc": "先在 A 制造假压力，退回后再突然杀回。",
+  "source": "translated",
+  "en_name": "Double Pump A",
+  "en_desc": "Fake pressure on A, fall back and then return for a sudden hit."
+ },
+ "default_cache_9": {
+  "name": "B 区强起集结",
+  "desc": "全队用手枪集结强打 B 点。",
+  "source": "translated",
+  "en_name": "B Force Stack",
+  "en_desc": "Full team hit onto B with pistols."
+ },
+ "default_cache_10": {
+  "name": "A 区强起接触",
+  "desc": "从 A 大道静步慢摸接触，不用道具。",
+  "source": "translated",
+  "en_name": "A Contact Force",
+  "en_desc": "Slow contact walk out of A Main, no utility."
+ },
+ "default_cache_11": {
+  "name": "B 大厅全员集结",
+  "desc": "全员守 B 大厅，等待 CT 前压。",
+  "source": "translated",
+  "en_name": "Full B Halls Stack",
+  "en_desc": "Players hold B Halls, waiting for CT aggression."
+ },
+ "default_cache_12": {
+  "name": "B 区经济局快攻",
+  "desc": "经济局从 B 大道乱冲。",
+  "source": "translated",
+  "en_name": "B Eco Rush",
+  "en_desc": "Eco chaotic rush through B Main."
+ },
+ "default_cache_13": {
+  "name": "默认控图 + 后期打 A",
+  "desc": "前期控图，后期协同爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Default Hold + Late A",
+  "en_desc": "Map control early, then a coordinated late A execute."
+ },
+ "default_cache_14": {
+  "name": "慢控中路",
+  "desc": "谨慎控中、少用道具，再转高速或通风管。",
+  "source": "translated",
+  "en_name": "Slow Mid Control",
+  "en_desc": "Careful, utility-light Mid control with transition to Highway or Vents."
+ },
+ "default_cache_15": {
+  "name": "后期打 A",
+  "desc": "后期时机投满道具爆弹 A 点。",
+  "source": "translated",
+  "en_name": "Late A",
+  "en_desc": "Full utility execute onto A at the late timing."
+ },
+ "default_cache_16": {
+  "name": "慢控中转 B",
+  "desc": "中路慢压，后期决定打 B。",
+  "source": "translated",
+  "en_name": "Slow Mid to B",
+  "en_desc": "Slow Mid pressure with late commitment to B."
+ },
+ "default_cache_17": {
+  "name": "B 区后期接触",
+  "desc": "在 B 大道慢守，接触后爆发。",
+  "source": "translated",
+  "en_name": "B Late Contact",
+  "en_desc": "Slow hold in B Main to contact burst."
+ },
+ "default_cache_18": {
+  "name": "A 大道潜伏",
+  "desc": "守住 A 大道，等 CT 犯错。",
+  "source": "translated",
+  "en_name": "A Lurk Main",
+  "en_desc": "Players hold A Main, waiting for CT mistakes."
+ },
+ "default_cache_19": {
+  "name": "B 区反前压",
+  "desc": "全队深守 B 大厅，惩罚 CT 前压。",
+  "source": "translated",
+  "en_name": "Anti Push B",
+  "en_desc": "Team stays deep in B Halls to punish CT aggression."
+ },
+ "default_cache_20": {
+  "name": "假打 B",
+  "desc": "向 B 制造声势和假压力，随后转点真打 A。",
+  "source": "translated",
+  "en_name": "Fake B",
+  "en_desc": "Noise and fake pressure toward B, then rotate for real hit at A.",
+  "official_rule_label": "假B"
+ },
+ "default_cache_21": {
+  "name": "B 大道慢打",
+  "desc": "强起后守住 B 大道，等 CT 先动。",
+  "source": "translated",
+  "en_name": "Slow B Main",
+  "en_desc": "Players hold B Main with Force Buy, waiting for CT to move first."
+ },
+ "default_cache_22": {
+  "name": "B 区强起接触",
+  "desc": "从 B 大道静步接触进攻。",
+  "source": "translated",
+  "en_name": "B Contact Force",
+  "en_desc": "Slow contact hit through B Main."
+ },
+ "default_cache_23": {
+  "name": "中路堆人",
+  "desc": "全队在中路集结找对枪。",
+  "source": "translated",
+  "en_name": "Mid Stack",
+  "en_desc": "Full team group looking for duels on Mid."
+ },
+ "default_cache_24": {
+  "name": "A 区堆人",
+  "desc": "全队堆在 A 点，预判对手爆弹。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Team stacks A site expecting an execute."
+ },
+ "default_cache_25": {
+  "name": "控中",
+  "desc": "在中路抢空间，挑战高速和连接。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "Players take space on Mid and challenge Highway and Connector."
+ },
+ "default_cache_26": {
+  "name": "夹击 A",
+  "desc": "抢占中路空间，同时从大道逼近 A 点。",
+  "source": "translated",
+  "en_name": "Split A",
+  "en_desc": "Team takes Mid space while approaching A through Main.",
+  "official_rule_label": "分裂 A"
+ },
+ "default_cache_27": {
+  "name": "全面控中",
+  "desc": "烟封连接和高速，有组织地接管中路。",
+  "source": "translated",
+  "en_name": "Full Mid Domination",
+  "en_desc": "Smokes in Connector and Highway for structured Mid takeover."
+ },
+ "default_cache_28": {
+  "name": "控 B",
+  "desc": "守住 B 大道和中路，持续施压但不冒险。",
+  "source": "translated",
+  "en_name": "Control B",
+  "en_desc": "Hold B Main and Mid with constant map pressure but minimal risk."
+ },
+ "default_cache_29": {
+  "name": "双重假打",
+  "desc": "前期在 A 露面，假打 B 后最后爆弹 A。",
+  "source": "translated",
+  "en_name": "Double Fake",
+  "en_desc": "Early presence on A with fake B hit and A execute at the end."
+ },
+ "default_cache_30": {
+  "name": "静步夹击 A",
+  "desc": "经中路和 A 大道夹击 A 点，道具不多。",
+  "source": "translated",
+  "en_name": "Contact Split A",
+  "en_desc": "Split onto A through Mid and A Main without much utility."
+ },
+ "default_cache_31": {
+  "name": "锁中",
+  "desc": "半起针对中路防守者集中对枪。",
+  "source": "translated",
+  "en_name": "Mid Lockdown",
+  "en_desc": "Focused Semi-Buy duels to punish Mid defenders."
+ },
+ "default_cache_32": {
+  "name": "静步潜伏 B",
+  "desc": "回合押在 B 点潜伏者身上，其余人在中路和 A 制造动静。",
+  "source": "translated",
+  "en_name": "Contact Lurk B",
+  "en_desc": "Round is based on lurker's success on B Site while the rest of team making noise on Mid and A."
+ },
+ "default_cache_33": {
+  "name": "B 大道快冲",
+  "desc": "全队从 B 大道快速集体推进。",
+  "source": "translated",
+  "en_name": "B Main Burst",
+  "en_desc": "Fast group push through B Main."
+ },
+ "default_cache_34": {
+  "name": "B 区强起",
+  "desc": "朝 B 点打，后期再交火。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Round towards B Site with late engagement."
+ },
+ "default_cache_35": {
+  "name": "B 区堆人",
+  "desc": "全经济局慢打 B 点。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Slow Full Eco round towards B Site.",
+  "official_rule_label": "堆"
+ },
+ "default_cache_36": {
+  "name": "大道接触",
+  "desc": "全经济局靠接触从 B 大道推进。",
+  "source": "translated",
+  "en_name": "Main Contact",
+  "en_desc": "Contact-based B Main push on Full Eco."
+ },
+ "default_cache_37": {
+  "name": "大道前压",
+  "desc": "两名 CT 前压 B 大道，提前抓进攻方。",
+  "source": "translated",
+  "en_name": "Main Push",
+  "en_desc": "Two CT players push B Main to catch the attack early."
+ },
+ "default_cache_38": {
+  "name": "大道压制",
+  "desc": "开局前压 A 大道，不让对手控图。",
+  "source": "translated",
+  "en_name": "Main Collapse",
+  "en_desc": "Players push A Main at round start to deny control."
+ },
+ "default_cache_39": {
+  "name": "中路对抗",
+  "desc": "连接和高速协同激进控中。",
+  "source": "translated",
+  "en_name": "Mid Fight",
+  "en_desc": "Connector and Highway coordinated aggressive Mid control."
+ },
+ "default_cache_40": {
+  "name": "B 区堆人",
+  "desc": "全队堆 B 点，按准备好的套路防守。",
+  "source": "translated",
+  "en_name": "Stack B",
+  "en_desc": "Team stacks B Site for a prepared and structured defense.",
+  "official_rule_label": "堆"
+ },
+ "default_cache_41": {
+  "name": "大道回防",
+  "desc": "回合中段前压 B 大道拿信息，阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Main Retake",
+  "en_desc": "Players push B Main mid-round to get information and prevent a possible attack."
+ },
+ "default_cache_42": {
+  "name": "B 大道前压",
+  "desc": "全队一起冲 B 大道。",
+  "source": "translated",
+  "en_name": "B Main Push",
+  "en_desc": "Players rush B Main together."
+ },
+ "default_cache_43": {
+  "name": "A 区静步接触",
+  "desc": "快速前压 A 大道拿早期信息。",
+  "source": "translated",
+  "en_name": "A Contact",
+  "en_desc": "Fast push onto A Main for early info."
+ },
+ "default_cache_44": {
+  "name": "中路压出",
+  "desc": "从连接压出去打中路。",
+  "source": "translated",
+  "en_name": "Mid Crunch",
+  "en_desc": "Players push out of Connector to fight Mid."
+ },
+ "default_cache_45": {
+  "name": "大道强起",
+  "desc": "强起后在 B 大道打近距离站位。",
+  "source": "translated",
+  "en_name": "Main Force",
+  "en_desc": "Close-range B Main setup with Force Buy"
+ },
+ "default_cache_46": {
+  "name": "B 区强起",
+  "desc": "3 名防守者在 B 点打激进。",
+  "source": "translated",
+  "en_name": "Force B",
+  "en_desc": "Aggressive play from 3 defenders on B Site"
+ },
+ "default_cache_47": {
+  "name": "A 区经济局堆防",
+  "desc": "A 点全员堆防。",
+  "source": "translated",
+  "en_name": "A Eco Stack",
+  "en_desc": "Full A Site stack."
+ },
+ "default_cache_48": {
+  "name": "B 区经济局堆防",
+  "desc": "B 点全员堆防。",
+  "source": "translated",
+  "en_name": "B Eco Stack",
+  "en_desc": "Full B Site stack."
+ },
+ "default_cache_49": {
+  "name": "A 区保守防守",
+  "desc": "包点深位防守，前期不探头。",
+  "source": "translated",
+  "en_name": "Passive A Hold",
+  "en_desc": "Deep defensive setup on site with no early peeks."
+ },
+ "default_cache_50": {
+  "name": "B 区稳守",
+  "desc": "B 点选手站深位，求最大安全。",
+  "source": "translated",
+  "en_name": "B Safe Hold",
+  "en_desc": "Players on B Site hold from deep angles for maximum safety."
+ },
+ "default_cache_51": {
+  "name": "中路保守站位",
+  "desc": "连接和高速稳守，不打早期对枪。",
+  "source": "translated",
+  "en_name": "Passive Mid Setup",
+  "en_desc": "Connector and Highway play safely without taking early duels."
+ },
+ "default_cache_52": {
+  "name": "A 区交叉火力",
+  "desc": "猫道、A 点和卡车构成三角交叉火力。",
+  "source": "translated",
+  "en_name": "A Crossfire Setup",
+  "en_desc": "Catwalk, A Site and Truck establish a strong three-way crossfire."
+ },
+ "default_cache_53": {
+  "name": "B 区回防",
+  "desc": "CT 守天堂，宁可回防 B 也不早期对枪。",
+  "source": "translated",
+  "en_name": "Retake B",
+  "en_desc": "CT hold Heaven and prefer to retake B rather than fight early."
+ },
+ "default_cache_54": {
+  "name": "A 区龟缩",
+  "desc": "包点打深位偏角，不探头。",
+  "source": "translated",
+  "en_name": "A Site Turtle",
+  "en_desc": "Deep off-angles on the site, no peeks."
+ },
+ "default_cache_55": {
+  "name": "防偷人站位",
+  "desc": "在合适时机控住通风管。",
+  "source": "translated",
+  "en_name": "Anti-Lurk Setup",
+  "en_desc": "Focus on controlling Vents in right timing."
+ },
+ "default_cache_56": {
+  "name": "A 区堆人",
+  "desc": "半起时全队围绕 A 点组织防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players group aroung A Site to organize defense based on Semi-Buy."
+ },
+ "default_cache_57": {
+  "name": "大道偏角位",
+  "desc": "在 B 大道旁边卡偏角，出其不意。",
+  "source": "translated",
+  "en_name": "Main Off-Angle",
+  "en_desc": "Players take angle next to B Main to surprise opponent."
+ },
+ "default_cache_58": {
+  "name": "守高速",
+  "desc": "经济差时加强高速。",
+  "source": "translated",
+  "en_name": "Highway Hold",
+  "en_desc": "Strengthening on Highway in conditions of poor buy."
+ },
+ "default_cache_59": {
+  "name": "B 区堆人",
+  "desc": "全队堆 B 点。",
+  "source": "translated",
+  "en_name": "B Stack",
+  "en_desc": "Players stack on B Site."
+ },
+ "default_cache_60": {
+  "name": "A 区全员集结",
+  "desc": "全员在 A 点站位，准备迎接进攻。",
+  "source": "translated",
+  "en_name": "A Full Stack",
+  "en_desc": "All the players hold positions on A Site preparing for attack."
+ },
+ "default_cache_61": {
+  "name": "控中",
+  "desc": "CT 控连接和高速，稳住中路。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "CT play Connector and Highway to stabilize Mid control."
+ },
+ "default_cache_62": {
+  "name": "保守控图",
+  "desc": "两个包点和中路都保守防守。",
+  "source": "translated",
+  "en_name": "Passive Control",
+  "en_desc": "Players play passive defense on both bomb sites and Mid."
+ },
+ "default_cache_63": {
+  "name": "B 区保守 + 高速",
+  "desc": "B 点选手深守，高速方向压中路。",
+  "source": "translated",
+  "en_name": "B Passive + Highway",
+  "en_desc": "B players stay deep while Highway pressures Mid."
+ },
+ "default_cache_64": {
+  "name": "控中",
+  "desc": "靠连接和高速轮转控中。",
+  "source": "translated",
+  "en_name": "Mid Control",
+  "en_desc": "Mid is controlled through Connector and Highway rotations."
+ },
+ "default_cache_65": {
+  "name": "轮转控图",
+  "desc": "连接和猫道选手在 A 点与中路间积极轮转。",
+  "source": "translated",
+  "en_name": "Rotation Control",
+  "en_desc": "Connector and Catwalk players rotate actively between A Site and Mid."
+ },
+ "default_cache_66": {
+  "name": "大道前压",
+  "desc": "全队一起前压 B 大道。",
+  "source": "translated",
+  "en_name": "Main Push",
+  "en_desc": "Players push B Main together."
+ },
+ "default_cache_67": {
+  "name": "A 区堆人",
+  "desc": "半起时全队堆 A 点加强防守。",
+  "source": "translated",
+  "en_name": "A Stack",
+  "en_desc": "Players stack on A Site to strengthen defense in Semi-Buy situation."
+ },
+ "default_cache_68": {
+  "name": "积极控中",
+  "desc": "全队积极控中，拿信息并阻止可能的进攻。",
+  "source": "translated",
+  "en_name": "Active Mid",
+  "en_desc": "Team actively plays on Mid to get the information and prevent the possible attack."
+ },
+ "default_cache_69": {
+  "name": "中路强起",
+  "desc": "强起后在中路附近架交叉火力。",
+  "source": "translated",
+  "en_name": "Mid Force",
+  "en_desc": "Force-Buy crossfire around Mid."
+ },
+ "default_cache_70": {
+  "name": "大道堆人",
+  "desc": "多名 CT 守在 B 大道附近，专防 B。",
+  "source": "translated",
+  "en_name": "Main Stack",
+  "en_desc": "Anti-B setup with multiple CT players around B Main."
+ },
+ "default_cache_71": {
+  "name": "A 区深位经济局",
+  "desc": "CT 在 A 点深位架枪，不探头。",
+  "source": "translated",
+  "en_name": "Deep Eco A",
+  "en_desc": "CT players hold deep angles on A without peeking."
+ },
+ "default_cache_72": {
+  "name": "B 区经济局",
+  "desc": "B 点经济局堆防，把差经济的收益最大化。",
+  "source": "translated",
+  "en_name": "B Eco",
+  "en_desc": "B Site Eco stack to get the maximum result from poor buy."
+ }
+}

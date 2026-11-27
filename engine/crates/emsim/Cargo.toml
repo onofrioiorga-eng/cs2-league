@@ -1,0 +1,15 @@
+[package]
+name = "emsim"
+description = "Rust port of the emsim 3D round simulation (bit-exact target: reference/plugin_v7/emsim)"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+sha2.workspace = true
+zip.workspace = true
+anyhow.workspace = true
+once_cell.workspace = true

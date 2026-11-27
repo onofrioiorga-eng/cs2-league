@@ -1,0 +1,4 @@
+libheif-js 1.23.5 (unmodified JavaScript build)
+https://www.npmjs.com/package/libheif-js/v/1.23.5
+https://github.com/catdad-experiments/libheif-js
+https://github.com/strukturag/libheif/releases/tag/v1.23.5

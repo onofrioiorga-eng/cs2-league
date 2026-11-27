@@ -1,0 +1,21 @@
+
+[package]
+name = "coach-seven"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+emsim = { path = "../emsim" }
+pyrand = { path = "../pyrand" }
+anyhow = "1"
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
+sha2 = "0.10"
+once_cell = "1"
+mimalloc = { version = "0.1", default-features = false, optional = true }
+
+
+[features]
+# measurement build: counting allocator + per-request statistics (EMSIM_STATS=<file>)
+stats = []
+# allocator: mimalloc instead of musl's malloc (no effect on results; speed and returned memory only)
+mimalloc = ["dep:mimalloc"]

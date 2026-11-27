@@ -1,13 +1,57 @@
 # Allowlist: nothing is tracked unless listed below.
 # This directory also holds live-server snapshots, database copies, credentials,
-# player photos and deployment notes. None of that may ever be committed.
+# images and deployment notes. None of that may ever be committed.
 /*
 !/.gitignore
 !/.github/
 !/league-core/
 /league-core/target/
-# Held back until reviewed (hard-coded group ids):
-/league-core/worker/
+!/engine/
+/engine/target/
+/engine/PROVENANCE.txt
+!/plugin/
+!/tools/
+!/stage6/
+!/stage10/
+!/deploy5/
+!/deploy6/
+!/stage1/
+/stage1/*
+!/stage1/README.md
+!/stage2/
+/stage2/*
+!/stage2/README.md
+!/stage3/
+/stage3/*
+!/stage3/README.md
+!/stage4/
+!/stage5/
+/stage5/*
+!/stage5/README.md
+
+# Never, anywhere:
 **/__pycache__/
+**/target/
 *.db
+*.sqlite*
 *.pyc
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.ttf
+*.npz
+*.bin
+*.tgz
+native_connection.json
+**/snapshot*/
+
+# Contain a real group number or server host names; not for publication as-is:
+/deploy6/PLAN.md
+/stage6/ROADMAP.md
+/tools/pyrandom_vectors.py
+/tools/q15_admins.py
+/tools/t12_dispatch.py
+/tools/t13_web.py
+/tools/t16_web.py
+/tools/t9_web.py

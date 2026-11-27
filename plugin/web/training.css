@@ -1,0 +1,20 @@
+.training-panel{margin:14px 0;padding:14px 16px;border:1px solid #304052;border-radius:10px;background:#111923;color:#e7edf2;font-variant-numeric:tabular-nums;text-align:left}
+.training-title,.training-week,.training-role{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.training-panel .training-title h3{margin:0;color:#edf3f7;font-size:16px}
+.training-panel small,.training-status{color:#adbcc9;font-size:12px}
+.training-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}
+.training-metrics>div{display:grid;gap:3px}.training-metrics strong{font-size:clamp(13px,3vw,18px)}
+.training-metrics>div:nth-child(2) strong,.training-pending{color:#f5c77e}
+.training-week{font-size:12px;color:#c2d4df}.training-panel progress{width:100%;height:6px;accent-color:#67cebd;display:block;margin:6px 0 10px}
+.training-roles{display:grid}.training-role{border-top:1px solid #2b3846;padding:7px 0;font-size:12px}
+.training-role-name{min-width:60px}.training-role-name small,.training-role-values small{display:block}
+.training-role.current .training-role-name{color:#77e0d0}.training-role.current .training-role-name small{color:#87cbbe;font-size:10px}
+.training-role-values{flex:1}.training-role-values strong{font-size:14px}.training-role-values small{font-size:11px}
+.training-panel p.training-foot{margin:10px 0 0;font-size:12px;line-height:1.55;color:#adbcc9}
+.training-summary{color:#9dcfc5;font-size:11px;line-height:1.4}
+.training-role-values .training-level{color:#88d7c9;font-size:12px;letter-spacing:.03em}
+.vt small.training-summary{display:block;color:#a5d6cb;white-space:normal}
+.training-disclosure{margin:10px 0}.training-disclosure>summary{cursor:pointer;color:#9ed9cd;font-size:13px}
+.training-attrs{margin-top:10px;font-size:12px}.training-attrs summary{cursor:pointer;color:#a4dbd3}.training-attrs select{margin:8px 0;background:#172532;color:#e7edf2;border:1px solid #445b6b;border-radius:4px;padding:4px 6px}
+.training-attrs .training-attr-head,.training-attrs>div>div{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:4px;padding:3px 0;text-align:right}.training-attrs span:first-child{text-align:left}.training-attr-head{color:#a9bac8}
+@media(max-width:390px){.training-panel{padding:12px 10px}.training-role{gap:4px}.training-role-name{min-width:45px}.training-role .training-status,.training-role .training-pending{font-size:10px}}

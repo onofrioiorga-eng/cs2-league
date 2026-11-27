@@ -1,0 +1,10 @@
+{
+  "about": "Shipped seven_map runner binaries (sha256) and the operations for which the rebuilt runner (engine/, --serve) answers byte-for-byte the same; any other binary or operation keeps the original one-process-per-call path.",
+  "rebuilt_from": "Codex/2026-11-22/you/work/mvp-role-audit (+ seven/new coach, pyrand), see PROVENANCE.txt; + par-C-engine-mem/engine-mem.patch (bounded memo tables, mimalloc)",
+  "runner_sha256": "bf7e33b0e08b5c2b0b8bf6efec4176c23b11dd8319565f2c46945b010d61837e",
+  "evidence": "tools/s4_runner_check.sh on 168 requests captured from 4 live matches (2026-11-26): play 41/41, decide 107/107 identical; par-C (2026-11-27, runner bf7e33b0): 9142 captured requests of 12 matches x 7 maps (play 1808, decide 7334) identical in --serve and one-shot mode, 228,550-request seed-variant replay identical to runner 66c277f5, 553 variant samples identical to the shipped one-shot binaries",
+  "binaries": {
+    "13fe5c1f2ff68aed5a54068a2408bf0b64bef61828be246529e63e97d3e439c4": {"name": "coach-seven-close35", "ops": ["play"]},
+    "1bae4c33bef7f633019a7e2de927a6a41f815bc6d8d85b0665a79a7591d54a94": {"name": "coach-seven", "ops": ["decide"]}
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "source": "https://bo3.gg/teams/valve-rankings/world",
+  "ranking_date": "2026-11-14",
+  "teams": [
+    {
+      "rank": 1,
+      "team": "MOUZ",
+      "players": [
+        "spinx",
+        "torzsi",
+        "xertionic",
+        "pr-cs-go",
+        "xelex"
+      ]
+    },
+    {
+      "rank": 2,
+      "team": "Vitality",
+      "players": [
+        "apex",
+        "ropz",
+        "zywoo",
+        "flamez",
+        "mezil"
+      ]
+    },
+    {
+      "rank": 3,
+      "team": "Spirit",
+      "players": [
+        "sh1ro",
+        "magixx",
+        "zont1x",
+        "tn1r",
+        "donk"
+      ]
+    },
+    {
+      "rank": 4,
+      "team": "Aurora",
+      "players": [
+        "xantares",
+        "woxic",
+        "jimpphat",
+        "kyxsan",
+        "wicadia"
+      ]
+    },
+    {
+      "rank": 5,
+      "team": "Falcons",
+      "players": [
+        "niko",
+        "karrigan",
+        "teses",
+        "m0nesy",
+        "kyousuke"
+      ]
+    },
+    {
+      "rank": 6,
+      "team": "FURIA",
+      "players": [
+        "fallen",
+        "yekindar",
+        "yuurih",
+        "kscerato",
+        "molodoy"
+      ]
+    },
+    {
+      "rank": 7,
+      "team": "Natus Vincere",
+      "players": [
+        "aleksib",
+        "b1t",
+        "im",
+        "w0nderful",
+        "makazze"
+      ]
+    },
+    {
+      "rank": 8,
+      "team": "The MongolZ",
+      "players": [
+        "nin9",
+        "techno4k",
+        "blitz",
+        "player-910",
+        "cobrazera"
+      ]
+    },
+    {
+      "rank": 9,
+      "team": "PARIVISION",
+      "players": [
+        "hobbit",
+        "jame",
+        "fl1t",
+        "xielo",
+        "zweih"
+      ]
+    },
+    {
+      "rank": 10,
+      "team": "Legacy",
+      "players": [
+        "art-",
+        "latto",
+        "dumau",
+        "try-cs-go",
+        "ksloks"
+      ]
+    },
+    {
+      "rank": 11,
+      "team": "BetBoom",
+      "players": [
+        "boombl4",
+        "zorte",
+        "d1ledez",
+        "s1ren",
+        "magnojez"
+      ]
+    },
+    {
+      "rank": 12,
+      "team": "G2",
+      "players": [
+        "hunter-",
+        "nertz",
+        "heavygod",
+        "r1nkle",
+        "matys"
+      ]
+    },
+    {
+      "rank": 13,
+      "team": "FUT",
+      "players": [
+        "xfl0ud",
+        "dem0n",
+        "krabeni",
+        "c3m3t3ry44",
+        "dziugss"
+      ]
+    },
+    {
+      "rank": 14,
+      "team": "Astralis",
+      "players": [
+        "hooxi",
+        "jabbi",
+        "ryu_g",
+        "staehr",
+        "phzy-love-smidebrant"
+      ]
+    },
+    {
+      "rank": 16,
+      "team": "Liquid",
+      "players": [
+        "elige",
+        "naf",
+        "jt",
+        "malbsmd",
+        "jorko"
+      ]
+    },
+    {
+      "rank": 18,
+      "team": "MIBR",
+      "players": [
+        "nqz",
+        "lnz",
+        "venomzera-cs-go",
+        "insani",
+        "tomaszin"
+      ]
+    },
+    {
+      "rank": 21,
+      "team": "9z",
+      "players": [
+        "meyern",
+        "max",
+        "luchov",
+        "dgt",
+        "huasopeek"
+      ]
+    },
+    {
+      "rank": 25,
+      "team": "1win",
+      "players": [
+        "ax1le",
+        "nafany",
+        "fame",
+        "belchonokk",
+        "artfr0st"
+      ]
+    },
+    {
+      "rank": 30,
+      "team": "100 Thieves",
+      "players": [
+        "device",
+        "rain",
+        "gizmy",
+        "sirah",
+        "poiii"
+      ]
+    },
+    {
+      "team": "TYLOO",
+      "source": "https://bo3.gg/teams/tyloo-cs-go",
+      "players": [
+        "jamyoung",
+        "jee",
+        "mercury",
+        "moseyuh",
+        "zero-ch-1"
+      ]
+    },
+    {
+      "team": "Lynn Vision",
+      "source": "https://bo3.gg/teams/lynn-vision",
+      "players": [
+        "xg",
+        "starry",
+        "z4kr",
+        "c4llm3su3",
+        "emiliaqaq"
+      ]
+    }
+  ],
+  "pool_updated": "2026-11-15",
+  "excluded_teams": [
+    "3DMAX",
+    "B8",
+    "BIG",
+    "GamerLegion",
+    "HEROIC",
+    "Inner Circle",
+    "Luminosity",
+    "M80",
+    "Ninjas in Pyjamas",
+    "fnatic",
+    "magic"
+  ]
+}

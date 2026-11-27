@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#07090d">
+<title>抽卡 · CS2 群内联赛</title>
+<link rel="stylesheet" href="/cs-league/gacha/static/draw.css?v=draw-10-tactics1&amp;opponents=1&amp;nav=2">
+<link rel="stylesheet" href="/cs-league/gacha/static/market.css?v=3">
+<link rel="stylesheet" href="/cs-league/static/training.css?v=2">
+<link rel="stylesheet" href="/cs-league/static/team_style.css?v=2">
+<link rel="stylesheet" href="/cs-league/static/login.css?v=2">
+<link rel="stylesheet" href="/cs-league/static/inbox.css?v=1">
+<script src="/cs-league/static/inbox.js?v=1" defer></script>
+</head>
+<body>
+<div class="fx-bg" aria-hidden="true"></div>
+<header class="bar">
+  <a id="boardLink" class="back" href="/cs-league/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg><span>联赛看板</span></a>
+  <div class="bar-title"><strong id="areaTitle">抽卡</strong></div>
+  <span id="who" class="who"><span id="whoBadge" class="who-badge"></span><span id="whoName"></span></span>
+  <button type="button" id="inboxButton" hidden aria-label="消息中心" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 6-2.5 7-2.5 8.5h17C20.5 15 18 14 18 8ZM10 20a2.5 2.5 0 0 0 4 0"/></svg><span id="inboxBadge" hidden></span></button>
+  <span id="csLogin"></span>
+</header>
+<main>
+  <section id="notice" class="notice" hidden></section>
+
+  <div class="draw-nav">
+    <nav class="tabbar" hidden aria-label="抽卡分页">
+      <button type="button" data-tab="recruit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h11v13H4z"/><path d="M8 4h12v13"/></svg><span>抽卡</span><em id="tbRecruit"></em></button>
+      <a data-personal-page="records" hidden>个人记录</a>
+      <button type="button" data-tab="lineup"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="4.5" cy="10" r="2"/><circle cx="19.5" cy="10" r="2"/></svg><span>阵容</span><em id="tbLineup"></em></button>
+      <button type="button" data-tab="vault"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v12H3z"/><path d="M3 8l2-4h14l2 4M9 12h6"/></svg><span>仓库</span><em id="tbVault"></em></button>
+      <button type="button" data-tab="club"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/></svg><span>战队</span><em id="tbClub"></em></button>
+      <a data-personal-page="ledger" hidden>资金</a>
+      <button type="button" data-tab="log"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM9 9h6M9 13h6M9 17h4"/></svg><span>抽卡记录</span><em id="tbLog"></em></button>
+    </nav>
+  </div>
+  <section id="loginView" class="panel login" hidden>
+    <span class="kicker">GUEST · 访客模式</span>
+    <h1>登录经理账号</h1>
+    <p>抽卡、调阵容和仓库是经理的个人页面，配对后可在此浏览器保持登录。访客可以在「转会」浏览本群挂牌。</p>
+    <div class="login-actions"><button id="loginBtn" class="primary" type="button">登录经理</button><a id="guestBoard" class="ghost-link" href="/cs-league/">以访客身份去联赛看板</a></div>
+  </section>
+
+  <section id="drawView" hidden>
+    <div class="stats">
+      <div class="st-funds"><span>可用资金</span><strong id="sFunds">—</strong></div>
+      <div class="st-today"><span>免费抽</span><strong id="sToday">—</strong></div>
+      <div class="st-refill"><span>下一批免费</span><strong id="sRefill">—</strong></div>
+      <div class="st-next"><span>下一抽</span><strong id="sNext">—</strong></div>
+      <div class="st-voucher"><span>抽卡券</span><strong id="sVoucher">—</strong></div>
+    </div>
+
+
+
+    <!-- ===== 招募 ===== -->
+    <div class="pane" data-pane="recruit">
+      <section class="stage">
+        <div class="pack" aria-hidden="true"><div class="pack-card c3"></div><div class="pack-card c2"></div><div class="pack-card c1"><span>CS2</span><b>选手卡包</b><i>S · A · B · C</i></div></div>
+        <div class="stage-body">
+          <span class="kicker">SCOUTING PACK · 选手招募</span>
+          <h1 class="stage-title">招募你的下一位<span>王牌</span></h1>
+          <div class="pity">
+            <div class="pity-row"><span>A+ 保底</span><div class="meter"><i id="mA"></i></div><b id="tA"></b></div>
+            <div class="pity-row"><span>S 保底</span><div class="meter s"><i id="mS"></i></div><b id="tS"></b></div>
+          </div>
+          <div class="actions">
+            <button id="draw1" class="primary" type="button">抽 1 次</button>
+            <button id="drawFree" class="secondary" type="button">抽完免费次数</button>
+            <button id="drawMax" class="secondary" type="button">抽到今日上限</button>
+          </div>
+          <p id="costLine" class="muted cost"></p>
+        </div>
+      </section>
+
+      <h2 id="resultTitle" class="reveal-title" hidden>本次结果</h2>
+      <div id="results" class="cards"></div>
+
+      <details class="panel slim rules-panel">
+        <summary>爆率与规则</summary>
+        <ul id="rules" class="rules"></ul>
+      </details>
+    </div>
+
+    <!-- ===== 阵容 ===== -->
+    <div class="pane" data-pane="lineup" hidden>
+      <section class="panel lineup-panel">
+        <div class="row"><div><span class="kicker">STARTING FIVE</span><h2 class="inline">我的阵容</h2><p class="muted" id="lineupLine"></p></div></div>
+        <div id="lineup" class="lineup"></div>
+      </section>
+      <section class="panel coach-panel" id="coachPanel" hidden>
+        <div class="row"><div><span class="kicker">COACH · 教练席</span><h2 class="inline">我的教练</h2><p class="muted" id="coachLine"></p></div></div>
+        <div id="coachSeat"></div>
+      </section>
+      <section class="panel launch-panel" id="launchPanel">
+        <div class="row"><div><span class="kicker">MATCH · 发起对战</span><h2 class="inline">带这套阵容去比赛</h2><p class="muted" id="launchLine"></p></div></div>
+        <div class="launch-opts" id="acceptPrefRow" hidden>
+          <label class="launch-check"><input type="checkbox" id="acceptPref">自动接受本群排位赛和友谊赛（排位计 Elo）</label>
+          <label class="launch-check" id="academyAcceptLabel" hidden><input type="checkbox" id="academyAcceptPref">青训队自动接受本群青训友谊赛（不计积分与奖金）</label>
+        </div>
+        <div id="launch"></div>
+      </section>
+    </div>
+
+    <!-- ===== 仓库 ===== -->
+    <div class="pane" data-pane="vault" hidden>
+      <section class="panel vault-panel">
+        <div class="row vault-head">
+          <div><span class="kicker">COLLECTION</span><h2 class="inline">我的卡</h2><p class="muted" id="vaultLine"></p></div>
+          <div class="seg" id="vaultFilter" role="group" aria-label="按档位筛选"></div>
+        </div>
+        <div id="vault" class="vault"></div>
+      </section>
+      <section class="panel coach-vault" id="coachVaultPanel" hidden>
+        <div class="row"><div><span class="kicker">COACHES</span><h2 class="inline">教练卡</h2><p class="muted" id="coachVaultLine"></p></div></div>
+        <div id="coachVault" class="vault"></div>
+      </section>
+      <section class="panel tradeup" id="tradeupPanel" hidden>
+        <div class="row"><div><span class="kicker">TRADE-UP</span><h2 class="inline">汰换合同</h2><p class="muted" id="tuLine"><span class="tu-need">10</span> 张同档卡换 1 张高一档随机卡。选手和教练可混用，产出也是选手或教练。支持 C→B、B→A。</p></div></div>
+        <div id="tuActs" class="tu-acts"></div>
+        <p class="tu-result" id="tuResult" hidden></p>
+        <details class="dec-pick" id="tuPick"><summary>手选 <span class="tu-need">10</span> 张 <span class="muted" id="tuCount"></span></summary>
+          <p class="muted">挑 <span class="tu-need">10</span> 张同档卡，同一张卡可以选多份，也可以用最后一份。上阵和挂牌的份数保留。</p>
+          <div class="seg" id="tuTier" role="group" aria-label="汰换档位"></div>
+          <div id="tuList" class="dec-list"></div>
+          <div class="tu-bar"><span id="tuSel" class="muted"></span><button id="tuGo" class="primary small" type="button" disabled>签约</button></div>
+        </details>
+      </section>
+      <section class="panel spare">
+        <div class="row"><div><span class="kicker">SALVAGE</span><h2 class="inline">分解</h2><p class="muted" id="spareLine"></p></div><button id="decomposeBtn" class="secondary" type="button" disabled>一键分解重复</button></div>
+        <details class="dec-pick" id="decPick" open><summary>按选手分解 <span class="muted" id="decCount"></span></summary>
+          <p class="muted">自己挑要分解的卡和份数，单张卡也能分解；上阵和挂牌的那几份不会被分解。</p>
+          <div id="decList" class="dec-list"></div>
+        </details>
+      </section>
+    </div>
+
+    <!-- ===== 战队 ===== -->
+    <div class="pane" data-pane="club" hidden>
+      <button id="teamStyleBtn" class="secondary small" type="button" aria-haspopup="dialog" hidden>战术风格</button>
+      <section class="panel"><div class="row"><div><h2 class="inline">青训队</h2><p class="muted">管理青训仓库、阵容、训练赛和青训杯。</p></div><button type="button" class="secondary" id="academyOpen">进入青训队</button></div></section>
+      <p class="muted pane-wait" id="teamWait">战队资料加载中…</p>
+      <section class="panel team-panel" id="teamPanel" hidden>
+        <div class="row"><div><span class="kicker">CLUB IDENTITY</span><h2 class="inline">战队设置</h2><p class="muted">队名和队徽会显示在联赛看板、赛事和之后新开的比赛里。群里也可以发 #队名 新队名。</p></div></div>
+        <div class="team-editor">
+          <div class="team-preview"><div id="tePreview" class="te-preview"></div><strong id="teNameShow"></strong><small id="teHint" class="muted"></small></div>
+          <fieldset class="team-form" id="teFields" aria-label="编辑战队资料">
+            <label class="field"><span>队名（2–16 字，本群不能重名）</span><input id="teName" maxlength="16" placeholder="例如：沙二养老院" autocomplete="off"></label>
+            <div class="field"><span>外形</span><div id="teShapes" class="opt-row"></div></div>
+            <div class="field"><span>图案</span><div id="teIcons" class="opt-grid"></div></div>
+            <div class="field two"><div><span>主色</span><div id="teC1" class="swatches"></div></div><div><span>描边与图案色</span><div id="teC2" class="swatches"></div></div></div>
+            <label class="field"><span>缩写（最多 3 个字母或数字，可留空）</span><input id="teText" maxlength="3" autocomplete="off"></label>
+            <div class="field"><span>上传队徽（居中裁成 128×128）</span>
+              <div class="upload-row"><label class="secondary small upload-btn">从相册选择<input id="teFile" type="file" accept="image/*" aria-label="从相册选择队徽"></label><label class="secondary small upload-btn">从文件选择<input id="teBrowse" type="file" aria-label="从文件选择队徽"></label><button id="teClearLogo" class="secondary small" type="button" hidden>移除上传图片</button></div>
+              <small class="muted">支持 JPG、PNG、WebP、GIF 和 iPhone 的 HEIC 照片。选好后点“保存战队资料”。</small></div>
+            <div class="save-row"><button id="teSave" class="primary" type="button">保存战队资料</button><span id="teMsg" class="muted" role="status" aria-live="polite"></span></div>
+          </fieldset>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== 记录 ===== -->
+    <div class="pane" data-pane="log" hidden>
+      <section class="panel">
+        <span class="kicker">PULL LOG</span><h2 class="inline">最近 30 抽</h2>
+        <div id="history" class="history"></div>
+      </section>
+    </div>
+
+  </section>
+  <section class="pane" id="marketView" data-pane="market" hidden>
+    <div class="market-heading"><h1>转会市场</h1><button id="mineOrders" class="secondary small" type="button" aria-pressed="false" hidden>我的挂牌和出价</button></div>
+    <nav class="market-nav" id="marketNav" aria-label="转会市场分类">
+      <a href="?tab=market" data-section="listings" aria-current="page">挂牌</a>
+      <a href="?tab=market&amp;view=wants" data-section="wants">求购单</a>
+    </nav>
+    <p id="marketStatus" class="muted" role="status"></p>
+    <div id="altPanel" class="alt-panel" hidden></div>
+    <div id="marketContent" hidden>
+      <div data-market-section="listings">
+      <details class="order-tools" id="marketTools"><summary>挂牌与换卡</summary><div id="marketSell"></div><div id="swapMarket"></div></details>
+      <div id="sellerTools" class="seller-tools" hidden><button type="button" class="secondary small" id="batchList">批量挂牌</button><button type="button" class="secondary small" id="batchPrice">批量改价</button></div>
+      </div>
+      <details id="wantTools" class="order-tools" data-market-section="wants" hidden>
+        <summary>发布求购</summary>
+        <form id="wantForm" class="mkt-sell" hidden>
+          <p id="wantLimit" class="panel-sub"></p>
+          <div class="offer-input"><input name="player" aria-label="求购的选手或教练" placeholder="例如 NiKo 或 教练 zonic" list="wantNames" maxlength="40" required>
+            <input name="price" aria-label="求购出价" placeholder="出价，例如 120万" maxlength="24" required>
+            <button type="submit" class="primary">确认求购</button></div>
+          <datalist id="wantNames"></datalist>
+        </form>
+        <button type="button" class="outline" id="wantLogin" hidden>登录经理</button>
+      </details>
+      <div class="codex-bar mkt-bar" id="marketBar"></div>
+      <div data-market-section="listings">
+      <h2 class="history-title" id="listingsTitle">挂牌</h2><div id="market" class="market-grid"></div>
+      <h2 class="history-title">最近成交</h2><div id="trades"></div>
+      </div>
+      <section data-market-section="wants" hidden aria-labelledby="wantsTitle">
+        <h2 class="history-title" id="wantsTitle">求购单</h2><div id="wants" class="market-grid"></div>
+      </section>
+    </div>
+  </section>
+</main>
+
+<dialog id="batchBox" class="modal" aria-labelledby="batchTitle"><div id="batchBody" class="modal-card"></div></dialog>
+<dialog id="confirmBox" class="modal" aria-labelledby="confirmTitle">
+  <form method="dialog" class="modal-card">
+    <span class="kicker" id="confirmKicker">CONFIRM</span>
+    <h2 id="confirmTitle">确认操作</h2>
+    <p id="confirmText"></p>
+    <div class="modal-acts"><button id="confirmNo" class="secondary" type="button">取消</button><button id="confirmYes" class="primary" type="button">确认</button></div>
+  </form>
+</dialog>
+<dialog id="sellBox" class="modal sell-modal" aria-label="选手卡">
+  <div class="modal-card"><div id="sellBody"></div><div class="modal-acts"><button id="sellClose" class="secondary" type="button">关闭</button></div></div>
+</dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/cs-league/static/login.js?v=4"></script>
+<script src="/cs-league/static/emblem.js?v=1"></script>
+<script src="/cs-league/static/training.js?v=4"></script>
+<script src="/cs-league/static/team_style.js?v=pro7-cal14"></script>
+<script src="/cs-league/static/opponents.js?v=2&amp;academyDuel=1"></script>
+<script src="/cs-league/gacha/static/draw.js?v=draw-16-coach-wants&amp;opponents=1&amp;nav=2&amp;astralis=1&amp;academyDuel=1"></script>
+<dialog id="academyDialog" class="modal" style="width:min(92vw,800px)"><section class="panel" style="width:min(86vw,760px);max-height:78dvh;overflow:auto"><div class="row"><h2 class="inline">青训队</h2><button type="button" class="secondary small" id="academyClose">关闭</button></div><p class="muted" id="academyStatus" role="status"></p><div id="academyBody"></div></section></dialog>
+<script src="/cs-league/gacha/static/academy.js?v=3-prizes&amp;academyDuel=1"></script>
+</body>
+</html>

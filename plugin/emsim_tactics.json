@@ -1,0 +1,6978 @@
+{
+ "source": "spec/tactics.json (defaultTacticsData, 648 tactics)",
+ "buckets": [
+  "Pistol",
+  "FullBuy",
+  "SemiBuy",
+  "Force",
+  "Eco"
+ ],
+ "maps": {
+  "dust": {
+   "T": {
+    "execute": {
+     "A": {
+      "Pistol": {
+       "id": "default_dust_13",
+       "name": "Default Hold + Late A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      },
+      "FullBuy": {
+       "id": "default_dust_3",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_dust_18",
+       "name": "A Lurk",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点"
+      },
+      "Force": {
+       "id": "default_dust_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结"
+      },
+      "Eco": {
+       "id": "default_dust_11",
+       "name": "Hold Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_dust_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "FullBuy": {
+       "id": "default_dust_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；mid_t_splitB 中期向 B 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_dust_19",
+       "name": "Anti Push B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "Force": {
+       "id": "default_dust_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      },
+      "Eco": {
+       "id": "default_dust_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      }
+     }
+    },
+    "split": {
+     "A": {
+      "Pistol": {
+       "id": "default_dust_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "FullBuy": {
+       "id": "default_dust_27",
+       "name": "Full Mid Domination",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "SemiBuy": {
+       "id": "default_dust_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Force": {
+       "id": "default_dust_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Eco": {
+       "id": "default_dust_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_dust_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "FullBuy": {
+       "id": "default_dust_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "SemiBuy": {
+       "id": "default_dust_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "Force": {
+       "id": "default_dust_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "Eco": {
+       "id": "default_dust_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      }
+     }
+    },
+    "fake": {
+     "A": {
+      "Pistol": {
+       "id": "default_dust_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "FullBuy": {
+       "id": "default_dust_29",
+       "name": "Double Fake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "SemiBuy": {
+       "id": "default_dust_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Force": {
+       "id": "default_dust_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Eco": {
+       "id": "default_dust_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_dust_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "FullBuy": {
+       "id": "default_dust_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "SemiBuy": {
+       "id": "default_dust_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Force": {
+       "id": "default_dust_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Eco": {
+       "id": "default_dust_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      }
+     }
+    },
+    "contact": {
+     "A": {
+      "Pistol": {
+       "id": "default_dust_14",
+       "name": "Slow Mid Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy"
+      },
+      "FullBuy": {
+       "id": "default_dust_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "SemiBuy": {
+       "id": "default_dust_18",
+       "name": "A Lurk",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Force": {
+       "id": "default_dust_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Eco": {
+       "id": "default_dust_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_dust_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "FullBuy": {
+       "id": "default_dust_16",
+       "name": "Slow Mid to B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "SemiBuy": {
+       "id": "default_dust_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "Force": {
+       "id": "default_dust_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      },
+      "Eco": {
+       "id": "default_dust_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      }
+     }
+    },
+    "rush": {
+     "A": {
+      "Pistol": {
+       "id": "default_dust_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "FullBuy": {
+       "id": "default_dust_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_dust_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Force": {
+       "id": "default_dust_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Eco": {
+       "id": "default_dust_36",
+       "name": "Box Contact",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；customPush 前压点"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_dust_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "FullBuy": {
+       "id": "default_dust_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "SemiBuy": {
+       "id": "default_dust_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "Force": {
+       "id": "default_dust_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "Eco": {
+       "id": "default_dust_12",
+       "name": "B Eco Rush",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻"
+      }
+     }
+    }
+   },
+   "CT": {
+    "push": {
+     "A": {
+      "Pistol": {
+       "id": "default_dust_37",
+       "name": "Box Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_dust_64",
+       "name": "Doors Control",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）"
+      },
+      "SemiBuy": {
+       "id": "default_dust_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "Force": {
+       "id": "default_dust_45",
+       "name": "Long Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "Eco": {
+       "id": "default_dust_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_dust_37",
+       "name": "Box Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_dust_63",
+       "name": "B Passive + Mid",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 B 侧"
+      },
+      "SemiBuy": {
+       "id": "default_dust_42",
+       "name": "Short Push",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "Force": {
+       "id": "default_dust_46",
+       "name": "Force B",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      },
+      "Eco": {
+       "id": "default_dust_37",
+       "name": "Box Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      }
+     }
+    },
+    "stack": {
+     "A": {
+      "Pistol": {
+       "id": "default_dust_49",
+       "name": "Passive A Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "FullBuy": {
+       "id": "default_dust_52",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_dust_56",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "Force": {
+       "id": "default_dust_45",
+       "name": "Long Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      },
+      "Eco": {
+       "id": "default_dust_47",
+       "name": "A Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_dust_50",
+       "name": "B Safe Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_dust_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_dust_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "B 侧重兵站位"
+      },
+      "Force": {
+       "id": "default_dust_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "B 侧重兵站位"
+      },
+      "Eco": {
+       "id": "default_dust_48",
+       "name": "B Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB；toB 开局站 B"
+      }
+     }
+    },
+    "retake": {
+     "A": {
+      "Pistol": {
+       "id": "default_dust_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_dust_41",
+       "name": "Box Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_dust_41",
+       "name": "Box Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Force": {
+       "id": "default_dust_41",
+       "name": "Box Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_dust_41",
+       "name": "Box Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_dust_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_dust_41",
+       "name": "Box Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_dust_41",
+       "name": "Box Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Force": {
+       "id": "default_dust_41",
+       "name": "Box Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_dust_41",
+       "name": "Box Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     }
+    }
+   }
+  },
+  "mirage": {
+   "T": {
+    "execute": {
+     "A": {
+      "Pistol": {
+       "id": "default_mirage_13",
+       "name": "Default Hold + Late A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      },
+      "FullBuy": {
+       "id": "default_mirage_3",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_18",
+       "name": "A Lurk Palace",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点"
+      },
+      "Force": {
+       "id": "default_mirage_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结"
+      },
+      "Eco": {
+       "id": "default_mirage_11",
+       "name": "Full Ramp Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_mirage_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "FullBuy": {
+       "id": "default_mirage_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；mid_t_splitB 中期向 B 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；mid_t_splitB 中期向 B 集结"
+      },
+      "Force": {
+       "id": "default_mirage_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      },
+      "Eco": {
+       "id": "default_mirage_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      }
+     }
+    },
+    "split": {
+     "A": {
+      "Pistol": {
+       "id": "default_mirage_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "FullBuy": {
+       "id": "default_mirage_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Force": {
+       "id": "default_mirage_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Eco": {
+       "id": "default_mirage_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_mirage_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "FullBuy": {
+       "id": "default_mirage_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "Force": {
+       "id": "default_mirage_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "Eco": {
+       "id": "default_mirage_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      }
+     }
+    },
+    "fake": {
+     "A": {
+      "Pistol": {
+       "id": "default_mirage_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "FullBuy": {
+       "id": "default_mirage_29",
+       "name": "Double Fake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Force": {
+       "id": "default_mirage_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Eco": {
+       "id": "default_mirage_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_mirage_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "FullBuy": {
+       "id": "default_mirage_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Force": {
+       "id": "default_mirage_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Eco": {
+       "id": "default_mirage_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      }
+     }
+    },
+    "contact": {
+     "A": {
+      "Pistol": {
+       "id": "default_mirage_14",
+       "name": "Slow Mid Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy"
+      },
+      "FullBuy": {
+       "id": "default_mirage_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_18",
+       "name": "A Lurk Palace",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Force": {
+       "id": "default_mirage_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Eco": {
+       "id": "default_mirage_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_mirage_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "FullBuy": {
+       "id": "default_mirage_16",
+       "name": "Slow Mid to B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      },
+      "Force": {
+       "id": "default_mirage_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "Eco": {
+       "id": "default_mirage_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      }
+     }
+    },
+    "rush": {
+     "A": {
+      "Pistol": {
+       "id": "default_mirage_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "FullBuy": {
+       "id": "default_mirage_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Force": {
+       "id": "default_mirage_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Eco": {
+       "id": "default_mirage_36",
+       "name": "Ramp Contact",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；customPush 前压点"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_mirage_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；customPush 前压点"
+      },
+      "FullBuy": {
+       "id": "default_mirage_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；customPush 前压点"
+      },
+      "Force": {
+       "id": "default_mirage_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；customPush 前压点"
+      },
+      "Eco": {
+       "id": "default_mirage_12",
+       "name": "B Eco Rush",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      }
+     }
+    }
+   },
+   "CT": {
+    "push": {
+     "A": {
+      "Pistol": {
+       "id": "default_mirage_37",
+       "name": "Ramp Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_mirage_64",
+       "name": "Under Control",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；mid_ct_pushPositions；前压方向在 A 侧"
+      },
+      "Force": {
+       "id": "default_mirage_45",
+       "name": "Ramp Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "Eco": {
+       "id": "default_mirage_37",
+       "name": "Ramp Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_mirage_37",
+       "name": "Ramp Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_mirage_63",
+       "name": "B Passive + Short",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 B 侧"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_66",
+       "name": "Short Push",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）"
+      },
+      "Force": {
+       "id": "default_mirage_46",
+       "name": "Force B",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      },
+      "Eco": {
+       "id": "default_mirage_37",
+       "name": "Ramp Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      }
+     }
+    },
+    "stack": {
+     "A": {
+      "Pistol": {
+       "id": "default_mirage_49",
+       "name": "Passive A Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_mirage_52",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_56",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "Force": {
+       "id": "default_mirage_45",
+       "name": "Ramp Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "Eco": {
+       "id": "default_mirage_47",
+       "name": "A Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_mirage_50",
+       "name": "B Safe Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_mirage_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "B 侧重兵站位"
+      },
+      "Force": {
+       "id": "default_mirage_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "B 侧重兵站位"
+      },
+      "Eco": {
+       "id": "default_mirage_48",
+       "name": "B Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB；toB 开局站 B"
+      }
+     }
+    },
+    "retake": {
+     "A": {
+      "Pistol": {
+       "id": "default_mirage_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_mirage_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_44",
+       "name": "Connector Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_mirage_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_mirage_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_mirage_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_mirage_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_mirage_44",
+       "name": "Connector Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_mirage_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_mirage_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     }
+    }
+   }
+  },
+  "inferno": {
+   "T": {
+    "execute": {
+     "A": {
+      "Pistol": {
+       "id": "default_inferno_13",
+       "name": "Default Hold + Late A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      },
+      "FullBuy": {
+       "id": "default_inferno_3",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结"
+      },
+      "Force": {
+       "id": "default_inferno_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结"
+      },
+      "Eco": {
+       "id": "default_inferno_24",
+       "name": "A Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_inferno_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "FullBuy": {
+       "id": "default_inferno_17",
+       "name": "B Late Contact",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_19",
+       "name": "Anti Push B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "Force": {
+       "id": "default_inferno_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      },
+      "Eco": {
+       "id": "default_inferno_11",
+       "name": "Full Banana Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      }
+     }
+    },
+    "split": {
+     "A": {
+      "Pistol": {
+       "id": "default_inferno_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "FullBuy": {
+       "id": "default_inferno_5",
+       "name": "Split A",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Force": {
+       "id": "default_inferno_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Eco": {
+       "id": "default_inferno_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_inferno_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "本图无 split 型战术，退回爆弹进点；late_t_engageB 集结进点"
+      },
+      "FullBuy": {
+       "id": "default_inferno_17",
+       "name": "B Late Contact",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "本图无 split 型战术，退回爆弹进点；late_t_engageB 集结进点"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_19",
+       "name": "Anti Push B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "本图无 split 型战术，退回爆弹进点；late_t_engageB 集结进点"
+      },
+      "Force": {
+       "id": "default_inferno_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "本图无 split 型战术，退回爆弹进点；late_t_engageB 集结进点；名称/描述为道具爆弹"
+      },
+      "Eco": {
+       "id": "default_inferno_11",
+       "name": "Full Banana Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": true,
+       "why": "本图无 split 型战术，退回爆弹进点；late_t_engageB 集结进点；名称/描述为道具爆弹"
+      }
+     }
+    },
+    "fake": {
+     "A": {
+      "Pistol": {
+       "id": "default_inferno_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "FullBuy": {
+       "id": "default_inferno_29",
+       "name": "Double Fake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Force": {
+       "id": "default_inferno_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Eco": {
+       "id": "default_inferno_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_inferno_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "FullBuy": {
+       "id": "default_inferno_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Force": {
+       "id": "default_inferno_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Eco": {
+       "id": "default_inferno_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      }
+     }
+    },
+    "contact": {
+     "A": {
+      "Pistol": {
+       "id": "default_inferno_14",
+       "name": "Slow Mid Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触"
+      },
+      "FullBuy": {
+       "id": "default_inferno_5",
+       "name": "Split A",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_18",
+       "name": "A Lurk Apartments",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Force": {
+       "id": "default_inferno_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Eco": {
+       "id": "default_inferno_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_inferno_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "FullBuy": {
+       "id": "default_inferno_16",
+       "name": "Slow Mid to B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      },
+      "Force": {
+       "id": "default_inferno_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      },
+      "Eco": {
+       "id": "default_inferno_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      }
+     }
+    },
+    "rush": {
+     "A": {
+      "Pistol": {
+       "id": "default_inferno_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "FullBuy": {
+       "id": "default_inferno_33",
+       "name": "Short Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_8",
+       "name": "Double Pump A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA"
+      },
+      "Force": {
+       "id": "default_inferno_33",
+       "name": "Short Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Eco": {
+       "id": "default_inferno_36",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；customPush 前压点"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_inferno_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "FullBuy": {
+       "id": "default_inferno_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "Force": {
+       "id": "default_inferno_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "Eco": {
+       "id": "default_inferno_12",
+       "name": "B Eco Rush",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻"
+      }
+     }
+    }
+   },
+   "CT": {
+    "push": {
+     "A": {
+      "Pistol": {
+       "id": "default_inferno_38",
+       "name": "Apartments Collapse",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_inferno_64",
+       "name": "Banana Control",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "Force": {
+       "id": "default_inferno_70",
+       "name": "Apartments Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）"
+      },
+      "Eco": {
+       "id": "default_inferno_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_inferno_38",
+       "name": "Apartments Collapse",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_inferno_63",
+       "name": "B Passive + Short",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 B 侧"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_42",
+       "name": "Banana Push",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "Force": {
+       "id": "default_inferno_46",
+       "name": "Force B",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      },
+      "Eco": {
+       "id": "default_inferno_38",
+       "name": "Apartments Collapse",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      }
+     }
+    },
+    "stack": {
+     "A": {
+      "Pistol": {
+       "id": "default_inferno_49",
+       "name": "Passive A Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_inferno_52",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_56",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      },
+      "Force": {
+       "id": "default_inferno_45",
+       "name": "Mid Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      },
+      "Eco": {
+       "id": "default_inferno_47",
+       "name": "A Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_inferno_50",
+       "name": "B Safe Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_inferno_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "B 侧重兵站位"
+      },
+      "Force": {
+       "id": "default_inferno_69",
+       "name": "B Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "Eco": {
+       "id": "default_inferno_48",
+       "name": "B Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB；toB 开局站 B"
+      }
+     }
+    },
+    "retake": {
+     "A": {
+      "Pistol": {
+       "id": "default_inferno_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_inferno_41",
+       "name": "Mid Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压；mid_ct_allowRotate 可轮转"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_44",
+       "name": "Mid Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_inferno_41",
+       "name": "Mid Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压；mid_ct_allowRotate 可轮转"
+      },
+      "Eco": {
+       "id": "default_inferno_41",
+       "name": "Mid Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压；mid_ct_allowRotate 可轮转"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_inferno_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_inferno_41",
+       "name": "Mid Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压；mid_ct_allowRotate 可轮转"
+      },
+      "SemiBuy": {
+       "id": "default_inferno_44",
+       "name": "Mid Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_inferno_41",
+       "name": "Mid Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压；mid_ct_allowRotate 可轮转"
+      },
+      "Eco": {
+       "id": "default_inferno_41",
+       "name": "Mid Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压；mid_ct_allowRotate 可轮转"
+      }
+     }
+    }
+   }
+  },
+  "nuke": {
+   "T": {
+    "execute": {
+     "A": {
+      "Pistol": {
+       "id": "default_nuke_13",
+       "name": "Default Hold + Late A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      },
+      "FullBuy": {
+       "id": "default_nuke_3",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_18",
+       "name": "A Lurk Lobby",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点"
+      },
+      "Force": {
+       "id": "default_nuke_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点"
+      },
+      "Eco": {
+       "id": "default_nuke_24",
+       "name": "A Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_nuke_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "FullBuy": {
+       "id": "default_nuke_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；mid_t_splitB 中期向 B 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_19",
+       "name": "Anti Push B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "Force": {
+       "id": "default_nuke_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      },
+      "Eco": {
+       "id": "default_nuke_11",
+       "name": "Full Ramp Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      }
+     }
+    },
+    "split": {
+     "A": {
+      "Pistol": {
+       "id": "default_nuke_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "FullBuy": {
+       "id": "default_nuke_4",
+       "name": "Fast Outside",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Force": {
+       "id": "default_nuke_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Eco": {
+       "id": "default_nuke_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_nuke_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "FullBuy": {
+       "id": "default_nuke_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "Force": {
+       "id": "default_nuke_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "Eco": {
+       "id": "default_nuke_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitB"
+      }
+     }
+    },
+    "fake": {
+     "A": {
+      "Pistol": {
+       "id": "default_nuke_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "FullBuy": {
+       "id": "default_nuke_29",
+       "name": "Double Fake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Force": {
+       "id": "default_nuke_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Eco": {
+       "id": "default_nuke_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_nuke_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "FullBuy": {
+       "id": "default_nuke_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Force": {
+       "id": "default_nuke_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Eco": {
+       "id": "default_nuke_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      }
+     }
+    },
+    "contact": {
+     "A": {
+      "Pistol": {
+       "id": "default_nuke_14",
+       "name": "Slow Outside Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy"
+      },
+      "FullBuy": {
+       "id": "default_nuke_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；late_t_engageA"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageA"
+      },
+      "Force": {
+       "id": "default_nuke_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageA"
+      },
+      "Eco": {
+       "id": "default_nuke_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；late_t_engageA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_nuke_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "FullBuy": {
+       "id": "default_nuke_17",
+       "name": "B Late Contact",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_7",
+       "name": "Outside Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "Force": {
+       "id": "default_nuke_21",
+       "name": "Slow Ramp",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "Eco": {
+       "id": "default_nuke_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      }
+     }
+    },
+    "rush": {
+     "A": {
+      "Pistol": {
+       "id": "default_nuke_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "FullBuy": {
+       "id": "default_nuke_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Force": {
+       "id": "default_nuke_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Eco": {
+       "id": "default_nuke_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_nuke_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；customPush 前压点"
+      },
+      "FullBuy": {
+       "id": "default_nuke_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；customPush 前压点"
+      },
+      "Force": {
+       "id": "default_nuke_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；customPush 前压点"
+      },
+      "Eco": {
+       "id": "default_nuke_12",
+       "name": "B Eco Rush",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻"
+      }
+     }
+    }
+   },
+   "CT": {
+    "push": {
+     "A": {
+      "Pistol": {
+       "id": "default_nuke_37",
+       "name": "Ramp Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_nuke_63",
+       "name": "A Passive + Outside",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 A 侧"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "Force": {
+       "id": "default_nuke_46",
+       "name": "Force B",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）"
+      },
+      "Eco": {
+       "id": "default_nuke_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_nuke_37",
+       "name": "Ramp Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_nuke_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_42",
+       "name": "Outside Push",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "Force": {
+       "id": "default_nuke_46",
+       "name": "Force B",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      },
+      "Eco": {
+       "id": "default_nuke_37",
+       "name": "Ramp Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      }
+     }
+    },
+    "stack": {
+     "A": {
+      "Pistol": {
+       "id": "default_nuke_49",
+       "name": "Passive A Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_nuke_52",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_56",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      },
+      "Force": {
+       "id": "default_nuke_58",
+       "name": "A Hold",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "Eco": {
+       "id": "default_nuke_47",
+       "name": "A Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_nuke_50",
+       "name": "B Safe Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_nuke_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "B 侧重兵站位"
+      },
+      "Force": {
+       "id": "default_nuke_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "B 侧重兵站位"
+      },
+      "Eco": {
+       "id": "default_nuke_48",
+       "name": "B Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB；toB 开局站 B"
+      }
+     }
+    },
+    "retake": {
+     "A": {
+      "Pistol": {
+       "id": "default_nuke_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_nuke_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_44",
+       "name": "Secret Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压；mid_ct_allowRotate 可轮转"
+      },
+      "Force": {
+       "id": "default_nuke_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake"
+      },
+      "Eco": {
+       "id": "default_nuke_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_nuke_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_nuke_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake"
+      },
+      "SemiBuy": {
+       "id": "default_nuke_44",
+       "name": "Secret Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压；mid_ct_allowRotate 可轮转"
+      },
+      "Force": {
+       "id": "default_nuke_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake"
+      },
+      "Eco": {
+       "id": "default_nuke_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake"
+      }
+     }
+    }
+   }
+  },
+  "ancient": {
+   "T": {
+    "execute": {
+     "A": {
+      "Pistol": {
+       "id": "default_ancient_13",
+       "name": "Default Hold + Late A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      },
+      "FullBuy": {
+       "id": "default_ancient_3",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_18",
+       "name": "A Lurk Main",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点"
+      },
+      "Force": {
+       "id": "default_ancient_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结"
+      },
+      "Eco": {
+       "id": "default_ancient_24",
+       "name": "A Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_ancient_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "FullBuy": {
+       "id": "default_ancient_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；mid_t_splitB 中期向 B 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；mid_t_splitB 中期向 B 集结"
+      },
+      "Force": {
+       "id": "default_ancient_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      },
+      "Eco": {
+       "id": "default_ancient_11",
+       "name": "Full Ramp Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      }
+     }
+    },
+    "split": {
+     "A": {
+      "Pistol": {
+       "id": "default_ancient_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "FullBuy": {
+       "id": "default_ancient_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Force": {
+       "id": "default_ancient_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Eco": {
+       "id": "default_ancient_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_ancient_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "FullBuy": {
+       "id": "default_ancient_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "Force": {
+       "id": "default_ancient_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "Eco": {
+       "id": "default_ancient_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      }
+     }
+    },
+    "fake": {
+     "A": {
+      "Pistol": {
+       "id": "default_ancient_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "FullBuy": {
+       "id": "default_ancient_29",
+       "name": "Double Fake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Force": {
+       "id": "default_ancient_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Eco": {
+       "id": "default_ancient_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_ancient_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "FullBuy": {
+       "id": "default_ancient_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Force": {
+       "id": "default_ancient_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Eco": {
+       "id": "default_ancient_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      }
+     }
+    },
+    "contact": {
+     "A": {
+      "Pistol": {
+       "id": "default_ancient_14",
+       "name": "Slow Mid Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy"
+      },
+      "FullBuy": {
+       "id": "default_ancient_3",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_18",
+       "name": "A Lurk Main",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Force": {
+       "id": "default_ancient_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Eco": {
+       "id": "default_ancient_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_ancient_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "FullBuy": {
+       "id": "default_ancient_16",
+       "name": "Slow Mid to B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      },
+      "Force": {
+       "id": "default_ancient_21",
+       "name": "Slow Ramp",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "Eco": {
+       "id": "default_ancient_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      }
+     }
+    },
+    "rush": {
+     "A": {
+      "Pistol": {
+       "id": "default_ancient_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "FullBuy": {
+       "id": "default_ancient_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "Force": {
+       "id": "default_ancient_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "Eco": {
+       "id": "default_ancient_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_ancient_33",
+       "name": "Cave Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "FullBuy": {
+       "id": "default_ancient_33",
+       "name": "Cave Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_33",
+       "name": "Cave Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "Force": {
+       "id": "default_ancient_33",
+       "name": "Cave Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "Eco": {
+       "id": "default_ancient_12",
+       "name": "B Eco Rush",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      }
+     }
+    }
+   },
+   "CT": {
+    "push": {
+     "A": {
+      "Pistol": {
+       "id": "default_ancient_37",
+       "name": "Ramp Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_ancient_52",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "Force": {
+       "id": "default_ancient_69",
+       "name": "Mid Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "Eco": {
+       "id": "default_ancient_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_ancient_37",
+       "name": "Ramp Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_ancient_63",
+       "name": "B Passive + Cave",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 B 侧"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_42",
+       "name": "Ramp Push",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "Force": {
+       "id": "default_ancient_70",
+       "name": "Ramp Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      },
+      "Eco": {
+       "id": "default_ancient_70",
+       "name": "Ramp Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      }
+     }
+    },
+    "stack": {
+     "A": {
+      "Pistol": {
+       "id": "default_ancient_49",
+       "name": "Passive A Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      },
+      "FullBuy": {
+       "id": "default_ancient_52",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_56",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "Force": {
+       "id": "default_ancient_56",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "Eco": {
+       "id": "default_ancient_47",
+       "name": "A Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_ancient_50",
+       "name": "B Safe Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_ancient_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_45",
+       "name": "Ramp Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "mid_ct_stackB：中期全员 DefendBombB；toB 开局站 B"
+      },
+      "Force": {
+       "id": "default_ancient_45",
+       "name": "Ramp Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB；toB 开局站 B"
+      },
+      "Eco": {
+       "id": "default_ancient_48",
+       "name": "B Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB；toB 开局站 B"
+      }
+     }
+    },
+    "retake": {
+     "A": {
+      "Pistol": {
+       "id": "default_ancient_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_ancient_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_44",
+       "name": "Mid Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_ancient_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_ancient_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_ancient_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_ancient_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_ancient_44",
+       "name": "Mid Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_ancient_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_ancient_41",
+       "name": "Ramp Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     }
+    }
+   }
+  },
+  "anubis": {
+   "T": {
+    "execute": {
+     "A": {
+      "Pistol": {
+       "id": "default_anubis_23",
+       "name": "Default Hold + Late A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      },
+      "FullBuy": {
+       "id": "default_anubis_12",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_28",
+       "name": "A Lurk Main",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点"
+      },
+      "Force": {
+       "id": "default_anubis_20",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结"
+      },
+      "Eco": {
+       "id": "default_anubis_34",
+       "name": "A Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_anubis_11",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "FullBuy": {
+       "id": "default_anubis_14",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；mid_t_splitB 中期向 B 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_29",
+       "name": "Anti Push B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "Force": {
+       "id": "default_anubis_32",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      },
+      "Eco": {
+       "id": "default_anubis_21",
+       "name": "Full B Main Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      }
+     }
+    },
+    "split": {
+     "A": {
+      "Pistol": {
+       "id": "default_anubis_36",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "FullBuy": {
+       "id": "default_anubis_36",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_40",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Force": {
+       "id": "default_anubis_36",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Eco": {
+       "id": "default_anubis_36",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_anubis_14",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "FullBuy": {
+       "id": "default_anubis_14",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_14",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "Force": {
+       "id": "default_anubis_14",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "Eco": {
+       "id": "default_anubis_14",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      }
+     }
+    },
+    "fake": {
+     "A": {
+      "Pistol": {
+       "id": "default_anubis_30",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "FullBuy": {
+       "id": "default_anubis_39",
+       "name": "Double Fake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_30",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Force": {
+       "id": "default_anubis_30",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Eco": {
+       "id": "default_anubis_30",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_anubis_42",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "FullBuy": {
+       "id": "default_anubis_42",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_42",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Force": {
+       "id": "default_anubis_42",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Eco": {
+       "id": "default_anubis_42",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      }
+     }
+    },
+    "contact": {
+     "A": {
+      "Pistol": {
+       "id": "default_anubis_24",
+       "name": "Slow Mid Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy"
+      },
+      "FullBuy": {
+       "id": "default_anubis_12",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_40",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageA"
+      },
+      "Force": {
+       "id": "default_anubis_20",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Eco": {
+       "id": "default_anubis_20",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_anubis_11",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；mid_t_checkEnemy；late_t_engageB"
+      },
+      "FullBuy": {
+       "id": "default_anubis_26",
+       "name": "Slow Mid to B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_16",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      },
+      "Force": {
+       "id": "default_anubis_31",
+       "name": "Slow Main",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "Eco": {
+       "id": "default_anubis_45",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      }
+     }
+    },
+    "rush": {
+     "A": {
+      "Pistol": {
+       "id": "default_anubis_10",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "FullBuy": {
+       "id": "default_anubis_10",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_15",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "Force": {
+       "id": "default_anubis_10",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "Eco": {
+       "id": "default_anubis_10",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_anubis_43",
+       "name": "Connector Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻"
+      },
+      "FullBuy": {
+       "id": "default_anubis_43",
+       "name": "Connector Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_43",
+       "name": "Connector Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻"
+      },
+      "Force": {
+       "id": "default_anubis_43",
+       "name": "Connector Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻"
+      },
+      "Eco": {
+       "id": "default_anubis_22",
+       "name": "B Eco Rush",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      }
+     }
+    }
+   },
+   "CT": {
+    "push": {
+     "A": {
+      "Pistol": {
+       "id": "default_anubis_48",
+       "name": "Main Collapse",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_anubis_63",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；前压方向在 A 侧"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_53",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "Force": {
+       "id": "default_anubis_81",
+       "name": "Mid Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "Eco": {
+       "id": "default_anubis_53",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_anubis_47",
+       "name": "B Main Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 B 侧"
+      },
+      "FullBuy": {
+       "id": "default_anubis_74",
+       "name": "B Passive + Connector",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 B 侧"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_78",
+       "name": "B Main Push",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      },
+      "Force": {
+       "id": "default_anubis_82",
+       "name": "Main Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      },
+      "Eco": {
+       "id": "default_anubis_47",
+       "name": "B Main Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 B 侧"
+      }
+     }
+    },
+    "stack": {
+     "A": {
+      "Pistol": {
+       "id": "default_anubis_59",
+       "name": "Passive A Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      },
+      "FullBuy": {
+       "id": "default_anubis_63",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_67",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "Force": {
+       "id": "default_anubis_67",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "Eco": {
+       "id": "default_anubis_57",
+       "name": "A Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_anubis_61",
+       "name": "B Safe Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_anubis_50",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_55",
+       "name": "B Main Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "mid_ct_stackB：中期全员 DefendBombB；toB 开局站 B"
+      },
+      "Force": {
+       "id": "default_anubis_55",
+       "name": "B Main Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB；toB 开局站 B"
+      },
+      "Eco": {
+       "id": "default_anubis_58",
+       "name": "B Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB；toB 开局站 B"
+      }
+     }
+    },
+    "retake": {
+     "A": {
+      "Pistol": {
+       "id": "default_anubis_73",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_anubis_51",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_54",
+       "name": "Mid Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_anubis_56",
+       "name": "Force B",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Eco": {
+       "id": "default_anubis_51",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_anubis_73",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_anubis_51",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_anubis_54",
+       "name": "Mid Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_anubis_56",
+       "name": "Force B",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Eco": {
+       "id": "default_anubis_51",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     }
+    }
+   }
+  },
+  "overpass": {
+   "T": {
+    "execute": {
+     "A": {
+      "Pistol": {
+       "id": "default_overpass_13",
+       "name": "Default Hold + Late A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      },
+      "FullBuy": {
+       "id": "default_overpass_3",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_18",
+       "name": "A Lurk Long",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点"
+      },
+      "Force": {
+       "id": "default_overpass_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结"
+      },
+      "Eco": {
+       "id": "default_overpass_24",
+       "name": "A Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_overpass_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "FullBuy": {
+       "id": "default_overpass_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；mid_t_splitB 中期向 B 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_19",
+       "name": "Anti Push B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "Force": {
+       "id": "default_overpass_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      },
+      "Eco": {
+       "id": "default_overpass_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      }
+     }
+    },
+    "split": {
+     "A": {
+      "Pistol": {
+       "id": "default_overpass_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "FullBuy": {
+       "id": "default_overpass_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Force": {
+       "id": "default_overpass_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Eco": {
+       "id": "default_overpass_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_overpass_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "FullBuy": {
+       "id": "default_overpass_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "Force": {
+       "id": "default_overpass_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "Eco": {
+       "id": "default_overpass_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      }
+     }
+    },
+    "fake": {
+     "A": {
+      "Pistol": {
+       "id": "default_overpass_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "FullBuy": {
+       "id": "default_overpass_29",
+       "name": "Double Fake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Force": {
+       "id": "default_overpass_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Eco": {
+       "id": "default_overpass_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_overpass_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "FullBuy": {
+       "id": "default_overpass_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Force": {
+       "id": "default_overpass_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Eco": {
+       "id": "default_overpass_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      }
+     }
+    },
+    "contact": {
+     "A": {
+      "Pistol": {
+       "id": "default_overpass_14",
+       "name": "Slow Mid Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy"
+      },
+      "FullBuy": {
+       "id": "default_overpass_21",
+       "name": "Slow Toilets",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_18",
+       "name": "A Lurk Long",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Force": {
+       "id": "default_overpass_21",
+       "name": "Slow Toilets",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Eco": {
+       "id": "default_overpass_21",
+       "name": "Slow Toilets",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_overpass_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "FullBuy": {
+       "id": "default_overpass_16",
+       "name": "Slow Mid to B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      },
+      "Force": {
+       "id": "default_overpass_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      },
+      "Eco": {
+       "id": "default_overpass_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      }
+     }
+    },
+    "rush": {
+     "A": {
+      "Pistol": {
+       "id": "default_overpass_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "FullBuy": {
+       "id": "default_overpass_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Force": {
+       "id": "default_overpass_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Eco": {
+       "id": "default_overpass_36",
+       "name": "Long Contact",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；customPush 前压点"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_overpass_33",
+       "name": "Short Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "FullBuy": {
+       "id": "default_overpass_33",
+       "name": "Short Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_33",
+       "name": "Short Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "Force": {
+       "id": "default_overpass_33",
+       "name": "Short Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "Eco": {
+       "id": "default_overpass_12",
+       "name": "B Eco Rush",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      }
+     }
+    }
+   },
+   "CT": {
+    "push": {
+     "A": {
+      "Pistol": {
+       "id": "default_overpass_37",
+       "name": "Long Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_overpass_39",
+       "name": "Mid Fight",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "Force": {
+       "id": "default_overpass_69",
+       "name": "Mid Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "Eco": {
+       "id": "default_overpass_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_overpass_37",
+       "name": "Long Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_overpass_63",
+       "name": "B Passive + Connector",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_42",
+       "name": "Short Push",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "Force": {
+       "id": "default_overpass_46",
+       "name": "Force B",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      },
+      "Eco": {
+       "id": "default_overpass_37",
+       "name": "Long Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      }
+     }
+    },
+    "stack": {
+     "A": {
+      "Pistol": {
+       "id": "default_overpass_49",
+       "name": "Passive A Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_overpass_52",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_56",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      },
+      "Force": {
+       "id": "default_overpass_45",
+       "name": "Long Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      },
+      "Eco": {
+       "id": "default_overpass_47",
+       "name": "A Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_overpass_50",
+       "name": "B Safe Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_overpass_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "B 侧重兵站位"
+      },
+      "Force": {
+       "id": "default_overpass_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "B 侧重兵站位"
+      },
+      "Eco": {
+       "id": "default_overpass_48",
+       "name": "B Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB"
+      }
+     }
+    },
+    "retake": {
+     "A": {
+      "Pistol": {
+       "id": "default_overpass_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_overpass_41",
+       "name": "Long Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_44",
+       "name": "Connector Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_overpass_41",
+       "name": "Long Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_overpass_41",
+       "name": "Long Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_overpass_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_overpass_41",
+       "name": "Long Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_overpass_44",
+       "name": "Connector Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_overpass_41",
+       "name": "Long Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_overpass_41",
+       "name": "Long Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     }
+    }
+   }
+  },
+  "cache": {
+   "T": {
+    "execute": {
+     "A": {
+      "Pistol": {
+       "id": "default_cache_13",
+       "name": "Default Hold + Late A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      },
+      "FullBuy": {
+       "id": "default_cache_3",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_cache_18",
+       "name": "A Lurk Main",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点"
+      },
+      "Force": {
+       "id": "default_cache_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结"
+      },
+      "Eco": {
+       "id": "default_cache_24",
+       "name": "A Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_cache_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "FullBuy": {
+       "id": "default_cache_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；mid_t_splitB 中期向 B 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_cache_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；mid_t_splitB 中期向 B 集结"
+      },
+      "Force": {
+       "id": "default_cache_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      },
+      "Eco": {
+       "id": "default_cache_11",
+       "name": "Full B Halls Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      }
+     }
+    },
+    "split": {
+     "A": {
+      "Pistol": {
+       "id": "default_cache_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "FullBuy": {
+       "id": "default_cache_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "SemiBuy": {
+       "id": "default_cache_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Force": {
+       "id": "default_cache_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Eco": {
+       "id": "default_cache_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_cache_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "FullBuy": {
+       "id": "default_cache_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "SemiBuy": {
+       "id": "default_cache_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB；early_t_fastMid 中路控图；mid_t_splitB"
+      },
+      "Force": {
+       "id": "default_cache_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "Eco": {
+       "id": "default_cache_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      }
+     }
+    },
+    "fake": {
+     "A": {
+      "Pistol": {
+       "id": "default_cache_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "FullBuy": {
+       "id": "default_cache_29",
+       "name": "Double Fake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "SemiBuy": {
+       "id": "default_cache_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Force": {
+       "id": "default_cache_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Eco": {
+       "id": "default_cache_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_cache_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "FullBuy": {
+       "id": "default_cache_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "SemiBuy": {
+       "id": "default_cache_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Force": {
+       "id": "default_cache_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Eco": {
+       "id": "default_cache_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      }
+     }
+    },
+    "contact": {
+     "A": {
+      "Pistol": {
+       "id": "default_cache_14",
+       "name": "Slow Mid Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy"
+      },
+      "FullBuy": {
+       "id": "default_cache_3",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "SemiBuy": {
+       "id": "default_cache_18",
+       "name": "A Lurk Main",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Force": {
+       "id": "default_cache_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Eco": {
+       "id": "default_cache_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_cache_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "FullBuy": {
+       "id": "default_cache_16",
+       "name": "Slow Mid to B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "SemiBuy": {
+       "id": "default_cache_7",
+       "name": "Mid Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；late_t_engageB"
+      },
+      "Force": {
+       "id": "default_cache_21",
+       "name": "Slow B Main",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；mid_t_checkEnemy；late_t_engageB"
+      },
+      "Eco": {
+       "id": "default_cache_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      }
+     }
+    },
+    "rush": {
+     "A": {
+      "Pistol": {
+       "id": "default_cache_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "FullBuy": {
+       "id": "default_cache_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_cache_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Force": {
+       "id": "default_cache_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Eco": {
+       "id": "default_cache_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_cache_33",
+       "name": "B Main Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "FullBuy": {
+       "id": "default_cache_33",
+       "name": "B Main Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_cache_33",
+       "name": "B Main Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "Force": {
+       "id": "default_cache_33",
+       "name": "B Main Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      },
+      "Eco": {
+       "id": "default_cache_12",
+       "name": "B Eco Rush",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      }
+     }
+    }
+   },
+   "CT": {
+    "push": {
+     "A": {
+      "Pistol": {
+       "id": "default_cache_37",
+       "name": "Main Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_cache_52",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；前压方向在 A 侧"
+      },
+      "SemiBuy": {
+       "id": "default_cache_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "Force": {
+       "id": "default_cache_46",
+       "name": "Force B",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）"
+      },
+      "Eco": {
+       "id": "default_cache_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_cache_37",
+       "name": "Main Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_cache_63",
+       "name": "B Passive + Highway",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 B 侧"
+      },
+      "SemiBuy": {
+       "id": "default_cache_42",
+       "name": "B Main Push",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 B 侧"
+      },
+      "Force": {
+       "id": "default_cache_46",
+       "name": "Force B",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      },
+      "Eco": {
+       "id": "default_cache_42",
+       "name": "B Main Push",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 B 侧"
+      }
+     }
+    },
+    "stack": {
+     "A": {
+      "Pistol": {
+       "id": "default_cache_49",
+       "name": "Passive A Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      },
+      "FullBuy": {
+       "id": "default_cache_52",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_cache_56",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "Force": {
+       "id": "default_cache_56",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "Eco": {
+       "id": "default_cache_47",
+       "name": "A Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_cache_50",
+       "name": "B Safe Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_cache_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_cache_45",
+       "name": "Main Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "mid_ct_stackB：中期全员 DefendBombB"
+      },
+      "Force": {
+       "id": "default_cache_45",
+       "name": "Main Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB"
+      },
+      "Eco": {
+       "id": "default_cache_48",
+       "name": "B Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB"
+      }
+     }
+    },
+    "retake": {
+     "A": {
+      "Pistol": {
+       "id": "default_cache_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_cache_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_cache_44",
+       "name": "Mid Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_cache_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_cache_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_cache_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_cache_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_cache_44",
+       "name": "Mid Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防"
+      },
+      "Force": {
+       "id": "default_cache_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_cache_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     }
+    }
+   }
+  },
+  "train": {
+   "T": {
+    "execute": {
+     "A": {
+      "Pistol": {
+       "id": "default_train_13",
+       "name": "Default Hold + Late A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      },
+      "FullBuy": {
+       "id": "default_train_3",
+       "name": "A Full Stack",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_train_18",
+       "name": "A Lurk Ivy",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点"
+      },
+      "Force": {
+       "id": "default_train_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；mid_t_splitA 中期向 A 集结"
+      },
+      "Eco": {
+       "id": "default_train_11",
+       "name": "Full Main Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA 集结进点；名称/描述为道具爆弹"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_train_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "FullBuy": {
+       "id": "default_train_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；mid_t_splitB 中期向 B 集结；名称/描述为道具爆弹"
+      },
+      "SemiBuy": {
+       "id": "default_train_19",
+       "name": "Anti Push B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点"
+      },
+      "Force": {
+       "id": "default_train_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      },
+      "Eco": {
+       "id": "default_train_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB 集结进点；名称/描述为道具爆弹"
+      }
+     }
+    },
+    "split": {
+     "A": {
+      "Pistol": {
+       "id": "default_train_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "FullBuy": {
+       "id": "default_train_27",
+       "name": "Full Pop Dog Domination",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "SemiBuy": {
+       "id": "default_train_30",
+       "name": "Contact Split A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Force": {
+       "id": "default_train_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      },
+      "Eco": {
+       "id": "default_train_26",
+       "name": "Split A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageA；名称为 Split 分路夹击；early_t_fastMid 中路控图；mid_t_splitA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_train_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "FullBuy": {
+       "id": "default_train_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "SemiBuy": {
+       "id": "default_train_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "Force": {
+       "id": "default_train_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      },
+      "Eco": {
+       "id": "default_train_5",
+       "name": "Split B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "late_t_engageB；名称为 Split 分路夹击；mid_t_splitB"
+      }
+     }
+    },
+    "fake": {
+     "A": {
+      "Pistol": {
+       "id": "default_train_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "FullBuy": {
+       "id": "default_train_29",
+       "name": "Double Fake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "SemiBuy": {
+       "id": "default_train_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Force": {
+       "id": "default_train_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      },
+      "Eco": {
+       "id": "default_train_20",
+       "name": "Fake B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeB 中期佯攻 + late_t_engageA 真打；佯攻另一侧 B，转点到 A"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_train_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "FullBuy": {
+       "id": "default_train_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "SemiBuy": {
+       "id": "default_train_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Force": {
+       "id": "default_train_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      },
+      "Eco": {
+       "id": "default_train_32",
+       "name": "Contact Lurk B",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_t_fakeA 中期佯攻 + late_t_engageB 真打；佯攻另一侧 A，转点到 B"
+      }
+     }
+    },
+    "contact": {
+     "A": {
+      "Pistol": {
+       "id": "default_train_14",
+       "name": "Slow Pop Dog Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触"
+      },
+      "FullBuy": {
+       "id": "default_train_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "SemiBuy": {
+       "id": "default_train_18",
+       "name": "A Lurk Ivy",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Force": {
+       "id": "default_train_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      },
+      "Eco": {
+       "id": "default_train_10",
+       "name": "A Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_train_2",
+       "name": "B Contact",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；late_t_engageB"
+      },
+      "FullBuy": {
+       "id": "default_train_16",
+       "name": "Slow Ivy to B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "SemiBuy": {
+       "id": "default_train_7",
+       "name": "Pop Dog Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "Force": {
+       "id": "default_train_22",
+       "name": "B Contact Force",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      },
+      "Eco": {
+       "id": "default_train_35",
+       "name": "Stack B",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "名称/描述为静步接触；customCheck 摸点；mid_t_checkEnemy；late_t_engageB"
+      }
+     }
+    },
+    "rush": {
+     "A": {
+      "Pistol": {
+       "id": "default_train_1",
+       "name": "Fast A",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "FullBuy": {
+       "id": "default_train_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "SemiBuy": {
+       "id": "default_train_6",
+       "name": "Poor buy Rush A",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻；customPush 前压点"
+      },
+      "Force": {
+       "id": "default_train_33",
+       "name": "Ivy Burst",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；名称为快攻"
+      },
+      "Eco": {
+       "id": "default_train_23",
+       "name": "Main Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushA: 开局立即 SplitToA；customPush 前压点"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_train_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "FullBuy": {
+       "id": "default_train_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "SemiBuy": {
+       "id": "default_train_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": true,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "Force": {
+       "id": "default_train_9",
+       "name": "B Force Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB"
+      },
+      "Eco": {
+       "id": "default_train_12",
+       "name": "B Eco Rush",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "early_t_rushB: 开局立即 SplitToB；名称为快攻；customPush 前压点"
+      }
+     }
+    }
+   },
+   "CT": {
+    "push": {
+     "A": {
+      "Pistol": {
+       "id": "default_train_37",
+       "name": "Main Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_train_63",
+       "name": "B Passive + Upper",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "SemiBuy": {
+       "id": "default_train_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      },
+      "Force": {
+       "id": "default_train_70",
+       "name": "Main Stack",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）"
+      },
+      "Eco": {
+       "id": "default_train_43",
+       "name": "A Contact",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 A 侧"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_train_37",
+       "name": "Main Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "FullBuy": {
+       "id": "default_train_63",
+       "name": "B Passive + Upper",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions；前压方向在 B 侧"
+      },
+      "SemiBuy": {
+       "id": "default_train_42",
+       "name": "Ivy Push",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      },
+      "Force": {
+       "id": "default_train_46",
+       "name": "Force B",
+       "buyTypes": [
+        "Force"
+       ],
+       "borrowed": false,
+       "why": "early_ct_pushPositions；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；前压方向在 B 侧"
+      },
+      "Eco": {
+       "id": "default_train_37",
+       "name": "Main Push",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": true,
+       "why": "early_ct_agressivePush；customPush：真正走前压点（无此规则只会 CheckOpponentPositions）；mid_ct_pushPositions"
+      }
+     }
+    },
+    "stack": {
+     "A": {
+      "Pistol": {
+       "id": "default_train_49",
+       "name": "Passive A Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_train_52",
+       "name": "A Crossfire Setup",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "A 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_train_56",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "Force": {
+       "id": "default_train_56",
+       "name": "A Stack",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": true,
+       "why": "mid_ct_stackA：中期全员 DefendBombA；toA 开局站 A"
+      },
+      "Eco": {
+       "id": "default_train_47",
+       "name": "A Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackA：中期全员 DefendBombA"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_train_50",
+       "name": "B Safe Hold",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "FullBuy": {
+       "id": "default_train_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "B 侧重兵站位"
+      },
+      "SemiBuy": {
+       "id": "default_train_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "B 侧重兵站位"
+      },
+      "Force": {
+       "id": "default_train_40",
+       "name": "Stack B",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "B 侧重兵站位"
+      },
+      "Eco": {
+       "id": "default_train_48",
+       "name": "B Eco Stack",
+       "buyTypes": [
+        "Eco"
+       ],
+       "borrowed": false,
+       "why": "mid_ct_stackB：中期全员 DefendBombB"
+      }
+     }
+    },
+    "retake": {
+     "A": {
+      "Pistol": {
+       "id": "default_train_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_train_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_train_44",
+       "name": "Lower Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；mid_ct_allowRotate 可轮转"
+      },
+      "Force": {
+       "id": "default_train_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_train_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     },
+     "B": {
+      "Pistol": {
+       "id": "default_train_62",
+       "name": "Passive Control",
+       "buyTypes": [
+        "Pistol"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；前期不前压"
+      },
+      "FullBuy": {
+       "id": "default_train_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "SemiBuy": {
+       "id": "default_train_44",
+       "name": "Lower Crunch",
+       "buyTypes": [
+        "SemiBuy"
+       ],
+       "borrowed": false,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；mid_ct_allowRotate 可轮转"
+      },
+      "Force": {
+       "id": "default_train_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      },
+      "Eco": {
+       "id": "default_train_41",
+       "name": "Main Retake",
+       "buyTypes": [
+        "FullBuy"
+       ],
+       "borrowed": true,
+       "why": "bomb_ct_alwaysRetake：下包后必定回防；名称为 Retake；前期不前压"
+      }
+     }
+    }
+   }
+  }
+ }
+}

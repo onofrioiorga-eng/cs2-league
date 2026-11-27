@@ -1,0 +1,7 @@
+name: astrbot_plugin_daily_player
+display_name: CS 今日选手与梦之队
+desc: 3D 实时模拟（可回放、逐回合指挥）与快速结算两种 BO3 模式，iamgri mod 选手数据库属性与新版属性雷达，真实战队对抗、地图禁选、真实比分战绩、QQ经理登录、群独立库存与梦之队、转会交易及排位结算。
+version: v7.0.0
+author: local
+support_platforms:
+  - aiocqhttp

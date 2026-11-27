@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#07090d"><title>CS2 群内联赛 · 梦之队</title>
+<link rel="stylesheet" href="/cs-league/static/style.css?v=discussion&amp;nav=4&amp;bet=2&amp;swiss=2&amp;tradeLayout=1&amp;academyCup=2">
+<link rel="stylesheet" href="/cs-league/static/training.css?v=2">
+<link rel="stylesheet" href="/cs-league/static/match.css?v=88&amp;opponents=1&amp;academyDuel=1">
+<link rel="stylesheet" href="/cs-league/static/login.css?v=2">
+<script src="/cs-league/static/login.js?v=4" defer></script>
+<script src="/cs-league/static/emblem.js?v=1" defer></script>
+<script src="/cs-league/static/training.js?v=4" defer></script>
+<link rel="stylesheet" href="/cs-league/static/team_style.css?v=2">
+<script src="/cs-league/static/team_style.js?v=pro7-cal14" defer></script>
+<link rel="stylesheet" href="/cs-league/read/assets/event_players.css?v=1">
+<script src="/cs-league/read/assets/event_players.js?v=1" defer></script>
+<script src="/cs-league/static/app.js?academyCup=2&amp;v=discussion&amp;guide=pro7&amp;opponents=1&amp;nav=4&amp;circuit=6&amp;playerBoard=1&amp;playerDetail=2&amp;academyDuel=1" defer></script>
+<script src="/cs-league/static/discussion.js?v=3" defer></script>
+<script src="/cs-league/static/betting.js?v=2" defer></script>
+<link rel="stylesheet" href="/cs-league/static/major.css?v=4">
+<script src="/cs-league/static/major.js?v=5" defer></script>
+<script src="/cs-league/static/match_v7.js?v=79-pro7-1" defer></script>
+<script src="/cs-league/static/opponents.js?v=2&amp;academyDuel=1" defer></script>
+<script src="/cs-league/static/match.js?v=84-bench-sales&amp;seriesGuide=2&amp;opponents=1&amp;invite=1&amp;astralis=1&amp;academyDuel=1" defer></script>
+<link rel="stylesheet" href="/cs-league/static/inbox.css?v=1">
+<script src="/cs-league/static/inbox.js?v=2" defer></script>
+<link rel="stylesheet" href="/cs-league/gacha/static/draw.css?v=workspace-reel2">
+<link rel="stylesheet" href="/cs-league/gacha/static/market.css?v=4">
+<script src="/cs-league/static/workspace.js?v=4" defer></script>
+</head>
+<body>
+<div class="fx-bg" aria-hidden="true"></div>
+<header class="topbar">
+ <a class="brand" href="#"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z"/><path d="M20 9v8M20 23v8M9 20h8M23 20h8"/><circle cx="20" cy="20" r="3.2"/></svg></span><span class="brand-text"><b>CS<i>2</i> 群内联赛</b><small>FANTASY CLUB · MANAGER</small></span></a>
+ <span class="workspace-label" id="workspaceTitle"></span><div class="connection"><span id="statusDot"></span><span id="connectionText">连接看板</span></div>
+ <button type="button" id="inboxButton" hidden aria-label="消息中心" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 6-2.5 7-2.5 8.5h17C20.5 15 18 14 18 8ZM10 20a2.5 2.5 0 0 0 4 0"/></svg><span id="inboxBadge" hidden></span></button>
+  <span id="csLogin"></span>
+ <button class="quiet" id="share" type="button">复制本群链接</button>
+</header>
+
+<nav class="workspace-rail" id="workspaceRail" aria-label="主栏目">
+  <button type="button" data-area="league"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5zM8 15l3-3 2 2 3-5"/></svg><span>联赛</span></button>
+  <button type="button" data-area="team"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/></svg><span>我的</span></button>
+  <button type="button" data-area="cards"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h13v13M4 7h13v13H4z"/></svg><span>抽卡</span></button>
+  <button type="button" data-area="trade"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h16l-4-4m6 12H5l4 4"/></svg><span>转会</span></button>
+  <button type="button" data-area="library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6a3 3 0 0 1 2 2 3 3 0 0 1 2-2h6v13h-6l-2 2-2-2H4z"/></svg><span>资料</span></button>
+  <button type="button" data-area="community"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4zM8 9h8m-8 3h5"/></svg><span>社区</span></button>
+</nav>
+
+<main id="workspaceMain">
+<nav class="workspace-tabs" id="workspaceTabs" aria-label="栏目分页">
+  <div class="workspace-pages" data-pages="league" hidden>
+    <button type="button" data-route="members" data-tab="members">群阵容<small id="memberCount"></small></button>
+    <button type="button" data-route="matches" data-tab="matches">对战</button>
+    <button type="button" data-route="tourneys" data-tab="tourneys">赛事</button>
+    <button type="button" data-route="academy-cup" data-tab="academy-cup">青训杯</button>
+    <button type="button" data-route="betting" data-tab="betting">竞猜</button>
+    <button type="button" data-route="major" data-tab="major">Major 竞猜</button>
+  </div>
+  <div class="workspace-pages" data-pages="team" hidden>
+    <button type="button" data-route="profile" data-tab="profile">个人记录</button>
+    <button type="button" data-route="lineup">阵容<small id="tbLineup"></small><small id="tbAcademyLineup" hidden></small></button>
+    <button type="button" data-route="vault">仓库<small id="tbVault"></small><small id="tbAcademyVault" hidden></small></button>
+    <button type="button" data-route="club">战队<small id="tbClub"></small></button>
+    <button type="button" data-route="ledger">资金</button>
+  </div>
+  <div class="workspace-pages" data-pages="cards" hidden>
+    <button type="button" data-route="recruit">抽卡<small id="tbRecruit"></small></button>
+    <button type="button" data-route="log">抽卡记录<small id="tbLog"></small></button>
+  </div>
+  <div class="workspace-pages" data-pages="trade" hidden>
+    <button type="button" data-route="market">挂牌</button>
+    <button type="button" data-route="wants">求购单</button>
+  </div>
+  <div class="workspace-pages" data-pages="library" hidden>
+    <button type="button" data-route="players" data-tab="players">选手库</button>
+    <button type="button" data-route="codex" data-tab="codex">卡牌图鉴<small id="codexCount" hidden></small></button>
+  </div>
+  <div class="workspace-pages" data-pages="community" hidden>
+    <button type="button" data-route="discussion" data-tab="discussion">讨论区</button>
+    <button type="button" data-route="rules" data-tab="rules">玩法与指令</button>
+  </div>
+  <div class="workspace-actions"><span id="refreshTime"></span><button type="button" id="refresh" class="quiet">刷新</button></div>
+</nav>
+<div id="boardSurface">
+<section class="hero">
+ <div class="hero-copy">
+  <div class="eyebrow"><i></i>YOUR SQUAD. YOUR LEGACY.</div>
+  <h1>组建你的<span>梦之队</span></h1>
+  <p id="groupTitle">从一张选手卡开始，让每个位置都有最佳人选。</p>
+  <div class="hero-tags"><span>2026 年度表现</span><span>分档卡池</span><span>独立卡池</span><span>群内交易</span></div>
+ </div>
+ <div class="hero-number"><span>STARTING BUDGET</span><strong>1,000<em>万</em></strong><small>每人在每群的初始游戏资金</small></div>
+</section>
+<div id="notice" class="notice" hidden></div>
+<section class="metrics" id="metrics"></section>
+
+<section id="membersView"><div class="section-heading"><div><span class="kicker">ROSTER · 01</span><h2>群内经理</h2><p>按战队综合评分排名（五名首发在各自位置上的星级平均），未满阵容排在后面。至少上阵一名选手才会显示。登录后可以直接发起排位赛或友谊赛。</p></div><label class="search-label"><span>搜索</span><input id="search" type="search" placeholder="群昵称、QQ ID 或选手名" autocomplete="off"></label></div><div class="member-grid" id="members"></div><div class="empty" id="memberEmpty" hidden>没有匹配的已上阵队伍。</div></section>
+<section id="discussionView" hidden>
+ <div class="section-heading"><div><h2>讨论区</h2><p>在本群提出玩法建议，查看点赞和点踩。</p></div><button id="discussionRefresh" class="outline" type="button">刷新讨论</button></div>
+ <form id="discussionForm" class="panel discussion-form" hidden>
+  <label>提议标题 <input name="title" type="text" required maxlength="80"></label>
+  <label>说明（可选） <textarea name="body" rows="3" maxlength="500"></textarea></label>
+  <button class="outline" type="submit">发布提议</button>
+ </form>
+ <button id="discussionLogin" class="outline" type="button" hidden>登录后发提议和投票</button>
+ <p id="discussionStatus" class="detail-note" role="status"></p>
+ <div id="discussionPosts" class="discussion-list"></div>
+ <button id="discussionMore" class="outline" type="button" hidden>加载更多提议</button>
+</section>
+<section id="matchesView" hidden></section>
+<section id="profileView" hidden>
+ <div id="profileRecords">
+ <div class="section-heading"><div><h2>个人主页</h2><p id="profileIdentity"></p></div><div class="heading-actions" id="profileActions" hidden><button class="outline" id="profileRefresh" type="button">刷新</button></div></div>
+ <div id="profileGate" class="empty" hidden></div>
+ <div id="profileAccount" hidden>
+  <div class="codex-chips profile-sections" aria-label="个人记录">
+   <button type="button" data-profile="current" aria-pressed="true">当前交易</button>
+   <button type="button" data-profile="trades" aria-pressed="false">买卖成交</button>
+   <button type="button" data-profile="swaps" aria-pressed="false">换卡成交</button>
+   <button type="button" data-profile="tourneys" aria-pressed="false">参赛记录</button>
+   <button type="button" data-profile="matches" aria-pressed="false">个人对战</button>
+  </div>
+  <p id="profileStatus" role="status" class="detail-note"></p><div id="profileContent"></div>
+  <div class="db-pager" id="profilePager" hidden><button type="button" class="outline" id="profilePrev">上一页</button><span id="profilePage"></span><button type="button" class="outline" id="profileNext">下一页</button></div>
+ </div>
+</div>
+<section id="ledgerView" hidden>
+ <div class="section-heading"><div><h2>资金流水</h2><p>查看自己在本群的余额和收支明细，时间按北京时间显示。</p></div></div>
+ <div id="ledgerGate" class="empty" hidden></div>
+ <div id="ledgerAccount" hidden>
+  <dl class="ledger-summary" id="ledgerSummary" hidden></dl>
+  <div class="ledger-controls">
+   <label>收支范围 <select id="ledgerDirection"><option value="all">全部流水</option><option value="income">仅收入</option><option value="expense">仅支出</option></select></label>
+   <button id="ledgerRefresh" class="outline" type="button">刷新流水</button>
+  </div>
+  <p class="detail-note" id="ledgerStatus" role="status"></p>
+  <ul class="ledger-list" id="ledgerRows"></ul>
+  <div class="db-pager" id="ledgerPager" hidden><button id="ledgerPrev" type="button" class="outline">上一页</button><span id="ledgerPage"></span><button id="ledgerNext" type="button" class="outline">下一页</button></div>
+ </div>
+</section>
+</section>
+<section id="tourneysView" hidden><div class="section-heading"><div><span class="kicker">EVENTS · 04</span><h2>群赛事</h2><p>每天 20:40 公开杯 · 21:00 挑战赛 · 21:20 精英杯。主队每晚一项，开赛有空位时按档位自动补入满阵主队。</p></div></div><button type="button" id="tourneyBetLink" class="outline">查看赛事竞猜</button><div id="tourneyRanking"></div><div id="tourneys"></div></section>
+<section id="academy-cupView" hidden>
+  <div class="section-heading"><div><h2>青训杯</h2><p>每晚 18:30（北京时间） · 单败淘汰 · 决赛 BO5，其余轮次 BO3</p></div>
+    <button type="button" class="outline" id="academyCupRefresh">刷新赛况</button></div>
+  <p id="academyCupStatus" class="detail-note" role="status" hidden></p>
+  <div id="academyCupEvents" class="ev-list"></div>
+</section>
+<section id="majorView" hidden>
+ <header class="major-header"><div><p>PGL · SINGAPORE 2026</p><h2>Major 竞猜</h2></div><div><strong id="majorCount"></strong><small id="majorSync"></small></div></header>
+ <div class="major-tools"><label>赛事阶段 <select id="majorStage"><option value="1">第一阶段</option><option value="2">第二阶段</option><option value="3">第三阶段</option><option value="4">淘汰赛</option></select></label><label><input type="checkbox" id="majorOpen"> 只看可竞猜</label><button type="button" class="outline" id="majorReload">刷新</button></div>
+ <p id="majorStatus" role="status"></p>
+ <div class="major-layout"><div id="majorMatches"></div><aside><h3>我的 Major 注单</h3><div id="majorMine"></div><details><summary>竞猜规则</summary><p>每注 1 万至 200 万本群游戏币。开赛前 15 分钟，系统按 Polymarket 双方市场概率在本群合计押 1000 万。若行情延迟，开赛前取得有效报价后补押，封盘即止。</p><p>按北京时间开赛封盘，以 PGL 公布的整场胜方结算。系统和玩家按相同规则分奖：押中者收回本金，并按下注份额分得输方奖池的 95%。整个奖池只有单边下注、比赛取消或更换对手时退还本金。</p></details></aside></div>
+</section>
+<section id="bettingView" hidden>
+ <header class="bet-banner"><div class="bet-heading"><h2>赛事竞猜</h2><p>使用本群游戏币参与，赛果公布后结算。</p></div>
+  <div id="betSummary" class="bet-summary"></div><button type="button" id="betReload" class="outline">刷新盘口</button></header>
+ <p id="betStatus" class="detail-note" role="status"></p>
+ <div class="bet-jumps" aria-label="竞猜页面导航"><button type="button" data-bet-jump="betMarkets">赛事盘口</button><button type="button" data-bet-jump="betMySection">我的竞猜</button><button type="button" data-bet-jump="betRankSection">本群盈亏榜</button></div>
+ <div class="bet-layout"><div id="betMarkets" tabindex="-1"></div><aside class="bet-sidebar">
+  <section id="betMySection" class="bet-panel" tabindex="-1"><h3>我的竞猜</h3><div id="betMine"></div></section>
+  <section id="betRankSection" class="bet-panel" tabindex="-1"><h3>本群盈亏榜</h3><div id="betRanking"></div></section>
+ </aside></div>
+ <details id="betRules" class="panel"><summary>竞猜规则</summary><p id="betRuleText"></p></details>
+</section>
+<section id="playersView" hidden><div class="section-heading"><div><span class="kicker">SCOUTING · 05</span><h2>选手库</h2><p>iamgri mod 4.1.1 数据库全部在队选手的属性雷达。只读，无需群链接；不在卡池的选手不能抽取或上阵。</p></div><label class="search-label"><span>搜索</span><input id="dbSearch" type="search" placeholder="选手名、真名或队伍，如 NiKo / FaZe" autocomplete="off" maxlength="40"></label></div><p class="detail-note" id="dbStatus"></p><div class="db-grid" id="dbResults"></div><div class="db-pager" id="dbPager"></div></section>
+<section id="codexView" hidden><div class="section-heading"><div><span class="kicker">CODEX · 图鉴</span><h2>卡牌图鉴</h2><p>卡池全部卡牌：选手卡等级按主位置评定，指挥主位展示指挥位星级，其余主位展示个人总评；教练卡按执教成绩分档。点卡片查看详情；无需群链接也能浏览。</p></div><label class="search-label"><span>搜索</span><input id="codexSearch" type="search" placeholder="选手名或队伍" autocomplete="off" maxlength="40"></label></div><div class="sug-panel" id="suggestPanel"></div><div class="codex-bar"><div class="codex-chips codex-kind" id="codexKind"></div><div class="codex-chips" id="codexTiers"></div><div class="codex-chips" id="codexPos"></div><label class="codex-check" id="codexOwnedWrap" hidden><input type="checkbox" id="codexOwned">只看本群已有</label><label class="codex-check"><input type="checkbox" id="codexStopped">显示已停抽</label></div><p class="detail-note" id="codexStatus"></p><div class="codex-grid" id="codexGrid"></div></section>
+<section id="rulesView" hidden><div class="section-heading"><div><span class="kicker">BRIEFING · 06</span><h2>玩法与指令</h2><p>了解七图对战、设置队伍打法，或查阅抽卡、转会和选手属性指令。</p></div></div><div class="rules-grid">
+<article>
+  <h2>七图智能托管</h2>
+  <p>在 3D 对局中开启托管，教练会参考职业比赛 Demo 里的打法，结合己方掌握的信息、比分和经济，逐回合决定怎么买枪、怎么攻防。</p>
+  <p>适用地图为 Mirage、Inferno、Dust2、Ancient、Anubis、Nuke 和 Overpass。想先试打法，可以在群里开一场训练赛，再开启托管。</p>
+  <button class="command copy-command" data-command="#训练赛" type="button">#训练赛 <span>复制</span></button>
+  <button class="command copy-command" data-command="#托管 开" type="button">#托管 开 <span>复制</span></button>
+</article>
+<article>
+  <h2>设置战术风格</h2>
+  <p>进入「我的 → 战队」，点「战术风格」。进攻和防守各有六种风格，可以分别设置。例如，T 方选「多路夹击」，CT 方选「保留道具」。</p>
+  <p>先选全队默认打法，再到「逐图设置」给特定地图换风格、选招牌战术。全装局托管会优先考虑这些选择，手动点名的战术优先执行。</p>
+  <p>保存后对新建比赛生效。群赛事在锁定参赛阵容时读取设置。</p>
+  <a class="command" id="rulesRecruitLink" data-draw-page="club" hidden>打开我的战队 →</a>
+</article>
+
+<article><span class="step">01 / DRAFT</span><h2>抽取与上阵</h2><p>选手按能力分 <span id="ruleTiers">S/A/B/C 四档</span>，爆率 <span id="ruleRates">0.6%/4%/33%/62.4%</span>；40 抽内必出 A 以上。S 硬保底首次 80 抽，每触发一次加 10 抽，最多 120 抽。提前抽到 S 重置本轮进度，传奇不重置 S 进度。<span id="ruleFree">免费抽北京时间每 2 小时发 2 张，最多存 16 张（每天最多 24 抽）；没有免费抽时可付费（5 万起逐次加价，每天 10 次），抽卡券另算、优先使用。</span>每个人的卡池独立，抽到的卡只归自己用。</p><p>用自己的卡上阵，对阵双方各自拥有同一名选手时，都可以派他上场，比赛数据分别统计。上阵需付日薪（<span id="ruleSalary">S 15万 / A 6万 / B 2万 / C 0.5万</span>），资金不足自动解约。重复卡可 #分解 换资金。</p><button class="command copy-command" data-command="#抽卡" type="button">#抽卡 <span>复制</span></button><button class="command copy-command" data-command="ZywOo:AWPer" type="button">ZywOo:AWPer <span>复制</span></button><button class="command copy-command" data-command="#梦之队 下阵 AWPer" type="button">#梦之队 下阵 AWPer <span>复制</span></button><button class="command copy-command" data-command="#卡池" type="button">#卡池 <span>复制</span></button><code>#分解 重复</code></article><article><span class="step">02 / TRANSFER</span><h2>报价与成交</h2><p>每人每群初始 1,000 万游戏资金。上阵选手的多余份数可以直接挂牌，只剩上阵那一份时需先下阵；挂牌预留库存，报价冻结资金。</p><p>挂牌时可选自动接受报价，第一笔达到挂牌价的有效报价会按报价金额立即成交。买家也可以低于挂牌价还价，最低到该卡档位底价，由卖家接受、拒绝或回价。成交无手续费，撤销挂牌或报价会释放预留资产。</p><button class="command copy-command" data-command="#挂牌 NiKo 200万 留言 突破位已培养" type="button">#挂牌 NiKo 200万 留言 突破位已培养 <span>复制</span></button><code>#出价 挂牌号 120万</code><code>#还价 挂牌号 金额</code><code>#回价 报价号 金额</code><code>#接受回价 回价号</code><code>#接受报价 报价号</code><code>#撤回报价 报价号</code><code>#取消挂牌 挂牌号</code><button class="command copy-command" data-command="#我的报价" type="button">#我的报价 <span>复制</span></button></article><article><span class="step">03 / SCOUT</span><h2>理解属性雷达</h2><p>v7 起雷达默认使用 iamgri mod 4.1.1 选手数据库的 20 项属性（1–20），聚合为七个维度：步枪枪法、狙击、反应与视野、战术与指挥、道具与配合、残局与心态、身体素质。权重沿用 mod 角色权重表（Growth.W），数值旁为 1422 名在队选手内的百分位；虚线为在队选手同角色平均。星级为 mod RoleStars 总评（0–5）。3D 比赛使用同一套属性。</p><p>#选手雷达 可查看卡池及 mod 数据库内全部在队选手（先查卡池）；重名时用“名字@队名”指定，FACEIT 自动生成的条目标注低可信度。也可在“选手库”栏目搜索。</p><p>原来的 BO3.gg 2026 实战百分位雷达（击杀、伤害、首杀、助攻、补枪、生存，按赛前 Valve 积分校正）保留为“HLTV/bo3 实战数据”视图，可在选手和阵容详情中切换。两者都不是官方能力评分。</p><button class="command copy-command" data-command="#选手雷达 NiKo" type="button">#选手雷达 NiKo <span>复制</span></button><button class="command copy-command" data-command="#选手雷达 niko@Millennium" type="button">#选手雷达 niko@Millennium <span>复制</span></button><button class="command copy-command" data-command="#选手雷达 NiKo 实战" type="button">#选手雷达 NiKo 实战 <span>复制</span></button></article></div></section>
+<footer><span>CS2 FANTASY CLUB</span><p>本群链接可查看成员资产，请仅在本群分享。交易须由经理本人操作：在 QQ 群发指令，或登录经理账号后在网页进行。</p><small id="dataDate">年度数据快照</small></footer>
+</div>
+<section id="drawSurface" class="draw-surface" hidden>
+
+  <section id="drawNotice" class="notice" hidden></section>
+
+  <section id="loginView" class="panel login" hidden>
+    <span class="kicker">GUEST · 访客模式</span>
+    <h1>登录经理账号</h1>
+    <p>登录经理账号后可以抽卡、调整阵容和管理仓库。</p>
+    <div class="login-actions"><button id="loginBtn" class="primary" type="button">登录经理</button></div>
+  </section>
+
+  <section id="drawView" hidden>
+    <div class="stats">
+      <div class="st-funds"><span>可用资金</span><strong id="sFunds">—</strong></div>
+      <div class="st-today"><span>免费抽</span><strong id="sToday">—</strong></div>
+      <div class="st-refill"><span>下一批免费</span><strong id="sRefill">—</strong></div>
+      <div class="st-next"><span>下一抽</span><strong id="sNext">—</strong></div>
+      <div class="st-voucher"><span>抽卡券</span><strong id="sVoucher">—</strong></div>
+    </div>
+
+
+
+    <div id="teamSwitch" class="team-switch" hidden>
+      <div class="seg" role="group" aria-label="选择阵容与仓库">
+        <button class="seg-btn on" type="button" data-squad="main" aria-pressed="true">主队</button>
+        <button class="seg-btn" type="button" data-squad="academy" aria-pressed="false">青训队</button>
+      </div>
+      <p class="muted" id="academyStatus" role="status" hidden></p>
+    </div>
+
+    <!-- ===== 招募 ===== -->
+    <div class="pane" data-pane="recruit">
+      <section class="stage">
+        <div class="pack" aria-hidden="true"><div class="pack-card c3"></div><div class="pack-card c2"></div><div class="pack-card c1"><span>CS2</span><b>选手卡包</b><i>S · A · B · C</i></div></div>
+        <div class="stage-body">
+          <span class="kicker">SCOUTING PACK · 选手招募</span>
+          <h1 class="stage-title">招募你的下一位<span>王牌</span></h1>
+          <div class="pity">
+            <div class="pity-row"><span>A+ 保底</span><div class="meter"><i id="mA"></i></div><b id="tA"></b></div>
+            <div class="pity-row"><span>S 保底</span><div class="meter s"><i id="mS"></i></div><b id="tS"></b></div>
+          </div>
+          <div class="actions">
+            <button id="draw1" class="primary" type="button">抽 1 次</button>
+            <button id="drawFree" class="secondary" type="button">抽完免费次数</button>
+            <button id="drawMax" class="secondary" type="button">抽到今日上限</button>
+          </div>
+          <p id="costLine" class="muted cost"></p>
+        </div>
+      </section>
+
+      <h2 id="resultTitle" class="reveal-title" hidden>本次结果</h2>
+      <div id="results" class="cards"></div>
+
+      <details class="panel slim rules-panel">
+        <summary>爆率与规则</summary>
+        <ul id="rules" class="rules"></ul>
+      </details>
+    </div>
+
+    <!-- ===== 阵容 ===== -->
+    <div class="pane" data-pane="lineup" hidden>
+      <div id="mainLineup">
+      <section class="panel lineup-panel">
+        <div class="row"><div><span class="kicker">STARTING FIVE</span><h2 class="inline">我的阵容</h2><p class="muted" id="lineupLine"></p></div></div>
+        <div id="lineup" class="lineup"></div>
+      </section>
+      <section class="panel coach-panel" id="coachPanel" hidden>
+        <div class="row"><div><span class="kicker">COACH · 教练席</span><h2 class="inline">我的教练</h2><p class="muted" id="coachLine"></p></div></div>
+        <div id="coachSeat"></div>
+      </section>
+      <section class="panel launch-panel" id="launchPanel">
+        <div class="row"><div><span class="kicker">MATCH · 发起对战</span><h2 class="inline">带这套阵容去比赛</h2><p class="muted" id="launchLine"></p></div></div>
+        <div class="launch-opts" id="acceptPrefRow" hidden>
+          <label class="launch-check"><input type="checkbox" id="acceptPref">自动接受本群排位赛和友谊赛（排位计 Elo）。同一经理累计赢你两场后，他的邀请改由你手动接受。</label>
+        </div>
+        <div id="launch"></div>
+      </section>
+      </div>
+      <div id="academyLineup" hidden></div>
+    </div>
+
+    <!-- ===== 仓库 ===== -->
+    <div class="pane" data-pane="vault" hidden>
+      <div id="mainVault">
+      <section class="panel vault-panel">
+        <div class="row vault-head">
+          <div><span class="kicker">COLLECTION</span><h2 class="inline">我的卡</h2><p class="muted" id="vaultLine"></p></div>
+          <button id="decomposeBtn" class="secondary" type="button" disabled>一键分解重复</button>
+        </div>
+        <div class="seg" id="vaultFilter" role="group" aria-label="按档位筛选"></div>
+        <div id="vault" class="vault"></div>
+      </section>
+      <section class="panel coach-vault" id="coachVaultPanel" hidden>
+        <div class="row"><div><span class="kicker">COACHES</span><h2 class="inline">教练卡</h2><p class="muted" id="coachVaultLine"></p></div></div>
+        <div id="coachVault" class="vault"></div>
+      </section>
+      <section class="panel tradeup" id="tradeupPanel" hidden>
+        <div class="row"><div><span class="kicker">TRADE-UP</span><h2 class="inline">汰换合同</h2><p class="muted" id="tuLine"><span class="tu-need">10</span> 张同档卡换 1 张高一档随机卡。选手和教练可混用，产出也是选手或教练。支持 C→B、B→A。</p></div></div>
+        <div id="tuActs" class="tu-acts"></div>
+        <p class="tu-result" id="tuResult" hidden></p>
+        <details class="dec-pick" id="tuPick"><summary>手选 <span class="tu-need">10</span> 张 <span class="muted" id="tuCount"></span></summary>
+          <p class="muted">挑 <span class="tu-need">10</span> 张同档卡，同一张卡可以选多份，也可以用最后一份。上阵和挂牌的份数保留。</p>
+          <div class="seg" id="tuTier" role="group" aria-label="汰换档位"></div>
+          <div id="tuList" class="dec-list"></div>
+          <div class="tu-bar"><span id="tuSel" class="muted"></span><button id="tuGo" class="primary small" type="button" disabled>签约</button></div>
+        </details>
+      </section>
+      <section class="panel spare">
+        <div class="row"><div><span class="kicker">SALVAGE</span><h2 class="inline">分解</h2><p class="muted" id="spareLine"></p></div></div>
+        <details class="dec-pick" id="decPick" open><summary>按选手分解 <span class="muted" id="decCount"></span></summary>
+          <p class="muted">自己挑要分解的卡和份数，单张卡也能分解；上阵和挂牌的那几份不会被分解。</p>
+          <div id="decList" class="dec-list"></div>
+        </details>
+      </section>
+      </div>
+      <div id="academyVault" hidden></div>
+    </div>
+
+    <!-- ===== 战队 ===== -->
+    <div class="pane" data-pane="club" hidden>
+      <button id="teamStyleBtn" class="secondary small" type="button" aria-haspopup="dialog" hidden>战术风格</button>
+      <section class="panel">
+        <div class="row"><div><h2 class="inline">青训队</h2><p class="muted">青训队名用于青训阵容、训练赛和之后的青训杯。</p></div><button type="button" class="secondary" id="academyOpen">进入青训队</button></div>
+        <form id="academyNameForm" hidden>
+          <div class="save-row">
+            <label class="field"><span>青训队名（2–16 字）</span><input id="academyName" type="text" maxlength="16" autocomplete="off" aria-describedby="academyNameHelp"></label>
+            <button class="primary small" type="submit">保存青训队名</button>
+          </div>
+          <p id="academyNameHelp" class="muted">留空时使用主队名加「青训队」。</p>
+        </form>
+        <p id="academyNameStatus" class="muted" role="status" hidden></p>
+      </section>
+      <p class="muted pane-wait" id="teamWait">战队资料加载中…</p>
+      <section class="panel team-panel" id="teamPanel" hidden>
+        <div class="row"><div><span class="kicker">CLUB IDENTITY</span><h2 class="inline">主队设置</h2><p class="muted">主队队名和队徽会显示在联赛看板、赛事和之后新开的比赛里。群里也可以发 #队名 新队名。</p></div></div>
+        <div class="team-editor">
+          <div class="team-preview"><div id="tePreview" class="te-preview"></div><strong id="teNameShow"></strong><small id="teHint" class="muted"></small></div>
+          <fieldset class="team-form" id="teFields" aria-label="编辑战队资料">
+            <label class="field"><span>主队队名（2–16 字，本群不能重名）</span><input id="teName" maxlength="16" placeholder="例如：沙二养老院" autocomplete="off"></label>
+            <div class="field"><span>外形</span><div id="teShapes" class="opt-row"></div></div>
+            <div class="field"><span>图案</span><div id="teIcons" class="opt-grid"></div></div>
+            <div class="field two"><div><span>主色</span><div id="teC1" class="swatches"></div></div><div><span>描边与图案色</span><div id="teC2" class="swatches"></div></div></div>
+            <label class="field"><span>缩写（最多 3 个字母或数字，可留空）</span><input id="teText" maxlength="3" autocomplete="off"></label>
+            <div class="field"><span>上传队徽（居中裁成 128×128）</span>
+              <div class="upload-row"><label class="secondary small upload-btn">从相册选择<input id="teFile" type="file" accept="image/*" aria-label="从相册选择队徽"></label><label class="secondary small upload-btn">从文件选择<input id="teBrowse" type="file" aria-label="从文件选择队徽"></label><button id="teClearLogo" class="secondary small" type="button" hidden>移除上传图片</button></div>
+              <small class="muted">支持 JPG、PNG、WebP、GIF 和 iPhone 的 HEIC 照片。选好后点“保存战队资料”。</small></div>
+            <div class="save-row"><button id="teSave" class="primary" type="button">保存战队资料</button><span id="teMsg" class="muted" role="status" aria-live="polite"></span></div>
+          </fieldset>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== 记录 ===== -->
+    <div class="pane" data-pane="log" hidden>
+      <section class="panel">
+        <span class="kicker">PULL LOG</span><h2 class="inline">最近 30 抽</h2>
+        <div id="history" class="history"></div>
+      </section>
+    </div>
+
+  </section>
+  <section class="pane" id="marketView" data-pane="market" hidden>
+    <div class="market-heading"><h1>转会市场</h1><button id="mineOrders" class="secondary small" type="button" aria-pressed="false" hidden>我的挂牌和出价</button></div>
+    <nav id="marketNav" hidden aria-label="转会市场分类">
+      <a href="?tab=market" data-section="listings" aria-current="page">挂牌</a>
+      <a href="?tab=market&amp;view=wants" data-section="wants">求购单</a>
+    </nav>
+    <p id="marketStatus" class="muted" role="status"></p>
+    <div id="altPanel" class="alt-panel" hidden></div>
+    <div id="marketContent" hidden>
+      <div data-market-section="listings">
+      <details class="order-tools" id="marketTools"><summary>挂牌与换卡</summary><div id="marketSell"></div><div id="swapMarket"></div></details>
+      <div id="sellerTools" class="seller-tools" hidden><button type="button" class="secondary small" id="batchList">批量挂牌</button><button type="button" class="secondary small" id="batchPrice">批量改价</button></div>
+      </div>
+      <details id="wantTools" class="order-tools" data-market-section="wants" hidden>
+        <summary>发布求购</summary>
+        <form id="wantForm" class="mkt-sell" hidden>
+          <p id="wantLimit" class="panel-sub"></p>
+          <div class="offer-input"><input name="player" aria-label="求购的选手或教练" placeholder="例如 NiKo 或 教练 zonic" list="wantNames" maxlength="40" required>
+            <input name="price" aria-label="求购出价" placeholder="出价，例如 120万" maxlength="24" required>
+            <button type="submit" class="primary">确认求购</button></div>
+          <datalist id="wantNames"></datalist>
+        </form>
+        <button type="button" class="outline" id="wantLogin" hidden>登录经理</button>
+      </details>
+      <div class="codex-bar mkt-bar" id="marketBar"></div>
+      <div data-market-section="listings">
+      <h2 class="history-title" id="listingsTitle">挂牌</h2><div id="market" class="market-grid"></div>
+      <h2 class="history-title">最近成交</h2><div id="trades"></div>
+      </div>
+      <section data-market-section="wants" hidden aria-labelledby="wantsTitle">
+        <h2 class="history-title" id="wantsTitle">求购单</h2><div id="wants" class="market-grid"></div>
+      </section>
+    </div>
+  </section>
+
+
+<dialog id="batchBox" class="modal" aria-labelledby="batchTitle"><div id="batchBody" class="modal-card"></div></dialog>
+<dialog id="confirmBox" class="modal" aria-labelledby="confirmTitle">
+  <form method="dialog" class="modal-card">
+    <span class="kicker" id="confirmKicker">CONFIRM</span>
+    <h2 id="confirmTitle">确认操作</h2>
+    <p id="confirmText"></p>
+    <div class="modal-acts"><button id="confirmNo" class="secondary" type="button">取消</button><button id="confirmYes" class="primary" type="button">确认</button></div>
+  </form>
+</dialog>
+<dialog id="sellBox" class="modal sell-modal" aria-label="选手卡">
+  <div class="modal-card"><div id="sellBody"></div><div class="modal-acts"><button id="sellClose" class="secondary" type="button">关闭</button></div></div>
+</dialog>
+<div id="drawToast" class="toast" role="status" aria-live="polite"></div>
+
+</section>
+</main>
+<dialog id="majorTicket" aria-labelledby="majorChoice"><form id="majorForm"><p id="majorPair"></p><h2 id="majorChoice"></h2><p id="majorPrice"></p><label for="majorAmount">下注金额（万游戏币）</label><input id="majorAmount" inputmode="decimal" autocomplete="off" placeholder="1 至 200" required><small id="majorFunds"></small><div id="majorError" role="alert"></div><div class="bet-actions"><button type="button" id="majorCancel" class="outline">取消</button><button type="submit" id="majorSubmit" class="command">确认下注</button></div></form></dialog>
+<dialog id="betTicket" aria-labelledby="betTicketTitle">
+ <form id="betForm"><h2 id="betTicketTitle">确认竞猜</h2><div class="bet-selection"><p id="betEventName"></p><strong id="betPickName"></strong><p id="betQuote"></p></div>
+ <label for="betStake">下注金额</label><div class="bet-input"><input id="betStake" type="text" inputmode="decimal" autocomplete="off" placeholder="输入金额" aria-describedby="betUnit betFunds betError" required><span id="betUnit">万游戏币</span></div>
+ <p id="betFunds" class="detail-note"></p><p id="betError" role="alert"></p>
+ <div class="bet-actions"><button type="button" id="betClose" class="outline">取消</button><button type="submit" id="betSubmit" class="command">确认下注</button></div></form>
+</dialog>
+<dialog id="detail"><div class="dialog-bar" aria-hidden="true"><span>DOSSIER</span><i></i></div><button class="close" id="closeDetail" aria-label="关闭详情" type="button">×</button><div id="detailContent"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>

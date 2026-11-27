@@ -1,0 +1,32 @@
+/* shared login chip + pairing dialog (web/login.js, 2026-11-19) */
+.csl-chip{display:inline-flex;align-items:center;gap:8px;flex-shrink:0;min-width:0;font:600 12px/1 var(--f-display,system-ui),system-ui,sans-serif}
+.csl-chip .csl-tag{padding:6px 9px;color:#8fa0b6;letter-spacing:.5px;border:1px solid rgba(143,160,182,.28)}
+.csl-chip button{cursor:pointer;font:inherit;border-radius:0}
+.csl-in{padding:8px 14px;color:#10151d;background:#ffb23a;border:0;font-weight:800;letter-spacing:.5px}
+.csl-in:hover{background:#ffc766}
+.csl-me{display:inline-flex;align-items:center;gap:8px;min-width:0;max-width:30vw;padding:4px 10px 4px 4px;color:#ffd27a;background:rgba(255,178,58,.08);border:1px solid rgba(255,178,58,.35)}
+.csl-me img{width:24px;height:24px;flex-shrink:0;border-radius:50%;background:#1f2c3e}
+.csl-me span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.csl-out{padding:7px 10px;color:#8fa0b6;background:transparent;border:1px solid rgba(143,160,182,.28)}
+.csl-out:hover{color:#eef3fa;border-color:#8fa0b6}
+.csl-dlg{width:min(440px,calc(100vw - 32px));padding:0;color:#eef3fa;background:#0f1620;border:1px solid rgba(255,178,58,.45);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.csl-dlg::backdrop{background:rgba(3,5,8,.72);backdrop-filter:blur(3px)}
+.csl-body{padding:22px 22px 18px}
+.csl-kick{font:700 10px/1 ui-monospace,monospace;letter-spacing:1.5px;color:#ffb23a}
+.csl-dlg h2{margin:8px 0 6px;font-size:22px}
+.csl-why{margin:0 0 12px;padding:8px 10px;font-size:13px;color:#ffd27a;background:rgba(255,178,58,.08);border-left:2px solid #ffb23a}
+.csl-dlg p{margin:0 0 12px;font-size:13px;line-height:1.6;color:#aebed2}
+.csl-code{display:block;width:100%;margin:6px 0 8px;padding:14px;cursor:pointer;font:800 22px/1 ui-monospace,monospace;letter-spacing:2px;color:#ffd27a;background:#05080c;border:1px dashed rgba(255,178,58,.6)}
+.csl-code:hover{border-style:solid}
+.csl-hint{font-size:12px!important;color:#8fa0b6!important}
+.csl-row{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+.csl-row button{cursor:pointer;padding:10px 16px;font:700 13px/1 system-ui,sans-serif;border-radius:0}
+.csl-go{color:#10151d;background:#ffb23a;border:0}
+.csl-go:disabled{opacity:.5;cursor:default}
+.csl-guest{color:#aebed2;background:transparent;border:1px solid rgba(143,160,182,.35)}
+.csl-toast{position:fixed;left:50%;bottom:28px;z-index:9999;transform:translateX(-50%);padding:10px 16px;font-size:13px;color:#eef3fa;background:#1f2c3e;border:1px solid rgba(255,178,58,.45);opacity:0;transition:opacity .2s;pointer-events:none}
+.csl-toast.show{opacity:1}
+@media (max-width:640px){.csl-me{max-width:38vw}.csl-chip .csl-tag{display:none}.csl-in{padding:8px 10px}}
+
+/* phone pass (2026-11-20): a bigger 退出 / 登录 tap target */
+@media (max-width:760px){.csl-out,.csl-in{min-height:34px}}

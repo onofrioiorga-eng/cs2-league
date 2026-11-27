@@ -1,0 +1,547 @@
+[
+  {
+    "id": "demo_mirage_split",
+    "name": "Ramp and Palace",
+    "map": "mirage",
+    "side": "T",
+    "teamSide": 0,
+    "buyTypes": [1],
+    "isCustom": true,
+    "menu": {
+      "no": 37,
+      "zh": "A 坡与宫殿同步",
+      "desc": "四名选手沿 A 坡方向展开，一名进入宫殿，等两路形成再启动 A 区进攻。",
+      "plan": "两路均有人到位后合流；一路全灭或等候超时则重新组织进攻。",
+      "buy": "FullBuy",
+      "buys": [
+        "FullBuy"
+      ],
+      "zero_buy": false,
+      "src": "demo"
+    },
+    "demoOpening": {
+      "kind": "split",
+      "seconds": [3, 6, 9, 12, 15],
+      "routes": [
+        {
+          "lane": "P",
+          "nodes": [971, 962, 903, 868, 816]
+        },
+        {
+          "lane": "R",
+          "nodes": [939, 905, 870, 870, 870]
+        },
+        {
+          "lane": "R",
+          "nodes": [941, 905, 854, 854, 854]
+        },
+        {
+          "lane": "R",
+          "nodes": [943, 841, 784, 733, 757]
+        },
+        {
+          "lane": "R",
+          "nodes": [944, 913, 905, 905, 905]
+        }
+      ]
+    },
+    "source": {
+      "file": "iem_cologne_major_2026/2394998-g2-vs-spirit-iem-cologne-major/g2-vs-spirit-m3-mirage-p2.dem",
+      "round": 33,
+      "training_candidates": 12,
+      "holdout_candidates": 2
+    }
+  },
+  {
+    "id": "demo_mirage_mid",
+    "name": "Three Mid Default",
+    "map": "mirage",
+    "side": "T",
+    "teamSide": 0,
+    "buyTypes": [1],
+    "isCustom": true,
+    "menu": {
+      "no": 38,
+      "zh": "三人控中",
+      "desc": "三人展开到中路，一人靠宫殿，另一人保留侧路空间。",
+      "plan": "集结后，A 区有敌情或宫殿队员阵亡则转 B。中路有人受创且近期无人报告 B 区敌情时也转 B，其余情况经中路打 A。",
+      "buy": "FullBuy",
+      "buys": [
+        "FullBuy"
+      ],
+      "zero_buy": false,
+      "src": "demo"
+    },
+    "demoOpening": {
+      "kind": "mid",
+      "seconds": [3, 6, 9, 12, 15],
+      "routes": [
+        {
+          "lane": "M",
+          "nodes": [874, 771, 721, 723, 721]
+        },
+        {
+          "lane": "M",
+          "nodes": [893, 778, 610, 427, 2]
+        },
+        {
+          "lane": "M",
+          "nodes": [956, 812, 673, 546, 383]
+        },
+        {
+          "lane": "P",
+          "nodes": [971, 987, 884, 834, 834]
+        },
+        {
+          "lane": "X",
+          "nodes": [929, 825, 773, 773, 773]
+        }
+      ]
+    },
+    "source": {
+      "file": "iem_cologne_major_2026/2394995-natus-vincere-vs-g2-iem-cologne-major/natus-vincere-vs-g2-m3-mirage-p1.dem",
+      "round": 4,
+      "training_candidates": 21,
+      "holdout_candidates": 4
+    }
+  },
+  {
+    "id": "demo_mirage_anchors",
+    "name": "Two-Site Hold",
+    "map": "mirage",
+    "side": "CT",
+    "teamSide": 1,
+    "buyTypes": [1],
+    "isCustom": true,
+    "menu": {
+      "no": 37,
+      "zh": "双点留守",
+      "desc": "A、B 各两人展开，中路一人机动。",
+      "plan": "收到包点附近的目击后，中路队员可支援一次；前 20 秒另一侧继续执行自己的站位。",
+      "buy": "FullBuy",
+      "buys": [
+        "FullBuy"
+      ],
+      "zero_buy": false,
+      "src": "demo"
+    },
+    "demoOpening": {
+      "kind": "anchors",
+      "seconds": [3, 6, 9, 12, 15],
+      "routes": [
+        {
+          "lane": "A",
+          "nodes": [315, 525, 640, 695, 644]
+        },
+        {
+          "lane": "A",
+          "nodes": [344, 527, 595, 599, 599]
+        },
+        {
+          "lane": "B",
+          "nodes": [185, 120, 76, 82, 82]
+        },
+        {
+          "lane": "B",
+          "nodes": [221, 136, 75, 129, 260]
+        },
+        {
+          "lane": "M",
+          "nodes": [182, 280, 325, 323, 325]
+        }
+      ]
+    },
+    "source": {
+      "file": "iem_cologne_major_2026/2394864-nrg-vs-big-iem-cologne-major-2026-stage-1/nrg-vs-big-m3-mirage.dem",
+      "round": 9,
+      "training_candidates": 21,
+      "holdout_candidates": 4
+    }
+  },
+  {
+    "id": "demo_mirage_b_group",
+    "name": "Five B Approach",
+    "map": "mirage",
+    "side": "T",
+    "teamSide": 0,
+    "buyTypes": [1],
+    "isCustom": true,
+    "menu": {
+      "no": 39,
+      "zh": "B 路五人集结",
+      "desc": "五人经后巷与房屋向 B 侧集结。",
+      "plan": "至少三人到位后进 B，人手不足或集结超时则重组。",
+      "buy": "FullBuy",
+      "buys": [
+        "FullBuy"
+      ],
+      "zero_buy": false,
+      "src": "demo"
+    },
+    "demoOpening": {
+      "kind": "b_group",
+      "seconds": [3, 6, 9, 12, 15],
+      "routes": [
+        {
+          "lane": "B",
+          "nodes": [863, 709, 548, 361, 466]
+        },
+        {
+          "lane": "B",
+          "nodes": [892, 778, 589, 466, 523]
+        },
+        {
+          "lane": "B",
+          "nodes": [908, 814, 636, 523, 548]
+        },
+        {
+          "lane": "B",
+          "nodes": [933, 796, 768, 797, 813]
+        },
+        {
+          "lane": "B",
+          "nodes": [956, 828, 673, 634, 634]
+        }
+      ]
+    },
+    "source": {
+      "file": "iem_cologne_major_2026/2394891-monte-vs-betboom-iem-cologne-major-2026-stage-2/monte-vs-betboom-m2-mirage.dem",
+      "round": 4,
+      "training_candidates": 5,
+      "training_matches": 5,
+      "holdout_candidates": 1,
+      "holdout_matches": 1
+    }
+  },
+  {
+    "id": "demo_mirage_b_split",
+    "name": "Three B Two Mid",
+    "map": "mirage",
+    "side": "T",
+    "teamSide": 0,
+    "buyTypes": [1],
+    "isCustom": true,
+    "menu": {
+      "no": 40,
+      "zh": "三 B 两中夹 B",
+      "desc": "三人走 B 侧、两人走中路。",
+      "plan": "15 秒后 B 路向公寓集结，中路靠近短道。中路遇敌而 B 路还未报告接触，可短等 4 秒。接应断裂或久未集结时按备选指令重组。",
+      "buy": "FullBuy",
+      "buys": [
+        "FullBuy"
+      ],
+      "zero_buy": false,
+      "src": "demo"
+    },
+    "demoOpening": {
+      "kind": "b_split",
+      "approachNodes": [262, 151, 274, 578, 545],
+      "seconds": [3, 6, 9, 12, 15],
+      "routes": [
+        {
+          "lane": "B",
+          "nodes": [932, 813, 658, 466, 340]
+        },
+        {
+          "lane": "B",
+          "nodes": [932, 814, 636, 401, 262]
+        },
+        {
+          "lane": "B",
+          "nodes": [1003, 1003, 864, 709, 548]
+        },
+        {
+          "lane": "M",
+          "nodes": [862, 771, 707, 657, 540]
+        },
+        {
+          "lane": "M",
+          "nodes": [908, 773, 708, 630, 653]
+        }
+      ]
+    },
+    "source": {
+      "file": "iem_cologne_major_2026/2394998-g2-vs-spirit-iem-cologne-major/g2-vs-spirit-m3-mirage-p2.dem",
+      "round": 47,
+      "training_candidates": 5,
+      "training_matches": 5,
+      "holdout_candidates": 5,
+      "holdout_matches": 5
+    }
+  },
+  {
+    "id": "demo_mirage_four_mid",
+    "name": "Four Mid with Palace",
+    "map": "mirage",
+    "side": "T",
+    "teamSide": 0,
+    "buyTypes": [1],
+    "isCustom": true,
+    "menu": {
+      "no": 41,
+      "zh": "四中一宫殿",
+      "desc": "三人经中路上方、一人走下水道，宫殿留一人。",
+      "plan": "中路与宫殿到位后，经中路夹 A；近期 A 区目击或宫殿队员阵亡时转 B。",
+      "buy": "FullBuy",
+      "buys": [
+        "FullBuy"
+      ],
+      "zero_buy": false,
+      "src": "demo"
+    },
+    "demoOpening": {
+      "kind": "four_mid",
+      "seconds": [3, 6, 9, 12, 15],
+      "routes": [
+        {
+          "lane": "A",
+          "nodes": [971, 987, 885, 869, 783]
+        },
+        {
+          "lane": "M",
+          "nodes": [863, 709, 586, 428, 400]
+        },
+        {
+          "lane": "M",
+          "nodes": [892, 773, 741, 767, 767]
+        },
+        {
+          "lane": "M",
+          "nodes": [908, 774, 722, 722, 722]
+        },
+        {
+          "lane": "M",
+          "nodes": [933, 812, 775, 769, 769]
+        }
+      ]
+    },
+    "source": {
+      "file": "cac2026/2394211-nrg-vs-mouz/nrg-vs-mouz-m3-mirage.dem",
+      "round": 7,
+      "training_candidates": 16,
+      "training_matches": 13,
+      "holdout_candidates": 3,
+      "holdout_matches": 2
+    }
+  },
+  {
+    "id": "demo_mirage_spread",
+    "name": "Two Mid Map Control",
+    "map": "mirage",
+    "side": "T",
+    "teamSide": 0,
+    "buyTypes": [1],
+    "isCustom": true,
+    "menu": {
+      "no": 42,
+      "zh": "双中分控两翼",
+      "desc": "两人分别走中路上方和下水道，宫殿与 B 后巷各留一人，一人在侧巷。",
+      "plan": "两翼展开后，优先走近期没有敌情的一侧；缺少目击时按侧翼存活和到位情况选点。",
+      "buy": "FullBuy",
+      "buys": [
+        "FullBuy"
+      ],
+      "zero_buy": false,
+      "src": "demo"
+    },
+    "demoOpening": {
+      "kind": "spread",
+      "seconds": [3, 6, 9, 12, 15],
+      "routes": [
+        {
+          "lane": "A",
+          "nodes": [968, 959, 903, 902, 901]
+        },
+        {
+          "lane": "B",
+          "nodes": [933, 814, 612, 466, 523]
+        },
+        {
+          "lane": "M",
+          "nodes": [892, 773, 720, 738, 788]
+        },
+        {
+          "lane": "M",
+          "nodes": [933, 813, 658, 547, 495]
+        },
+        {
+          "lane": "S",
+          "nodes": [1003, 873, 775, 775, 775]
+        }
+      ]
+    },
+    "source": {
+      "file": "iem_cologne_major_2026/2394773-b8-vs-tyloo-iem-cologne-major-2026-stage-1/b8-vs-tyloo-mirage-p2.dem",
+      "round": 6,
+      "training_candidates": 40,
+      "training_matches": 27,
+      "holdout_candidates": 6,
+      "holdout_matches": 4
+    }
+  },
+  {
+    "id": "demo_mirage_a_heavy",
+    "name": "Three A Hold",
+    "map": "mirage",
+    "side": "CT",
+    "teamSide": 1,
+    "buyTypes": [1],
+    "isCustom": true,
+    "menu": {
+      "no": 38,
+      "zh": "三 A 单 B",
+      "desc": "A 区三人，B 区一人，另有一名中路机动。",
+      "plan": "近期包点目击可触发中路支援，两侧守点队员继续原任务。",
+      "buy": "FullBuy",
+      "buys": [
+        "FullBuy"
+      ],
+      "zero_buy": false,
+      "src": "demo"
+    },
+    "demoOpening": {
+      "kind": "a_heavy",
+      "seconds": [3, 6, 9, 12, 15],
+      "routes": [
+        {
+          "lane": "A",
+          "nodes": [221, 323, 303, 298, 390]
+        },
+        {
+          "lane": "A",
+          "nodes": [292, 499, 641, 647, 698]
+        },
+        {
+          "lane": "A",
+          "nodes": [315, 436, 536, 534, 533]
+        },
+        {
+          "lane": "B",
+          "nodes": [182, 190, 88, 93, 93]
+        },
+        {
+          "lane": "M",
+          "nodes": [183, 157, 160, 356, 353]
+        }
+      ]
+    },
+    "source": {
+      "file": "cac2026/2394211-nrg-vs-mouz/nrg-vs-mouz-m3-mirage.dem",
+      "round": 7,
+      "training_candidates": 52,
+      "training_matches": 26,
+      "holdout_candidates": 16,
+      "holdout_matches": 8
+    }
+  },
+  {
+    "id": "demo_mirage_mid_screen",
+    "name": "Three Mid Screen",
+    "map": "mirage",
+    "side": "CT",
+    "teamSide": 1,
+    "buyTypes": [1],
+    "isCustom": true,
+    "menu": {
+      "no": 39,
+      "zh": "三中双单点",
+      "desc": "窗口、短道和中路各一人，两个包点各留一人。",
+      "plan": "收到包点目击，最多派一名空闲中路队员支援，优先选距离目标较近的人。",
+      "buy": "FullBuy",
+      "buys": [
+        "FullBuy"
+      ],
+      "zero_buy": false,
+      "src": "demo"
+    },
+    "demoOpening": {
+      "kind": "mid_screen",
+      "seconds": [3, 6, 9, 12, 15],
+      "routes": [
+        {
+          "lane": "A",
+          "nodes": [292, 471, 569, 569, 497]
+        },
+        {
+          "lane": "B",
+          "nodes": [184, 120, 75, 80, 82]
+        },
+        {
+          "lane": "M",
+          "nodes": [182, 301, 325, 302, 300]
+        },
+        {
+          "lane": "M",
+          "nodes": [183, 136, 196, 356, 421]
+        },
+        {
+          "lane": "M",
+          "nodes": [344, 438, 446, 448, 370]
+        }
+      ]
+    },
+    "source": {
+      "file": "cac2026/2394211-nrg-vs-mouz/nrg-vs-mouz-m3-mirage.dem",
+      "round": 9,
+      "training_candidates": 44,
+      "training_matches": 25,
+      "holdout_candidates": 10,
+      "holdout_matches": 6
+    }
+  },
+  {
+    "id": "demo_mirage_site_hold",
+    "name": "Three A Two B Hold",
+    "map": "mirage",
+    "side": "CT",
+    "teamSide": 1,
+    "buyTypes": [1],
+    "isCustom": true,
+    "menu": {
+      "no": 40,
+      "zh": "三 A 两 B 固守",
+      "desc": "三人守 A 侧，两人守 B 侧，中路不设专职队员。",
+      "plan": "开局维持两侧分工至第 20 秒，遇到 C4 事件优先处理目标。",
+      "buy": "FullBuy",
+      "buys": [
+        "FullBuy"
+      ],
+      "zero_buy": false,
+      "src": "demo"
+    },
+    "demoOpening": {
+      "kind": "site_hold",
+      "seconds": [3, 6, 9, 12, 15],
+      "routes": [
+        {
+          "lane": "A",
+          "nodes": [222, 323, 303, 299, 444]
+        },
+        {
+          "lane": "A",
+          "nodes": [315, 526, 616, 645, 645]
+        },
+        {
+          "lane": "A",
+          "nodes": [345, 569, 676, 674, 675]
+        },
+        {
+          "lane": "B",
+          "nodes": [182, 156, 88, 97, 113]
+        },
+        {
+          "lane": "B",
+          "nodes": [183, 136, 89, 96, 94]
+        }
+      ]
+    },
+    "source": {
+      "file": "iem_cologne_major_2026/2394998-g2-vs-spirit-iem-cologne-major/g2-vs-spirit-m3-mirage-p2.dem",
+      "round": 36,
+      "training_candidates": 9,
+      "training_matches": 6,
+      "holdout_candidates": 3,
+      "holdout_matches": 2
+    }
+  }
+]

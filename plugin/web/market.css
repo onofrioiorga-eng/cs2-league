@@ -1,0 +1,126 @@
+/* The market shares the recruitment centre's colour palette and button styles. */
+#marketView {--cyan2:#a5e7ff;--ink:var(--text)}
+#marketView .market-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:20px 0}
+#marketView h1{margin:0;font-size:clamp(22px,3vw,30px)}
+#marketNav{display:inline-flex;gap:4px;margin:0 0 14px;padding:3px;border:1px solid var(--edge);background:var(--panel)}
+#marketNav a{min-width:76px;padding:10px 16px;text-align:center;color:var(--ink2);text-decoration:none;font-weight:700}
+#marketNav a[aria-current="page"]{color:#201604;background:var(--amber)}
+#marketNav a:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}
+#marketStatus:empty{display:none}
+#mineOrders[aria-pressed=true]{color:var(--amber);border-color:var(--amber)}
+#marketView .listing{min-width:0;padding:15px;border:1px solid var(--edge);background:var(--panel)}
+#marketView a.listing-top{text-decoration:none;color:var(--text)}
+#marketView .listing-top>div{min-width:0;overflow-wrap:anywhere}
+#marketView .empty,#marketView .detail-note,#marketView .panel-sub{color:var(--muted);font-size:13px}
+#marketView .market-grid>.empty{grid-column:1/-1;padding:16px 0}
+#marketView .outline,#marketView .quiet{padding:8px 12px;border:1px solid var(--edge2);color:var(--ink2);background:var(--panel2)}
+#marketView .offer-input input{color:var(--text);min-width:0}
+#marketView .trade,#marketView .offer-row{overflow-wrap:anywhere}
+#marketView .order-tools{margin:0 0 12px;border:1px solid var(--edge);background:var(--panel)}
+#marketView .order-tools>summary{padding:12px 15px;font-weight:700;cursor:pointer}
+#marketView .order-tools[open]>summary{border-bottom:1px solid var(--edge)}
+#marketView #swapMarket .offer-input label{min-width:0;flex:1 1 170px}
+#marketView #swapMarket select{width:100%;max-width:100%;flex-basis:auto}
+#marketView .mkt-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+#marketView .market-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#marketView .listing{padding:18px}
+#marketView .listing-top{display:flex;gap:16px;align-items:center;cursor:pointer}
+#marketView .portrait{width:76px;height:94px;flex-shrink:0;object-fit:contain;object-position:bottom;background:radial-gradient(circle at 50% 30%,#2b3b4f,#0d141c 75%);border-bottom:2px solid var(--amber);clip-path:var(--cut-s)}
+#marketView .listing small{font-size:11px;color:var(--muted)}
+#marketView .listing-top small:first-child{font:700 10px/1 var(--f-mono);color:var(--amber);letter-spacing:1px}
+#marketView .listing h3{margin:6px 0 4px;font-size:26px;font-weight:800;letter-spacing:.5px}
+#marketView .listing .seller{margin:14px 0 10px;font-size:12px}
+#marketView .listing-price{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:rgba(5,8,12,.6);border-left:2px solid var(--amber)}
+#marketView .listing-price strong{font:700 22px/1 var(--f-display);color:var(--amber2)}
+#marketView .offers{display:grid;gap:6px;margin:14px 0;max-height:220px;overflow-y:auto;font-size:12px;color:var(--muted)}
+#marketView .offer-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 8px;background:rgba(255,255,255,.025)}
+#marketView .offer-row>span{overflow-wrap:anywhere;color:var(--ink2)}
+#marketView .offer-row button{flex-shrink:0;white-space:nowrap;padding:0;font-size:11px;color:var(--cyan)}
+#marketView .offer-input{display:flex;gap:8px}
+#marketView .offer-input input{width:100%;padding:10px 12px;font-size:12px;background:rgba(5,8,12,.7);border:1px solid var(--edge2)}
+#marketView .offer-input input:focus{border-color:var(--amber)}
+#marketView .offer-input button{flex-shrink:0;white-space:nowrap}
+#marketView .listing>.offer-input{flex-wrap:wrap}
+#marketView .listing>.offer-input>input{flex:1 1 10rem;width:auto}
+#marketView .mkt-sell{margin:0 0 18px;padding:16px 18px}
+#marketView .mkt-sell .panel-sub{display:block;margin:2px 0 12px}
+#marketView .mkt-sell .offer-input{flex-wrap:wrap}
+#marketView .offer-input select{flex:1 1 220px;min-width:0;padding:10px 12px;font-size:12px;color:inherit;background:rgba(5,8,12,.7);border:1px solid var(--edge2)}
+#marketView .mkt-sell .offer-input input{flex:1 1 140px;width:auto}
+#marketView .listing-note-field{display:grid;gap:4px;flex:1 1 100%;min-width:0;font-size:12px;color:var(--ink2)}
+#marketView .listing-note-field input{min-width:0}
+#marketView .seller-note{margin:4px 0 8px;padding-left:8px;border-left:2px solid var(--amber);font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+#marketView .listing.mine{box-shadow:inset 0 0 0 1px rgba(255,178,58,.45)}
+#marketView .offer-row.own{background:rgba(69,212,159,.07)}
+#marketView .offer-row button.mkt-accept{color:var(--amber2);font-weight:700}
+#marketView .heading-actions{display:flex;gap:8px;flex-wrap:wrap;flex-shrink:0}
+#marketView .mkt-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 18px}
+#marketView .mkt-panels .mkt-sell{margin:0}
+#marketView .mkt-want{box-shadow:inset 0 2px 0 var(--cyan)}
+#marketView .mkt-hint{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 0;font-size:12px;color:var(--cyan2)}
+#marketView .mkt-hint:empty{display:none}
+#marketView .listing.want .listing-price{border-left-color:var(--cyan)}
+#marketView .listing.want .listing-price strong{color:var(--cyan2)}
+#marketView .listing.want .listing-top small:first-child{color:var(--cyan)}
+#marketView .listing.want.mine{box-shadow:inset 0 0 0 1px rgba(65,209,255,.45)}
+#marketView .want-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#marketView .want-actions .detail-note{margin:0}
+#marketView .want-sell{color:var(--cyan2);font-weight:700}
+#marketView #wants>.empty{grid-column:1/-1}
+#marketView .mkt-bar{margin:4px 0 0;padding:12px 14px;background:rgba(5,8,12,.45);border:1px solid var(--edge)}
+#marketView .mkt-q,#marketView .mkt-sort{padding:8px 12px;font-size:12px;color:inherit;background:rgba(5,8,12,.75);border:1px solid var(--edge2)}
+#marketView .mkt-q{flex:1 1 180px;min-width:0;max-width:260px}
+#marketView .mkt-q:focus,#marketView .mkt-sort:focus{border-color:var(--amber);outline:0}
+#marketView .empty .outline{margin-left:12px}
+#marketView .history-title{margin:38px 0 14px;font-size:20px}
+#marketView .history-title:before{content:"// ";color:var(--amber)}
+#marketView #trades{border-top:1px solid var(--edge)}
+#marketView .trade{display:grid;grid-template-columns:minmax(90px,1fr) minmax(0,2fr) auto auto;gap:16px;align-items:center;padding:12px 14px;font-size:12px;color:var(--muted);border-bottom:1px solid var(--edge);transition:background .15s}
+#marketView .trade:hover{background:rgba(255,178,58,.04)}
+#marketView .trade strong{color:var(--ink);font-weight:700;font-size:13px}
+#marketView .trade em{font:700 15px/1 var(--f-display);font-style:normal;color:var(--amber2);white-space:nowrap}
+#marketView .codex-chips{display:flex;flex-wrap:wrap;gap:6px}
+#marketView .codex-chips button{padding:7px 12px;font:700 11px/1 var(--f-display);letter-spacing:.6px;color:var(--ink2);background:rgba(6,9,13,.75);border:1px solid var(--edge2);clip-path:var(--cut-s);cursor:pointer}
+#marketView .codex-chips button:hover{border-color:var(--amber)}
+#marketView .codex-chips button.selected{color:#1a1204;background:var(--amber);border-color:var(--amber)}
+#marketView .codex-chips button[data-t="L"]{color:#f7e7a1}
+#marketView .codex-chips button[data-t="L"].selected{color:#3b2604;background:linear-gradient(180deg,#fff1b8,#c9962f);border-color:#8a5a12}
+#marketView .codex-check{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--ink2);cursor:pointer}
+#marketView .codex-check[hidden]{display:none}
+#marketView .alt-panel{margin-bottom:16px}
+#marketView .alt-ring{margin:10px 0;padding:10px 12px;border:1px solid var(--edge);border-left:3px solid #e0a458;background:rgba(224,164,88,.05)}
+#marketView .alt-ring h4{margin:0 0 6px;font-size:13.5px}
+#marketView .alt-who{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:4px 0;font-size:12.5px}
+#marketView .alt-who .main{color:#e6c47a;font-weight:700}
+#marketView .alt-who .frozen{color:#ff8a7a;font-weight:700}
+#marketView .alt-who button,#marketView .alt-find button{padding:3px 9px;font-size:11.5px}
+#marketView .alt-find{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:3px 0;font-size:12px;color:var(--muted)}
+#marketView .alt-find.cleared{opacity:.55}
+#marketView .alt-frozen-note{margin:0 0 14px;padding:10px 12px;border:1px solid rgba(255,138,122,.5);background:rgba(255,138,122,.08);font-size:13px}
+#marketView .market-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#marketView .mkt-panels{margin-bottom:0}
+#marketView .offer-input label{min-width:0}
+#marketView .mkt-q{width:100%}
+@media(max-width:700px){
+ #marketView .listing>.offer-input>input{flex-basis:100%;min-height:44px;font-size:16px}
+ #marketView .market-grid,#marketView .mkt-panels{grid-template-columns:minmax(0,1fr)}
+ #marketView .mkt-sort,#marketView .mkt-bar button{min-height:36px}
+ #marketView .trade{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
+ #marketView .trade span:nth-of-type(2){grid-column:1}
+}
+
+.seller-tools,.batch-controls,.batch-foot{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0}
+.seller-tools[hidden],.batch-row[hidden]{display:none}
+#batchBox{width:min(680px,96vw);max-height:90dvh;padding:0}
+#batchBody{display:flex;flex-direction:column;max-height:85dvh;box-sizing:border-box;width:100%;min-width:0}
+#batchBody input:not([type=checkbox]),#batchBody select{min-width:0;max-width:100%;box-sizing:border-box}
+.batch-rows{min-height:0;overflow:auto;border-block:1px solid var(--edge)}
+.batch-row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--edge)}
+.batch-row>label:first-child{display:flex;align-items:center;gap:6px;min-width:0;flex:1}
+.batch-row strong,.batch-row small{display:block;overflow-wrap:anywhere}
+.batch-row small{font-size:11px;color:var(--muted)}
+.batch-qty{font-size:11px}.batch-qty input{width:52px}
+.batch-row>input{width:94px}.batch-controls>input{width:135px}
+.batch-foot{justify-content:flex-end}.batch-foot span{margin-right:auto}
+.batch-status{margin:4px 0;color:var(--amber)}
+@media(max-width:540px){.batch-controls{margin:4px 0}.batch-qty input{width:42px}.batch-row>input{width:78px}}

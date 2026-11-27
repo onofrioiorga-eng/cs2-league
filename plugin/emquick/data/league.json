@@ -1,0 +1,7 @@
+{
+ "orig": 132.43038741161618,
+ "mod": 109.48296526699029,
+ "n_orig": 132,
+ "n_mod": 206,
+ "note": "mean CalculateTeamPower() over teams with 5 starters (orig: default.emdb, mod: iamgri emdb)"
+}
