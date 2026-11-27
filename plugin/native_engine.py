@@ -1,4 +1,4 @@
-"""AstrBot adapter for the original Esports Manager process on this host."""
+"""AstrBot adapter for the native engine process on this host."""
 import copy
 import json
 import secrets
@@ -99,7 +99,7 @@ def update(s,job):
         s['native_result']=result;s['series']=result['score'];s['map_index']=len(result['maps'])-1
 
 def public(s,out,detail):
-    out['native']={'engine':'Esports Manager 2026 1.1.6','headless':True,'stage':s.get('native_stage'),
+    out['native']={'engine':'native 1.1.6','headless':True,'stage':s.get('native_stage'),
         'job':s.get('native_job'),'error':s.get('native_error'),'pace':s.get('native_pace','standard')}
     out['coach_status']=['original','original']
     out['completed']=[]

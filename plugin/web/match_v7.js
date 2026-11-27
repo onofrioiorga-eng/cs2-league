@@ -1,5 +1,5 @@
 'use strict';
-/* v7 3D replay (engine emsim-1.0): original Esports Manager 2026 node layout + 0.25 s position frames.
+/* v7 3D replay (engine emsim-1.0): node layout + 0.25 s position frames.
    v8 presentation: radar-style map (floor by height band), CS-style kill feed (top-left of the map), round HUD
    (alive count / round clock / C4 timer), team tactic cards + comms feed (calls) and a separate event feed. */
 const CSMatchV7 = (() => {

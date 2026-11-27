@@ -1,5 +1,5 @@
 {
- "source": "iamgri mod 4.1.1 (Esports Manager 2026) - BepInEx/emskin/database/iamgri mod.emdb, matched to the card pool by card_mapping.csv (spec/iamgri_db.md)",
+ "source": "iamgri mod 4.1.1 - BepInEx/emskin/database/iamgri mod.emdb, matched to the card pool by card_mapping.csv (spec/iamgri_db.md)",
  "source_short": "iamgri mod 4.1.1 选手数据库",
  "notes": "Integer 1-20 attributes as stored in the mod database (Perception->Eyesight, Health->Immunity). Rosters as of 2026-10; the plugin keeps players.json teams. Jorko is a community entry (low confidence). 2026-11-17: pool extended to 600 cards with the strongest in-team players of mod-players-db.json (rows with pool=ext600, build_pool600.py).",
  "attributes": [
