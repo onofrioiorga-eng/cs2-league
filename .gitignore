@@ -11,6 +11,7 @@
 !/major/
 !/reads/
 !/config/
+!/LICENSE
 
 # Never, anywhere:
 **/__pycache__/

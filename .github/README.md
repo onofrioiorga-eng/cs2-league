@@ -19,7 +19,7 @@
 
 | 文件 | 做法 |
 |---|---|
-| `plugin/native_connection.json` | 复制 `plugin/native_connection.example.json`，填入本机原生引擎服务的地址和令牌。不使用原生引擎可以不建 |
+| `plugin/native_connection.json` | 一般不需要。只有要查看用旧的外部对战服务打的历史比赛时才用：复制 `plugin/native_connection.example.json`，填入该服务的地址和令牌。新比赛都用内置的模拟引擎，不读这个文件 |
 | `config/league-core-sync-groups` | 复制同名 `.example`，每行一个 QQ 群号：这些群即使还没开联赛也会同步成员。放到状态目录下，文件名保持 `league-core-sync-groups`；也可以改用环境变量 `LEAGUE_CORE_SYNC_GROUPS="群号,群号"` |
 | `config/admins.json` | 复制 `config/admins.example.json`，`admins_id` 填管理员 QQ 号。挂载给 league-core 并用环境变量 `LEAGUE_CORE_CMD_CONFIG` 指向它 |
 | `plugin/main.py` | 搜索 `100000001`、`100000002`，换成自己的主群和测试群群号 |
@@ -88,3 +88,7 @@ league-core major --db STATE/dream_team.db --state STATE --plugin-root PLUGINS \
 | `maintenance-drain` | 存在时不再开新比赛，进行中的照常打完 |
 
 league-core 没启动时，AstrBot 里的插件会自己推进比赛和杯赛，所以可以先只跑 AstrBot。
+
+## 许可
+
+本仓库的代码以 MIT 许可发布，见 `LICENSE`。`plugin/` 里的字体和第三方库各自带有许可文件，按其各自的许可使用。
