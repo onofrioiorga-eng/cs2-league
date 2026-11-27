@@ -89,6 +89,10 @@ league-core major --db STATE/dream_team.db --state STATE --plugin-root PLUGINS \
 
 league-core 没启动时，AstrBot 里的插件会自己推进比赛和杯赛，所以可以先只跑 AstrBot。
 
+## 致谢
+
+本项目的代码主要在 AI 编程助手的协助下完成：插件和引擎的大部分由 [OpenAI Codex](https://github.com/codex) 编写，league-core 及迁移工作由 Claude 完成。
+
 ## 许可
 
 本仓库的代码以 MIT 许可发布，见 `LICENSE`。`plugin/` 里的字体和第三方库各自带有许可文件，按其各自的许可使用。
