@@ -1,13 +1,10 @@
 """Persistent BO3 state machine; every transition and settlement is transactional.
 
 Engine dispatch (state['engine'] is fixed when a match is created and never changes):
-  3.x                 match_engine_v3           legacy, rounds
-  4.0.0               match_engine_v4           legacy, rounds
-  4.1.0               match_engine (v4.1)       legacy, rounds
-  5.0.0               manager_engine            legacy, rounds
-  em2026-1.1.6        native_engine             legacy, original game on CJC (polling only, no new matches)
   emsim-1.0           emsim_adapter             v7 3D mode (default for new matches), rounds + 0.25 s replay
   emquick-1.0         emquick_adapter           v7 quick mode, whole BO3 resolved at once after the veto
+(2026-11-27: the 3.x / 4.0.0 / 4.1.0 / 5.0.0 / em2026 engines are removed; manager_engine stays only as the v5
+round interfaces emsim_adapter builds on.)
 
 Modes: training / friendly / ranked (dream teams), exhibition (two card-pool clubs) and world (#挑战战队: a dream
 team vs a real iamgri mod team, see world_teams.py; settled like training, own win/loss count in #战绩).
@@ -27,26 +24,19 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from concurrent.futures.process import BrokenProcessPool
 from datetime import datetime
 from zoneinfo import ZoneInfo
-from . import manager_engine
 from . import maintenance
 from . import academy, match_insights, inbox
 from . import player_training, reserves
 from . import economy as eco
 from . import teams as team_profiles
-from . import native_engine
 from . import emsim_adapter, emquick_adapter, mod_ratings, world_teams, team_style
 from . import emsim_adapter as engine  # player cards / map pool / veto rng of new (v7) matches
-from . import match_engine_v3, match_engine_v4, match_engine as match_engine_v41, duels, equipment, coach
+from . import duels, equipment, coach
 
 def rules(s):
-    version=str(s.get("engine", "3.0.0"))
-    if version.startswith("3."):return match_engine_v3
-    if version=="4.0.0":return match_engine_v4
-    if version=="4.1.0":return match_engine_v41
-    if version==emsim_adapter.VERSION:return emsim_adapter
-    return manager_engine  # 5.0.0; native and quick matches never call round rules
+    """Round rules: emsim-1.0 (3D).  Quick matches (emquick-1.0) resolve the whole BO3 at once and never call them."""
+    return emsim_adapter
 
-def is_native(s):return s.get('engine')==native_engine.VERSION
 def is_quick(s):return s.get('engine')==emquick_adapter.VERSION
 # 3D 托管 commander: True = smart coach (smart_coach.py) for every 托管 side, AI opponents and group events included;
 # False = the original game AI everywhere (kept as a fallback: set False and restart).  Maps in progress keep working
@@ -129,7 +119,7 @@ DEFAULT = {'tactic':'default','site':'auto','pace':'balanced','save':'normal','u
 TACTIC_USAGE='用法：#战术 列表 [全部|手枪|全装|半起|强起|经济]；任何时候 #战术 列表 Mirage CT [全装] 查看某图战术；#战术 编号 或 战术名；快捷意图 #战术 默认|爆弹|夹击|假打|静步|快攻|前压|重防|回防 [A|B]；#战术 自动|手动'
 BUY_WORDS={'全部':'all','所有':'all','all':'all','手枪':'Pistol','手枪局':'Pistol','全装':'FullBuy','全起':'FullBuy','半起':'SemiBuy','强起':'Force','经济':'Eco','经济局':'Eco','纯E':'Eco','eco':'Eco'}
 TACTIC_ZH = {'默认':'default','快攻':'rush','经济':'eco','强起':'force','反经济':'anti','爆弹':'execute','夹击':'split','假打':'fake','静步':'contact','前压':'push','重防':'stack','回防':'retake'}
-STATUS_ZH={'invite':'等待接受','veto':'禁选图','side':'选边','prep':'回合准备','playback':'回合回放','quick':'快速结算中','native_queued':'原游戏排队中','native_running':'原游戏比赛中','finished':'已结束','cancelled':'已取消'}
+STATUS_ZH={'invite':'等待接受','veto':'禁选图','side':'选边','prep':'回合准备','playback':'回合回放','quick':'快速结算中','finished':'已结束','cancelled':'已取消'}
 
 
 def digest(value):return hashlib.sha256(value.encode()).hexdigest()
@@ -138,7 +128,6 @@ def digest(value):return hashlib.sha256(value.encode()).hexdigest()
 def engine_label(s):
     if is_quick(s):return '快速'
     if s.get('engine')==emsim_adapter.VERSION:return '3D'
-    if is_native(s):return '原游戏'
     return '旧版'
 
 
@@ -640,10 +629,6 @@ class MatchStore:
         if s['side_index']==len(s['maps'])-1:self._start_map(s,now)
 
     def _start_map(self,s,now):
-        if is_native(s):
-            # Four serialized jobs can each consume an hour plus game startup.
-            s.update(status='native_queued',deadline=now+5*3600,native_poll_at=0,auto=[True,True])
-            return
         info=s['maps'][s['map_index']];s['current']=rules(s).start_map(s['rosters'],info['name'],info['ct'])
         # Keep the first map's execution rules through an entire live BO3.
         if rules(s) is emsim_adapter and s.get('completed'):
@@ -661,12 +646,12 @@ class MatchStore:
                 s['current']['star_reaction_weights'] = s['star_reaction_weights']
         if s.get('style_profiles') and emsim_adapter.seven_map_coach.uses_demo_coach(s['current']):
             s['current']['manager_styles']=[team_style.map_settings(p,info['name']) for p in s['style_profiles']]
-        if rules(s) is not match_engine_v3:s['current']['duels']=copy.deepcopy(s.get('duels',{}))
-        s['focus_used']=[False,False];s['pause_used']=[];s['commands']=[{k:v for k,v in DEFAULT.items() if rules(s) is not match_engine_v3 or k not in ('budget','loadout')} for _ in (0,1)]
+        s['current']['duels']=copy.deepcopy(s.get('duels',{}))
+        s['focus_used']=[False,False];s['pause_used']=[];s['commands']=[dict(DEFAULT) for _ in (0,1)]
         self._prepare_round(s,now)
 
     def _plan(self,s,team):
-        if s.get('coach_version')!=coach.VERSION or rules(s) is match_engine_v3:return
+        if s.get('coach_version')!=coach.VERSION:return
         if rules(s) is emsim_adapter:
             note={'round':s['current']['round']+1,'reason':'原版 AI 指挥：按原版推荐购买类型，战术由原版 AI 选择。','command':None}
             if smart_teams(s)[team]:
@@ -676,18 +661,9 @@ class MatchStore:
                 note={'round':s['current']['round']+1,'reason':dec['text'] if dec else '智能托管：本回合开始时决定战术与购买。','command':None,'smart':True}
             s.setdefault('coach_notes',[None,None])[team]=note
             return
-        m=copy.deepcopy(s['current']);rules(s).reset_economy(m)
-        recent=[]
-        for r in m['history'][-5:]:
-            plant=next((e['node'] for e in r['events'] if e['kind']=='plant'),None)
-            recent.append({'won':r['winner']==team,'side':'CT' if r['ct']==team else 'T','plant':plant,'site':r['commands'][team]['site']})
-        view={'map':m['name'],'round':m['round']+1,'team':team,'side':'CT' if rules(s).ct_side(m)==team else 'T',
-              'own':m['teams'][team],'enemy_score':m['score'][1-team],'recent':recent,'last_tactic':s['commands'][team]['tactic']}
-        cmd,reason=coach.plan(view,s['seed'])
-        s['commands'][team]=cmd;s.setdefault('coach_notes',[None,None])[team]={'round':m['round']+1,'reason':reason,'command':copy.deepcopy(cmd)}
 
     def _prepare_round(self,s,now):
-        if rules(s) is not match_engine_v3 and any(s['auto']) and not s.get('coach_version'):
+        if any(s['auto']) and not s.get('coach_version'):
             s['coach_version']=coach.VERSION
         s['ready']=[False,False];s['status']='prep';s['deadline']=now+15
         s['manual_override']=[False,False]
@@ -760,21 +736,6 @@ class MatchStore:
     def _advance(self,db,s,now):
         status=s['status']
         if status in ('finished','cancelled'):return False
-        if status in ('native_queued','native_running'):
-            if now>=s['deadline']:
-                self._cancel(db,s,'原游戏任务超时，阵容已释放，本场不结算。')
-            elif now<s.get('native_poll_at',0):return False
-            else:
-                s['native_poll_at']=now+5
-                try:
-                    job=native_engine.request('/v1/matches/'+s['native_job']) if s.get('native_job') else native_engine.submit(s)
-                    if job['status']=='failed':self._cancel(db,s,'原游戏运行失败，阵容已释放，本场不结算。')
-                    else:
-                        native_engine.update(s,job)
-                        if job['status']=='completed':self._finish(db,s,s['series'].index(2),now)
-                except native_engine.Unavailable as exc:s['native_error']=str(exc)
-                except (ValueError,KeyError,TypeError):self._cancel(db,s,'原游戏结果校验未通过，本场不结算。')
-            s['rev']+=1;return True
         if status=='quick':
             self._quick(db,s,now);s['rev']+=1;return True
         due=now>=s['deadline']
@@ -982,15 +943,12 @@ class MatchStore:
                         text='拒绝了你的对战邀请' if kind=='decline' else '撤回了对战邀请'
                         inbox.record(db,gid,s['uids'][1-team],'invite_closed',mid,'对战邀请已结束',s['names'][team]+text+'。','match')
                 elif kind=='auto':
-                    if is_native(s) and s['status'] not in ('veto','side'):
-                        raise ValueError('这场由电竞经理原游戏自动指挥，暂不支持中途切换托管。')
                     if is_quick(s) and s['status']!='veto':raise ValueError('快速模式只有禁图阶段可以托管。')
                     if not isinstance(payload.get('enabled'),bool):raise ValueError('托管参数无效。')
                     s['auto'][team]=payload['enabled']
-                    if rules(s) is not match_engine_v3:
-                        s['coach_version']=coach.VERSION
-                        s.setdefault('manual_override',[False,False])[team]=False
-                        if payload['enabled'] and s['status']=='prep':self._plan(s,team)
+                    s['coach_version']=coach.VERSION
+                    s.setdefault('manual_override',[False,False])[team]=False
+                    if payload['enabled'] and s['status']=='prep':self._plan(s,team)
                 elif kind=='veto':
                     if s['status']!='veto' or self._veto_turn(s)!=team:raise ValueError('还未轮到你禁选图。')
                     self._veto(s,payload.get('map'),now)
@@ -1008,7 +966,7 @@ class MatchStore:
                         command=payload.get('command')
                         if not isinstance(command,dict):raise ValueError('战术参数无效。')
                         allowed={'tactic':rules(s).TACTICS,'site':('A','B','auto'),'pace':('slow','balanced','fast'),'save':('never','normal','early'),'utility':('early','balanced','late')}
-                        if rules(s) is not match_engine_v3:allowed.update(budget=equipment.BUYS,loadout=equipment.LOADOUTS)
+                        allowed.update(budget=equipment.BUYS,loadout=equipment.LOADOUTS)
                         if rules(s) is emsim_adapter:
                             # A concrete original tactic of this map and side, or None (use the intent).
                             if command.get('tactic_id')=='':command['tactic_id']=None
@@ -1041,16 +999,16 @@ class MatchStore:
     def _public(self,s,uid=None,detail=True,replay=None,db=None):
         out={k:copy.deepcopy(s.get(k)) for k in ('id','mode','status','created','uids','names','deadline','rev','winner','series','remaining','veto','maps','map_index','auto','ready','commit','engine','ended','reason','settlement','forfeit','coach_version')}
         if s.get('tourney'):out.update(tourney=copy.deepcopy(s['tourney']),replay_pruned=bool(s.get('replay_pruned')),detail_pruned=bool(s.get('detail_pruned')))
-        out['coach_status']=['manual' if not s['auto'][i] else 'adaptive' if s.get('coach_version')==coach.VERSION and rules(s) is not match_engine_v3 else 'legacy' for i in (0,1)]
+        out['coach_status']=['manual' if not s['auto'][i] else 'adaptive' if s.get('coach_version')==coach.VERSION else 'legacy' for i in (0,1)]
         if rules(s) is emsim_adapter:out['coach_status']=['manual' if not s['auto'][i] else 'smart' if smart_teams(s)[i] else 'original_ai' for i in (0,1)]
         out['rosters']=[[{k:p[k] for k in ('id','name','role','reserve_penalty') if k in p} for p in squad] for squad in s['rosters']]
         if s.get('world'):out['world']=copy.deepcopy(s['world'])
-        if detail and s['engine'] in (manager_engine.VERSION,emsim_adapter.VERSION,emquick_adapter.VERSION):
+        if detail and s['engine'] in (emsim_adapter.VERSION,emquick_adapter.VERSION):
             for squad,public in zip(s['rosters'],out['rosters']):
                 for p,row in zip(squad,public):
                     row.update(attributes=dict(p['attributes']),rating_source=p['rating_source'])
                     if p.get('coach_penalty') is not None:row['coach_penalty']=p['coach_penalty']   # 教练卡: shown attributes already include it
-                    if s['engine']!=manager_engine.VERSION:row.update(temporary=bool(p.get('temporary')),attribute_source=mod_ratings.SOURCE)
+                    row.update(temporary=bool(p.get('temporary')),attribute_source=mod_ratings.SOURCE)
                     if p.get('world'):row.update({k:p.get(k) for k in ('world','country','stars','natural_role','position_from','card')})
                     elif s.get('world') and p['id'] in self.league.by_id:row['country']=self.league.by_id[p['id']].get('country')
                     if s.get('world'):row['photo']=world_teams.photo(p,self.league.by_id,self.photo_state)
@@ -1071,7 +1029,6 @@ class MatchStore:
                 out['me']['enemy_economy']='富裕' if enemy_cash>=4500 else '一般' if enemy_cash>=2500 else '紧张'
                 out['me']['pause_used']=f"{team}:{rules(s).phase(m['round'])}" in s['pause_used']
                 if rules(s) is emsim_adapter and s['status']=='prep':out['me']['tactic_menu']=emsim_adapter.tactic_menu(s['current'],team,s['commands'][team])
-        if is_native(s):return native_engine.public(s,out,detail)
         if is_quick(s):return self._public_quick(s,out,detail)
         if not detail:
             if 'current' in s:out['score']=s['current']['score'];out['map_name']=s['current']['name']

@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 from aiohttp import web
 from . import academy, team_style, world_teams
-from . import manager_engine, native_engine, emsim_adapter, emquick_adapter, mod_ratings, mod_players, player_photos
+from . import manager_engine, emsim_adapter, emquick_adapter, mod_ratings, mod_players, player_photos
 from . import teams as team_profiles
 from .economy import POSITION_ZH, TIER_ZH
 from . import card_overrides, coaches, inbox, manager_activity
@@ -935,7 +935,7 @@ async def start_web(store, players, radar, root, matches=None, port=6190, photo_
         response=web.FileResponse(path);response.content_type='image/png'
         return response
     async def health(request):return web.json_response({'ok':True,'version':'7.0.0','match_engine':emsim_adapter.VERSION,'quick_engine':emquick_adapter.VERSION,
-        'legacy_engines':['3.x','4.0.0','4.1.0',manager_engine.VERSION,native_engine.VERSION],'match_modes':['3d'],'attribute_source':mod_ratings.SOURCE,
+        'legacy_engines':[],'match_modes':['3d'],'attribute_source':mod_ratings.SOURCE,
         'headless':True,'match_duels':True,'match_details':True,'club_simulation':True,'radar_version':radar.get('adjustment_model',{}).get('version')})
     def team_logo_row(h):
         with store.connect() as db:return team_profiles.logo(db,h)
