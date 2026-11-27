@@ -1,6 +1,6 @@
 """v7 3D engine (emsim-1.0): the plugin's manager_engine interface on top of emsim.
 
-emsim (a headless re-implementation of the Esports Manager 2026 round
+emsim (the headless 3D round
 simulation) owns every rule that decides a round.  This module only
 translates: plugin rosters -> emsim players, plugin commands -> original
 buy types and tactic ids, RoundReport -> the round format that matches.py,

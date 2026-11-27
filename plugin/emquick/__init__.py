@@ -1,5 +1,4 @@
-"""emquick - Esports Manager 2026 quick-match ("fast simulation") replica, vanilla v1.1.6 and
-iamgri mod 4.1.1 + Increased Realism Pack.
+"""emquick - quick-match ("fast simulation") engine.
 
     from emquick import new_player, new_team_state, play_series, win_chance
 """

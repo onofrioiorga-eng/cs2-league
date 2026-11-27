@@ -1,4 +1,4 @@
-//! emsim: Rust port of the Esports Manager 2026 (v1.1.6) real-time round simulation.
+//! emsim: real-time 3D round simulation.
 //!
 //! Module-for-module port of the Python reference in `reference/plugin_v7/emsim/`
 //! (`rng.py` -> `rng`, `geom.py` -> `geom`, ...).  The goal is bit-exact equality with the
