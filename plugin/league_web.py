@@ -201,6 +201,8 @@ async def start_web(store, players, radar, root, matches=None, port=6190, photo_
         if ok and (path.startswith('/cs-league/map3d/') or path.startswith('/cs-league/teamlogo/')):cache='public, max-age=2592000, immutable'
         elif ok and request.get('photo_v_ok'):cache='public, max-age=2592000, immutable'  # ?v= matches the file on disk
         elif ok and (path.startswith('/cs-league/photo/') or path=='/cs-league/players/photo'):cache='public, max-age=86400, stale-while-revalidate=604800'
+        # the 抽卡 reel's filler pool (draw.js asks ?pool=1): decoration only, a day old is fine; 图鉴 / market keep 60 s
+        elif ok and path=='/cs-league/cards' and request.query.get('pool')=='1':cache='public, max-age=86400'
         elif ok and (path=='/cs-league/cards' or path.startswith('/cs-league/card/')):cache='public, max-age=60'  # 图鉴 (approved suggestions change it)
         elif ok and path.startswith(('/cs-league/static/','/cs-league/gacha/static/','/cs-league/coach-photo/')):
             cache='public, no-cache'  # Revalidate public files with FileResponse's ETag.
@@ -212,7 +214,28 @@ async def start_web(store, players, radar, root, matches=None, port=6190, photo_
     stats_mw,stats_flush=web_stats.install(photo_state or root)
     from . import league_proxy  # single writer (2026-11-26): forward to league-core while it is alive
     proxy_mw,proxy_client=league_proxy.install(photo_state or root)
-    app=web.Application(middlewares=[stats_mw,proxy_mw,headers],client_max_size=4096)
+    # gzip text replies before they leave this host (2026-11-28): the public relay's Caddy compressed only after the slow
+    # tunnel hop, so e.g. the 228 KB card list crossed it raw. Outermost, so it also covers what league_proxy brings back
+    # from league-core (its worker returns plain bodies). Skips encoded bodies, ranges, streams, images, small replies.
+    zip_suffix=('.js','.css','.html','.json','.svg','.txt')
+    zip_types=('application/json','application/javascript','text/javascript','text/html','text/css','text/plain','image/svg+xml')
+    @web.middleware
+    async def compress(request,handler):
+        response=await handler(request)
+        if type(response) not in (web.Response,web.FileResponse) or response.prepared or response.status!=200:return response
+        if request.method!='GET' or 'Content-Encoding' in response.headers:return response
+        if type(response) is web.FileResponse:
+            # FileResponse decides 304 / 206 only while sending; compressing those would leave an empty gzip trailer in the connection
+            if any(h in request.headers for h in ('Range','If-Range','If-None-Match','If-Modified-Since')):return response
+            if not str(getattr(response,'_path','')).endswith(zip_suffix):return response
+        else:
+            body=response.body
+            if response.content_type not in zip_types or not isinstance(body,(bytes,bytearray)) or len(body)<1024:return response
+        vary=response.headers.get('Vary','')
+        if 'accept-encoding' not in vary.lower():response.headers['Vary']=vary+', Accept-Encoding' if vary else 'Accept-Encoding'
+        if 'gzip' in request.headers.get('Accept-Encoding','').lower():response.enable_compression(web.ContentCoding.gzip)
+        return response
+    app=web.Application(middlewares=[compress,stats_mw,proxy_mw,headers],client_max_size=4096)
     app.cleanup_ctx.append(stats_flush)
     app.cleanup_ctx.append(proxy_client)
     async def index(request):return web.FileResponse(root/'web/index.html')

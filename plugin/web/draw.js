@@ -368,6 +368,7 @@ async function load() {
   if (!manager) { showLogin(); return; }
   try {
     const latest = await call('/cs-league/gacha/' + gid + '/state');
+    pfxPool();   // the strip fillers: fetch the card pool now, not when the reel already waits for it
     if (revision !== viewRevision || manager !== owner) return;
     const pending = (currentPage==='recruit' || currentPage==='log') && pendingReveal(latest.uid);
     if (pending === true && currentPage!=='log') {
@@ -430,6 +431,7 @@ async function draw(n) {
   showCards([]); render();
   saveReveal(uid, true);
   try {
+    pfxPool();
     const r = await call('/cs-league/gacha/' + gid + '/draw', { count: p.count, nonce: nonce() });
     const cards = r.cards || [];
     saveReveal(uid, cards.length ? cards : null);
@@ -1345,7 +1347,7 @@ function pfxFace(c) {   // same markup as showCards
 
 function pfxPool() {
 
-  if (!pfx.pool) pfx.pool = fetch('/cs-league/cards').then(r => r.ok ? r.json() : { cards: [] })
+  if (!pfx.pool) pfx.pool = fetch('/cs-league/cards?pool=1').then(r => r.ok ? r.json() : { cards: [] })
 
     .then(j => (j.cards || []).filter(c => c.draw).map(c => ({ id: c.id, name: c.name, photo: c.photo, tier: c.tier, country: c.country, pos: c.pos, team: c.team })))
 
@@ -1523,13 +1525,16 @@ function pfxDeck(pool, drawn) {
 
 }
 
-function pfxFiller(deck) {
-  // Preserve the original relative weights of the three ordinary tiers.
+function pfxFiller(deck, avoid) {
+  // Preserve the original relative weights of the three ordinary tiers.  Never the strip's own winner: without the
+  // pool (slow network) the deck may hold little more than the drawn cards, and the strip showed only the winner.
   const roll = Math.random() * 96;
   const want = roll < 12 ? 'A' : roll < 44 ? 'B' : 'C';
-  const tier = deck[want]?.length ? want : ['C', 'B', 'A'].find(t => deck[t]?.length);
+  const usable = t => (deck[t] || []).filter(c => !avoid || c.name !== avoid.name);
+  const tier = usable(want).length ? want : ['C', 'B', 'A'].find(t => usable(t).length);
   if (!tier) return PFX_UNKNOWN_FILLER;
-  return deck[tier][Math.floor(Math.random() * deck[tier].length)];
+  const list = usable(tier);
+  return list[Math.floor(Math.random() * list.length)];
 }
 
 function pfxStrip(deck, winner, at, length) {
@@ -1541,12 +1546,12 @@ function pfxStrip(deck, winner, at, length) {
     if (k === at) {
       items.push(winner);
     } else if (k === passAt || (insertNext && k === at + 1)) {
-      const rare = (deck.S || []).concat(deck.L || []);
+      const rare = (deck.S || []).concat(deck.L || []).filter(c => c.name !== winner.name);
       // Legend tiles already render anonymously as '?' while the catalog loads.
       items.push(rare.length ? rare[Math.floor(Math.random() * rare.length)] : { tier: 'L' });
     } else {
-      let card = pfxFiller(deck);
-      for (let tries = 0; tries < 4 && items.length && card.name === items[k - 1].name; tries++) card = pfxFiller(deck);
+      let card = pfxFiller(deck, winner);
+      for (let tries = 0; tries < 4 && items.length && card.name === items[k - 1].name; tries++) card = pfxFiller(deck, winner);
       items.push(card);
     }
   }
